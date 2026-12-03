@@ -177,11 +177,6 @@
   }
  },
  "5.4": {
-  "alt": {
-   "religion_f1": [
-    "e87b3a312ecc8000ecdabb0e"
-   ]
-  },
   "digits": 3,
   "gate": false,
   "hint": "model_search with the parameters from 4.2.",
@@ -193,10 +188,10 @@
     "hash": "f747c5946852657a431b159c"
    },
    "religion_f1": {
-    "hash": "be785fa8876d0c1ee17ddfba"
+    "hash": "ecd11b73cde562ffac422ea9"
    },
    "zone_f1": {
-    "hash": "32074ab969d2f849350f4c05"
+    "hash": "4ce9622d68ba8ee4d9642e01"
    }
   }
  },

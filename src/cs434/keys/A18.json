@@ -1,0 +1,123 @@
+{
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "songs.sample(1500, random_state=1), then train_test_split(sample, test_size=0.2, random_state=1).",
+  "parts": {
+   "first test song": {
+    "hash": "0a40e0e4a0f6636b69a31a96"
+   },
+   "test": {
+    "hash": "f931db5b23b9fe34f0f77249"
+   },
+   "train": {
+    "hash": "8047d1debc0c9a5927a3322b"
+   }
+  }
+ },
+ "1.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Ridge(alpha=1) on TfidfVectorizer(min_df=3, stop_words='english') features.",
+  "parts": {
+   "mae_mean": {
+    "hash": "a6c00b99448d80b9ca93bbbe"
+   },
+   "tfidf beats mean": {
+    "hash": "48a3588d4de113e655778afd"
+   }
+  }
+ },
+ "2.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "padding='max_length', truncation=True, max_length=128; labels as torch.float32.",
+  "parts": {
+   "ids": {
+    "hash": "dca60680875941ce6229eb12"
+   },
+   "label dtype": {
+    "hash": "208b1411e82d50c60986c6f9"
+   },
+   "n": {
+    "hash": "208402147ea1afdf2fdee55f"
+   }
+  }
+ },
+ "2.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "batch_size=16 (shuffled) and 64.",
+  "parts": {
+   "batches": {
+    "hash": "cc8158ba70b77a02b48ed931"
+   }
+  }
+ },
+ "3.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Freeze model.distilbert.embeddings and transformer.layer[:4].",
+  "parts": {
+   "total": {
+    "hash": "8e2de7249e617a93dfad8b8c"
+   },
+   "trainable": {
+    "hash": "33643acb3860363523b88e0d"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "AutoModelForSequenceClassification adds a fresh head for our task.",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "ab745e06f5e87f7e605c26f2"
+   }
+  }
+ },
+ "4.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "fine_tune(model, train_loader, test_loader, epochs=3, lr=5e-5).",
+  "parts": {
+   "3 epochs": {
+    "hash": "cc25ad0fffb8739984b61639"
+   }
+  }
+ },
+ "4.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "mean_absolute_error(y_test, evaluate(model, test_loader)).",
+  "parts": {
+   "beats the mean": {
+    "hash": "61003da9f4aa6eaad1935b20"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Transformers pay off when meaning depends on context, or with more data.",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "dc6c4ed610674671a4dc7889"
+   }
+  }
+ },
+ "6.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "save_pretrained, then from_pretrained on the same folder.",
+  "optional": true,
+  "parts": {
+   "same": {
+    "hash": "b6d8906b08200ef584c490f7"
+   }
+  }
+ }
+}
