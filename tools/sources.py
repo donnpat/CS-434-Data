@@ -14,13 +14,13 @@ DATASETS = {
         title="Wine", source="https://archive.ics.uci.edu/dataset/109/wine", license=UCI_LICENSE,
         citation="Aeberhard, S. & Forina, M. (1992). Wine [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5PC7J",
         files={"wine.data": UCI + "wine/wine.data", "wine.names": UCI + "wine/wine.names"},
-        used_by="Lectures 01, 02, 03, 10, 11"),
+        used_by="Lecture 11 (also sklearn.datasets.load_wine)"),
     "wdbc": dict(
         title="Breast Cancer Wisconsin (Diagnostic)", source="https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic",
         license=UCI_LICENSE,
         citation="Wolberg, W., Mangasarian, O., Street, N. & Street, W. (1993). Breast Cancer Wisconsin (Diagnostic) [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5DW2B",
         files={"wdbc.data": UCI + "breast-cancer-wisconsin/wdbc.data", "wdbc.names": UCI + "breast-cancer-wisconsin/wdbc.names"},
-        used_by="Lectures 04, 05"),
+        used_by="Lecture 04"),
     "iris": dict(
         title="Iris", source="https://archive.ics.uci.edu/dataset/53/iris", license=UCI_LICENSE,
         citation="Fisher, R. A. (1936). Iris [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C56C76",
@@ -90,6 +90,43 @@ DATASETS = {
         citation="Freire, A., Veloso, M. & Barreto, G. (2009). Wall-Following Robot Navigation Data [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C57C8W",
         files={"sensor_readings_24.data": UCI + "00194/sensor_readings_24.data"},
         used_by="Activity 13"),
+    "penguins": dict(
+        title="Palmer Penguins", source="https://allisonhorst.github.io/palmerpenguins/",
+        license="CC0 1.0 (palmerpenguins R package data)",
+        citation="Horst, A. M., Hill, A. P. & Gorman, K. B. (2020). palmerpenguins: Palmer Archipelago (Antarctica) penguin data. https://doi.org/10.5281/zenodo.3960218. Data from Gorman, K. B., Williams, T. D. & Fraser, W. R. (2014), PLoS ONE 9(3): e90081.",
+        files={"penguins.csv": "https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv"},
+        used_by="Lectures 00, 02, 12"),
+    "auto-mpg": dict(
+        title="Auto MPG", source="https://archive.ics.uci.edu/dataset/9/auto+mpg", license=UCI_LICENSE,
+        citation="Quinlan, R. (1993). Auto MPG [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5859H",
+        files={"auto-mpg.data": UCI + "auto-mpg/auto-mpg.data", "auto-mpg.names": UCI + "auto-mpg/auto-mpg.names"},
+        used_by="Lecture 01"),
+    "abalone": dict(
+        title="Abalone", source="https://archive.ics.uci.edu/dataset/1/abalone", license=UCI_LICENSE,
+        citation="Nash, W., Sellers, T., Talbot, S., Cawthorn, A. & Ford, W. (1994). Abalone [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C55C7W",
+        files={"abalone.data": UCI + "abalone/abalone.data", "abalone.names": UCI + "abalone/abalone.names"},
+        used_by="Lecture 03"),
+    "heart-disease": dict(
+        title="Heart Disease (Cleveland)", source="https://archive.ics.uci.edu/dataset/45/heart+disease", license=UCI_LICENSE,
+        citation="Janosi, A., Steinbrunn, W., Pfisterer, M. & Detrano, R. (1989). Heart Disease [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C52P4X",
+        files={"processed.cleveland.data": UCI + "heart-disease/processed.cleveland.data",
+               "heart-disease.names": UCI + "heart-disease/heart-disease.names"},
+        used_by="Lecture 05"),
+    "seeds": dict(
+        title="Seeds", source="https://archive.ics.uci.edu/dataset/236/seeds", license=UCI_LICENSE,
+        citation="Charytanowicz, M., Niewczas, J., Kulczycki, P., Kowalski, P. & Lukasik, S. (2010). Seeds [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5H30K",
+        files={"seeds_dataset.txt": UCI + "00236/seeds_dataset.txt"},
+        used_by="Lecture 08"),
+    "zoo": dict(
+        title="Zoo", source="https://archive.ics.uci.edu/dataset/111/zoo", license=UCI_LICENSE,
+        citation="Forsyth, R. (1990). Zoo [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5R59V",
+        files={"zoo.data": UCI + "zoo/zoo.data", "zoo.names": UCI + "zoo/zoo.names"},
+        used_by="Lecture 09"),
+    "wine-quality": dict(
+        title="Wine Quality (red)", source="https://archive.ics.uci.edu/dataset/186/wine+quality", license=UCI_LICENSE,
+        citation="Cortez, P., Cerdeira, A., Almeida, F., Matos, T. & Reis, J. (2009). Wine Quality [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C56S3T",
+        files={"winequality-red.csv": UCI + "wine-quality/winequality-red.csv", "winequality.names": UCI + "wine-quality/winequality.names"},
+        used_by="Lecture 10"),
     "mnist": dict(
         title="MNIST handwritten digits", source="http://yann.lecun.com/exdb/mnist/ (mirror used by torchvision)",
         license="CC BY-SA 3.0 (as distributed by LeCun, Cortes & Burges)",

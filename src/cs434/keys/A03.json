@@ -89,13 +89,13 @@
  "3.2": {
   "digits": 3,
   "gate": true,
-  "hint": "test_size=0.1, random_state=0, stratify=y.",
+  "hint": "test_size=0.1, random_state=1, stratify=y.",
   "parts": {
    "X_test: first": {
-    "hash": "d06d9aaa312cc9fe1d989bbf"
+    "hash": "7cdf319bb46c9954dc20db0e"
    },
    "X_test: last": {
-    "hash": "5f836e83876a20a2eb90e23c"
+    "hash": "8db3b7dae9abddb90795ae48"
    },
    "X_test: missing values": {
     "hash": "c30190a9380f0132319d9498"
@@ -108,13 +108,13 @@
     "hash": "6c70ede41864470288db63d9"
    },
    "X_test: values": {
-    "hash": "ca32d25e2aed3aaa621a4703"
+    "hash": "1767a85cf8a76e4a2b8f1362"
    },
    "X_train: first": {
-    "hash": "b226a04cb97d0cc94ee321dc"
+    "hash": "de61e8c2002d870b6b8e90ac"
    },
    "X_train: last": {
-    "hash": "448a261fff4bf3be75b393cf"
+    "hash": "6feb442e5322e8f49f91990c"
    },
    "X_train: missing values": {
     "hash": "cd7a5bd22c4c3e591ada71c7"
@@ -127,10 +127,10 @@
     "hash": "de91124a02ad64d18bfb13ac"
    },
    "X_train: values": {
-    "hash": "3173af092e8a69d3a5f71639"
+    "hash": "021ce5edd85991bef78659eb"
    },
    "y_test: first": {
-    "hash": "edf60c5d2901f713c2fd3772"
+    "hash": "a65cc1b8931959e2cd4edbc1"
    },
    "y_test: last": {
     "hash": "b2b9acebe06db21a0be007df"
@@ -149,10 +149,10 @@
     "hash": "e95706a836b3756aab52f17d"
    },
    "y_train: first": {
-    "hash": "38ea54148916ff1221826fff"
+    "hash": "c8a30d5f49e6b4ea78d9453c"
    },
    "y_train: last": {
-    "hash": "12f297d3678fc80c67ef181b"
+    "hash": "72e655d9141d4b2eddcbc2bc"
    },
    "y_train: missing values": {
     "hash": "027c550f6f413e802d2da538"
@@ -189,7 +189,7 @@
     "hash": "323ca5962a7dab8e448b522b"
    },
    "top importance": {
-    "hash": "635e7ee999a6fbfd25b590fc"
+    "hash": "9db2cd229cf93b56c2a7a452"
    }
   }
  },

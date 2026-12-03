@@ -158,13 +158,13 @@
  "5.5": {
   "digits": 3,
   "gate": true,
-  "hint": "X is the first 13 columns, y is 'income'; test_size=0.3, random_state=0, stratify=y.",
+  "hint": "X is the first 13 columns, y is 'income'; test_size=0.3, random_state=1, stratify=y.",
   "parts": {
    "X_test: first": {
-    "hash": "025856d3af610a0f75218e9b"
+    "hash": "01e192c957e16db11ba9c21c"
    },
    "X_test: last": {
-    "hash": "a3dad682bc06359741e36de5"
+    "hash": "df66acdb07940a3d3ea341c8"
    },
    "X_test: missing values": {
     "hash": "c691b0dc653ca9ec7e7032a3"
@@ -177,13 +177,13 @@
     "hash": "44a68618489ccb9931f64a34"
    },
    "X_test: values": {
-    "hash": "965cfa37f589d3868f0b96a9"
+    "hash": "62662d38a1e1493db1b7c3b6"
    },
    "X_train: first": {
-    "hash": "fd337b15916cd05ba85c0f2c"
+    "hash": "a26e39ebb83f9b89753ce224"
    },
    "X_train: last": {
-    "hash": "2b4172dbd6e8cfe303698200"
+    "hash": "99f6e54e04a02099a8f6b289"
    },
    "X_train: missing values": {
     "hash": "8896d1c9ee759ade8464b6fd"
@@ -196,7 +196,7 @@
     "hash": "eb43b749cbb2337d5e13af78"
    },
    "X_train: values": {
-    "hash": "58b14d30de749201c2aaf1d8"
+    "hash": "6a01d844059070a18761cf3f"
    },
    "y_test: first": {
     "hash": "e8a56d6763afb4b6cf6ca204"
@@ -218,10 +218,10 @@
     "hash": "c96c654305ad4da31089ea4f"
    },
    "y_train: first": {
-    "hash": "ac84464d8b86bc743c5943e8"
+    "hash": "c84feaf8b26e409dc478151b"
    },
    "y_train: last": {
-    "hash": "946de428c8f9f54aa9f9c6a7"
+    "hash": "df5b7193089c5c6bbd33210b"
    },
    "y_train: missing values": {
     "hash": "9c9b5961d15521bf172fce4a"

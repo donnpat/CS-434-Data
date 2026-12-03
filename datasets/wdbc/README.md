@@ -4,7 +4,7 @@
 - **Source:** https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic
 - **License:** CC BY 4.0 (UCI Machine Learning Repository)
 - **Cite:** Wolberg, W., Mangasarian, O., Street, N. & Street, W. (1993). Breast Cancer Wisconsin (Diagnostic) [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5DW2B
-- **Used by:** Lectures 04, 05
+- **Used by:** Lecture 04
 - **Snapshot:** 2026-12-02 (files as downloaded, unchanged)
 
 | File | Bytes | SHA-256 |

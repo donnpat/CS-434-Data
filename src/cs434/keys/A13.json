@@ -211,6 +211,17 @@
    }
   }
  },
+ "4.5": {
+  "digits": 3,
+  "gate": false,
+  "hint": "MLPClassifier(hidden_layer_sizes=(10,), random_state=1, max_iter=500)",
+  "optional": false,
+  "parts": {
+   "score_small": {
+    "hash": "7a47f510dc28aab6ffa0c035"
+   }
+  }
+ },
  "5.5": {
   "digits": 3,
   "gate": false,

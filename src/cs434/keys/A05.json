@@ -193,6 +193,17 @@
    }
   }
  },
+ "4.5": {
+  "digits": 3,
+  "gate": false,
+  "hint": "matthews_corrcoef(y_test, y_pred)",
+  "optional": false,
+  "parts": {
+   "mcc": {
+    "hash": "2a00099325da12a4d9514792"
+   }
+  }
+ },
  "5.3": {
   "digits": 3,
   "gate": false,
@@ -203,6 +214,20 @@
    },
    "auroc": {
     "hash": "139f977972646cb076e0ca3f"
+   }
+  }
+ },
+ "5.5": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Pass probas_[:, 1], not y_pred.",
+  "optional": false,
+  "parts": {
+   "aprc_p": {
+    "hash": "ac2d22680a105a95ce1bcd9a"
+   },
+   "auroc_p": {
+    "hash": "46d49f535b8a744cf54c55eb"
    }
   }
  },

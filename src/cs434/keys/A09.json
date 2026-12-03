@@ -154,6 +154,17 @@
    }
   }
  },
+ "3.5": {
+  "digits": 3,
+  "gate": false,
+  "hint": "df_labels['landmass'].value_counts(normalize=True).max()",
+  "optional": false,
+  "parts": {
+   "baseline": {
+    "hash": "5d6e7acb2f78f60dbc99a436"
+   }
+  }
+ },
  "3.Q": {
   "digits": 3,
   "gate": false,
