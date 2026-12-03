@@ -1,0 +1,101 @@
+"""Where each course dataset came from. Only files the W2027 notebooks use (numbered by the W2027 day plan) are kept (plus each
+dataset's documentation file). A URL with "#member" names one file inside a zip archive.
+
+ fetch.py downloads these into datasets/<name>/ once;
+after that the files in this repo are the source of truth (we never read from upstream in class).
+
+Each entry: name -> dict(title, files={local_name: url}, source, license, citation, used_by).
+"""
+UCI = "https://archive.ics.uci.edu/ml/machine-learning-databases/"
+UCI_LICENSE = "CC BY 4.0 (UCI Machine Learning Repository)"
+
+DATASETS = {
+    "wine": dict(
+        title="Wine", source="https://archive.ics.uci.edu/dataset/109/wine", license=UCI_LICENSE,
+        citation="Aeberhard, S. & Forina, M. (1992). Wine [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5PC7J",
+        files={"wine.data": UCI + "wine/wine.data", "wine.names": UCI + "wine/wine.names"},
+        used_by="Lectures 01, 02, 03, 10, 11"),
+    "wdbc": dict(
+        title="Breast Cancer Wisconsin (Diagnostic)", source="https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic",
+        license=UCI_LICENSE,
+        citation="Wolberg, W., Mangasarian, O., Street, N. & Street, W. (1993). Breast Cancer Wisconsin (Diagnostic) [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5DW2B",
+        files={"wdbc.data": UCI + "breast-cancer-wisconsin/wdbc.data", "wdbc.names": UCI + "breast-cancer-wisconsin/wdbc.names"},
+        used_by="Lectures 04, 05"),
+    "iris": dict(
+        title="Iris", source="https://archive.ics.uci.edu/dataset/53/iris", license=UCI_LICENSE,
+        citation="Fisher, R. A. (1936). Iris [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C56C76",
+        files={"iris.data": UCI + "iris/iris.data", "iris.names": UCI + "iris/iris.names"},
+        used_by="Activity 00, Lecture 13 (others use sklearn.datasets.load_iris, which ships with scikit-learn)"),
+    "travel-times": dict(
+        title="Travel times (commute log)", source="https://openmv.net/info/travel-times",
+        license="openmv.net dataset (Kevin Dunn); free for teaching use; check terms before public release",
+        citation="Dunn, K. Travel times [Dataset]. openmv.net. https://openmv.net/info/travel-times",
+        files={"travel-times.csv": "https://openmv.net/file/travel-times.csv"},
+        used_by="Activity 01"),
+    "adult": dict(
+        title="Adult (Census Income)", source="https://archive.ics.uci.edu/dataset/2/adult", license=UCI_LICENSE,
+        citation="Becker, B. & Kohavi, R. (1996). Adult [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5XW20",
+        files={"adult.data": UCI + "adult/adult.data", "adult.names": UCI + "adult/adult.names"},
+        used_by="Activity 02"),
+    "glass": dict(
+        title="Glass Identification", source="https://archive.ics.uci.edu/dataset/42/glass+identification", license=UCI_LICENSE,
+        citation="German, B. (1987). Glass Identification [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5WW2P",
+        files={"glass.data": UCI + "glass/glass.data", "glass.names": UCI + "glass/glass.names"},
+        used_by="Activity 03"),
+    "bike-sharing": dict(
+        title="Bike Sharing", source="https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset", license=UCI_LICENSE,
+        citation="Fanaee-T, H. (2013). Bike Sharing [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5W894",
+        files={f: UCI + "00275/Bike-Sharing-Dataset.zip#" + f for f in ["day.csv", "hour.csv", "Readme.txt"]},
+        used_by="Activity 04"),
+    "spambase": dict(
+        title="Spambase", source="https://archive.ics.uci.edu/dataset/94/spambase", license=UCI_LICENSE,
+        citation="Hopkins, M., Reeber, E., Forman, G. & Suermondt, J. (1999). Spambase [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C53G6X",
+        files={"spambase.data": UCI + "spambase/spambase.data", "spambase.names": UCI + "spambase/spambase.names"},
+        used_by="Activity 05"),
+    "communities": dict(
+        title="Communities and Crime", source="https://archive.ics.uci.edu/dataset/183/communities+and+crime", license=UCI_LICENSE,
+        citation="Redmond, M. (2002). Communities and Crime [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C53W3X",
+        files={"communities.data": UCI + "communities/communities.data", "communities.names": UCI + "communities/communities.names"},
+        used_by="Activity 06"),
+    "vehicle": dict(
+        title="Statlog (Vehicle Silhouettes)", source="https://archive.ics.uci.edu/dataset/149/statlog+vehicle+silhouettes", license=UCI_LICENSE,
+        citation="Mowforth, P. & Shepherd, B. Statlog (Vehicle Silhouettes) [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5HG6N",
+        files={**{f"xa{c}.dat": UCI + f"statlog/vehicle/xa{c}.dat" for c in "abcdefghi"},
+               "vehicle.doc": UCI + "statlog/vehicle/vehicle.doc"},
+        used_by="Activity 07"),
+    "yeast": dict(
+        title="Yeast", source="https://archive.ics.uci.edu/dataset/110/yeast", license=UCI_LICENSE,
+        citation="Nakai, K. (1991). Yeast [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5KG68",
+        files={"yeast.data": UCI + "yeast/yeast.data", "yeast.names": UCI + "yeast/yeast.names"},
+        used_by="Activity 08"),
+    "flags": dict(
+        title="Flags", source="https://archive.ics.uci.edu/dataset/40/flags", license=UCI_LICENSE,
+        citation="Forsyth, R. (1986). Flags [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C52C7Z",
+        files={"flag.data": UCI + "flags/flag.data", "flag.names": UCI + "flags/flag.names"},
+        used_by="Activity 09"),
+    "bank-marketing": dict(
+        title="Bank Marketing", source="https://archive.ics.uci.edu/dataset/222/bank+marketing", license=UCI_LICENSE,
+        citation="Moro, S., Rita, P. & Cortez, P. (2014). Bank Marketing [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306",
+        files={f: UCI + "00222/bank.zip#" + f for f in ["bank.csv", "bank-names.txt"]},
+        used_by="Activity 10 (bank.csv, the 10% sample)"),
+    "geo-music": dict(
+        title="Geographical Origin of Music", source="https://archive.ics.uci.edu/dataset/315/geographical+original+of+music", license=UCI_LICENSE,
+        citation="Zhou, F., Claire, Q. & King, R. D. (2014). Geographical Original of Music [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5VK5D",
+        files={f: UCI + "00315/Geographical%20Original%20of%20Music.zip#Geographical Original of Music/" + f
+               for f in ["default_features_1059_tracks.txt", "default_plus_chromatic_features_1059_tracks.txt"]},
+        used_by="Activities 11, 12"),
+    "wall-robot": dict(
+        title="Wall-Following Robot Navigation", source="https://archive.ics.uci.edu/dataset/194/wall+following+robot+navigation+data",
+        license=UCI_LICENSE,
+        citation="Freire, A., Veloso, M. & Barreto, G. (2009). Wall-Following Robot Navigation Data [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C57C8W",
+        files={"sensor_readings_24.data": UCI + "00194/sensor_readings_24.data"},
+        used_by="Activity 13"),
+    "mnist": dict(
+        title="MNIST handwritten digits", source="http://yann.lecun.com/exdb/mnist/ (mirror used by torchvision)",
+        license="CC BY-SA 3.0 (as distributed by LeCun, Cortes & Burges)",
+        citation="LeCun, Y., Cortes, C. & Burges, C. J. C. (1998). The MNIST database of handwritten digits.",
+        files={f: "https://ossci-datasets.s3.amazonaws.com/mnist/" + f for f in
+               ["train-images-idx3-ubyte.gz", "train-labels-idx1-ubyte.gz",
+                "t10k-images-idx3-ubyte.gz", "t10k-labels-idx1-ubyte.gz"]},
+        used_by="Lecture 13 (cs434.load_mnist())"),
+}

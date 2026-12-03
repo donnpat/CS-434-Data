@@ -1,0 +1,22 @@
+{
+ "1.5": {
+  "digits": 3,
+  "hash": "58c392031bd282b9d473c9bc"
+ },
+ "2.5": {
+  "digits": 3,
+  "hash": "0f39f0b9a1ba1eb91bc12228"
+ },
+ "3.5": {
+  "digits": 3,
+  "hash": "1ab0e8f68f45fa8365760287"
+ },
+ "4.4": {
+  "digits": 3,
+  "hash": "f34bc5bf28ab8692bc031405"
+ },
+ "5.3": {
+  "digits": 3,
+  "hash": "7147cd3034a9f629bc4a9401"
+ }
+}

@@ -1,0 +1,15 @@
+# MNIST handwritten digits
+
+- **Name in loaders:** `mnist`
+- **Source:** http://yann.lecun.com/exdb/mnist/ (mirror used by torchvision)
+- **License:** CC BY-SA 3.0 (as distributed by LeCun, Cortes & Burges)
+- **Cite:** LeCun, Y., Cortes, C. & Burges, C. J. C. (1998). The MNIST database of handwritten digits.
+- **Used by:** Lecture 13 (cs434.load_mnist())
+- **Snapshot:** 2026-12-02 (files as downloaded, unchanged)
+
+| File | Bytes | SHA-256 |
+|---|---|---|
+| `t10k-images-idx3-ubyte.gz` | 1648877 | `8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6` |
+| `t10k-labels-idx1-ubyte.gz` | 4542 | `f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6` |
+| `train-images-idx3-ubyte.gz` | 9912422 | `440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609` |
+| `train-labels-idx1-ubyte.gz` | 28881 | `3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c` |
