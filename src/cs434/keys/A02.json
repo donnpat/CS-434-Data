@@ -1,22 +1,27 @@
 {
  "1.5": {
   "digits": 3,
-  "hash": "0882237a0572b1907dfd8819"
+  "hash": "0882237a0572b1907dfd8819",
+  "hint": "Map the income strings to 0 and 1 in np.unique order."
  },
  "2.5": {
   "digits": 3,
-  "hash": "69c60d98e2cff2ff8c7d922d"
+  "hash": "69c60d98e2cff2ff8c7d922d",
+  "hint": "Map each education string (note the leading space) to its ordinal number."
  },
  "3.5": {
   "digits": 3,
-  "hash": "7c959544247b538f38990f82"
+  "hash": "7c959544247b538f38990f82",
+  "hint": "One-hot encode 'sex', drop it, join the dummies, and rename the columns to female and male."
  },
  "4.5": {
   "digits": 3,
-  "hash": "1f07f60bf173674da18d474d"
+  "hash": "1f07f60bf173674da18d474d",
+  "hint": "After StandardScaler, each of the three columns has mean 0 and standard deviation 1."
  },
  "5.5": {
   "digits": 3,
-  "hash": "9dc5f0aa99ca8851fbd537b0"
+  "hash": "9dc5f0aa99ca8851fbd537b0",
+  "hint": "Split with test_size=0.3, random_state=0, stratify=y."
  }
 }

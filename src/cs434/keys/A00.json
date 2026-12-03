@@ -1,22 +1,27 @@
 {
  "1.3": {
   "digits": 3,
-  "hash": "bec4399136cbaf3b4a1524b1"
+  "hash": "bec4399136cbaf3b4a1524b1",
+  "hint": "Run the setup cells. In VS Code, install the course packages as shown in Lecture 00 (Colab has scikit-learn 1.6)."
  },
  "2.5": {
   "digits": 3,
-  "hash": "9c40d3c7244bd5300855ccbc"
+  "hash": "9c40d3c7244bd5300855ccbc",
+  "hint": "a = np.arange(12).reshape(3, 4); a column is a[:, j]; means use axis=0; a boolean mask is a[a > 5]."
  },
  "3.4": {
   "digits": 3,
-  "hash": "fb99261a2f172d9ce3c1bab1"
+  "hash": "fb99261a2f172d9ce3c1bab1",
+  "hint": "Read with names=names; df.groupby('species').mean()."
  },
  "4.3": {
   "digits": 3,
-  "hash": "5e8aca0416deb88b6861bfc4"
+  "hash": "5e8aca0416deb88b6861bfc4",
+  "hint": "KNeighborsClassifier(n_neighbors=15), fit on the training set, accuracy on the test set."
  },
  "5.1": {
   "digits": 3,
-  "hash": "293885cebed231a718cc438b"
+  "hash": "293885cebed231a718cc438b",
+  "hint": "One word per scenario, in order: classification, regression, clustering or reinforcement."
  }
 }

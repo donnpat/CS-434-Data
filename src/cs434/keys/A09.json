@@ -1,14 +1,17 @@
 {
  "1.7": {
   "digits": 3,
-  "hash": "a6e251dafd46ea5592b82ef9"
+  "hash": "a6e251dafd46ea5592b82ef9",
+  "hint": "Drop area and population, one-hot encode the three color features (drop_first=True)."
  },
  "3.4": {
   "digits": 3,
-  "hash": "2fb60b50d1f0e76f19888174"
+  "hash": "2fb60b50d1f0e76f19888174",
+  "hint": "experiment(label, 10) for each label."
  },
  "5.4": {
   "digits": 3,
-  "hash": "5d5f18838626227a684af232"
+  "hash": "5d5f18838626227a684af232",
+  "hint": "model_search with the parameters from 4.2."
  }
 }

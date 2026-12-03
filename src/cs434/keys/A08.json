@@ -1,18 +1,22 @@
 {
  "2.3": {
   "digits": 3,
-  "hash": "2d944788c0dee0f45a6e00ff"
+  "hash": "2d944788c0dee0f45a6e00ff",
+  "hint": "test_size=0.2, random_state=1, stratify=y."
  },
  "3.5": {
   "digits": 3,
-  "hash": "a8f87c65c20077727286c2b3"
+  "hash": "a8f87c65c20077727286c2b3",
+  "hint": "Call train_and_test with k=11."
  },
  "4.3": {
   "digits": 3,
-  "hash": "21106281911cbd651e462b6a"
+  "hash": "21106281911cbd651e462b6a",
+  "hint": "k = sqrt(number of training examples), rounded to an odd number."
  },
  "5.4": {
   "digits": 3,
-  "hash": "2c502a9cf270052d754e309b"
+  "hash": "2c502a9cf270052d754e309b",
+  "hint": "Try every odd k from 1 to 99."
  }
 }

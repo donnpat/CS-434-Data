@@ -1,22 +1,27 @@
 {
  "1.5": {
   "digits": 3,
-  "hash": "58c392031bd282b9d473c9bc"
+  "hash": "58c392031bd282b9d473c9bc",
+  "hint": "Count the rows with spam == 1 and spam == 0."
  },
  "2.5": {
   "digits": 3,
-  "hash": "0f39f0b9a1ba1eb91bc12228"
+  "hash": "0f39f0b9a1ba1eb91bc12228",
+  "hint": "Use the split and pipeline settings given in 2.2 and 2.3."
  },
  "3.5": {
   "digits": 3,
-  "hash": "1ab0e8f68f45fa8365760287"
+  "hash": "1ab0e8f68f45fa8365760287",
+  "hint": "Compare y_test with y_pred (not the probabilities)."
  },
  "4.4": {
   "digits": 3,
-  "hash": "f34bc5bf28ab8692bc031405"
+  "hash": "f34bc5bf28ab8692bc031405",
+  "hint": "Each function takes (y_test, y_pred)."
  },
  "5.3": {
   "digits": 3,
-  "hash": "7147cd3034a9f629bc4a9401"
+  "hash": "7147cd3034a9f629bc4a9401",
+  "hint": "Use y_test and y_pred."
  }
 }

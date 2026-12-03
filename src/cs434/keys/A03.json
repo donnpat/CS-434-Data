@@ -1,18 +1,22 @@
 {
  "1.3": {
   "digits": 3,
-  "hash": "8cf61a3e190d4dcfb3b8d3e0"
+  "hash": "8cf61a3e190d4dcfb3b8d3e0",
+  "hint": "Drop the 'id' column."
  },
  "2.4": {
   "digits": 3,
-  "hash": "a52f8ae04f9aa0875741baee"
+  "hash": "a52f8ae04f9aa0875741baee",
+  "hint": "Apply np.log1p to 'Mg' and store the result back in the dataframe."
  },
  "3.5": {
   "digits": 3,
-  "hash": "74545d51416695722854bb40"
+  "hash": "74545d51416695722854bb40",
+  "hint": "Split with test_size=0.1, random_state=0, stratify=y."
  },
  "4.5": {
   "digits": 3,
-  "hash": "052164042efe1ad7689c8bdf"
+  "hash": "052164042efe1ad7689c8bdf",
+  "hint": "RandomForestClassifier(n_estimators=500, random_state=1); sort importances from largest to smallest."
  }
 }

@@ -30,7 +30,8 @@ cs434.check('A06', '3.5', lambda: df_results.shape)   # activity checkpoint
   differ from the course pins (`src/cs434/pins.json`, matched to Colab's current image), and seeds Python, NumPy
   and PyTorch.
 - `check(activity, checkpoint, answer)` compares an answer with a hashed key (floats to 3 decimals by default).
-  Pass the answer as a `lambda` so a variable that doesn't exist yet gives a hint instead of an error.
+  Pass the answer as a `lambda` so a variable that doesn't exist yet gives a message instead of an error.
+  Hints are stored with the keys and printed only when an answer is not right yet.
 - `data_url(name, file)` gives a file's URL, or a local path when `CS434_DATA_DIR` is set.
 
 ## Working on your own computer

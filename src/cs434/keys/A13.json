@@ -1,22 +1,27 @@
 {
  "1.4": {
   "digits": 3,
-  "hash": "a625b51e880c9165685f4076"
+  "hash": "a625b51e880c9165685f4076",
+  "hint": "test_size=0.2, random_state=1, stratify=y."
  },
  "2.5": {
   "digits": 3,
-  "hash": "0779b4f02f53100d91d2edb9"
+  "hash": "0779b4f02f53100d91d2edb9",
+  "hint": "Perceptron(tol=1e-03, penalty='l1', random_state=1, shuffle=True); score on the test set."
  },
  "3.4": {
   "digits": 3,
-  "hash": "2a24f6ad35d94a2f2fe61623"
+  "hash": "2a24f6ad35d94a2f2fe61623",
+  "hint": "Change one setting at a time from 2.3; 3.4 trains on X_sorted, y_sorted."
  },
  "4.3": {
   "digits": 3,
-  "hash": "b549afe9f3a7853813f2c58a"
+  "hash": "b549afe9f3a7853813f2c58a",
+  "hint": "MLPClassifier(random_state=1, max_iter=500); score on the test set."
  },
  "5.5": {
   "digits": 3,
-  "hash": "33f1d22f6a303362c0522669"
+  "hash": "33f1d22f6a303362c0522669",
+  "hint": "Use the trained clf_mlp."
  }
 }

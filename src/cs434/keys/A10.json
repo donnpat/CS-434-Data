@@ -1,22 +1,27 @@
 {
  "1.5": {
   "digits": 3,
-  "hash": "fd234efc06ba8d0bdf55b79c"
+  "hash": "fd234efc06ba8d0bdf55b79c",
+  "hint": "Encode every column with LabelEncoder; test_size=0.5, random_state=1, stratify=y."
  },
  "2.3": {
   "digits": 3,
-  "hash": "af414a491aaa075ba555619d"
+  "hash": "af414a491aaa075ba555619d",
+  "hint": "DecisionTreeClassifier(criterion='entropy', max_depth=None, random_state=1)."
  },
  "3.4": {
   "digits": 3,
-  "hash": "8ec93bb0fbb1ea4289a09ac1"
+  "hash": "8ec93bb0fbb1ea4289a09ac1",
+  "hint": "Both VotingClassifiers combine pipe_lr, pipe_knn and tree_small, in that order."
  },
  "4.4": {
   "digits": 3,
-  "hash": "ff0804401725c4be2cec6215"
+  "hash": "ff0804401725c4be2cec6215",
+  "hint": "Bag the unpruned tree (100 estimators, random_state=1); RandomForestClassifier(n_estimators=100, random_state=1)."
  },
  "5.3": {
   "digits": 3,
-  "hash": "66e8028812edb4edc48cec6e"
+  "hash": "66e8028812edb4edc48cec6e",
+  "hint": "AdaBoost on stumps (100 estimators, learning_rate=0.5, random_state=1); HistGradientBoostingClassifier(random_state=1)."
  }
 }

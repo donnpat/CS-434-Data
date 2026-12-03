@@ -1,22 +1,27 @@
 {
  "1.5": {
   "digits": 3,
-  "hash": "dfc421c8eb3b4ca7c701a8d4"
+  "hash": "dfc421c8eb3b4ca7c701a8d4",
+  "hint": "Drop the rows that contain any missing value (dropna with axis=0), then count the rows."
  },
  "2.5": {
   "digits": 3,
-  "hash": "438abfa71250ed31c0538676"
+  "hash": "438abfa71250ed31c0538676",
+  "hint": "Reload the data, then drop the columns that contain any missing value (axis=1)."
  },
  "3.5": {
   "digits": 3,
-  "hash": "41303cb8d77280f488392b2b"
+  "hash": "41303cb8d77280f488392b2b",
+  "hint": "Reload the data and drop only the 'Comments' column."
  },
  "4.5": {
   "digits": 3,
-  "hash": "79448960f900a471211a3987"
+  "hash": "79448960f900a471211a3987",
+  "hint": "Replace '-' with np.nan (regex=True), then use pd.to_numeric."
  },
  "5.5": {
   "digits": 3,
-  "hash": "309fd7f9a5102bbb6702ff9e"
+  "hash": "309fd7f9a5102bbb6702ff9e",
+  "hint": "Impute with the column means after fixing 'FuelEconomy' in Exercise 4."
  }
 }

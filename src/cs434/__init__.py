@@ -191,35 +191,40 @@ def _keys(activity: str) -> dict:
 def check(activity: str, cid: str, value, digits: int | None = None, hint: str = "") -> bool:
     """Check an activity answer against its hashed key and print the result.
 
+    Pass the answer as a lambda (check('A01', '1.5', lambda: len(df))): a variable that doesn't exist yet then
+    gives a message instead of an error. Hints are stored with the keys and printed only when an answer is not
+    right yet (a `hint` argument overrides the stored one).
+
     When the environment variable CS434_MAKE_KEYS names a folder, record the key instead (run on the
-    solution notebook by the course's tools/make_keys.py)."""
-    if callable(value):  # check('A01', '1.5', lambda: len(df)): a missing variable is a hint, not a crash
+    solution notebook by the course's tools)."""
+    make = os.environ.get("CS434_MAKE_KEYS")
+    key = None if make else _keys(activity).get(cid)
+    hint = hint or (key or {}).get("hint", "")
+    tip = f"\n    Hint: {hint}" if hint else ""
+    if callable(value):
         try:
             value = value()
         except NameError as e:
-            name = str(e).split("'")[1] if "'" in str(e) else str(e)
-            if os.environ.get("CS434_MAKE_KEYS"):
+            if make:
                 raise
+            name = str(e).split("'")[1] if "'" in str(e) else str(e)
             print(f"[✗] Checkpoint {cid} not yet: `{name}` doesn't exist yet. Run the tasks above first.")
             _results[(activity, cid)] = False
             return False
         except Exception as e:
-            if os.environ.get("CS434_MAKE_KEYS"):
+            if make:
                 raise
-            print(f"[✗] Checkpoint {cid} not yet: computing your answer failed ({type(e).__name__}: {e})."
-                  + (f"\n    Hint: {hint}" if hint else ""))
+            print(f"[✗] Checkpoint {cid} not yet: computing your answer failed ({type(e).__name__}: {e}).{tip}")
             _results[(activity, cid)] = False
             return False
-    make = os.environ.get("CS434_MAKE_KEYS")
     if make:
         digits = _DIGITS if digits is None else digits
         p = Path(make) / f"{activity}.json"
         keys = json.loads(p.read_text()) if p.exists() else {}
-        keys[cid] = {"digits": digits, "hash": _hash(activity, cid, _canon(value, digits))}
-        p.write_text(json.dumps(keys, indent=1, sort_keys=True))
+        keys[cid] = {**keys.get(cid, {}), "digits": digits, "hash": _hash(activity, cid, _canon(value, digits))}
+        p.write_text(json.dumps(keys, indent=1, sort_keys=True, ensure_ascii=False))
         print(f"key recorded: {activity} {cid}")
         return True
-    key = _keys(activity).get(cid)
     if key is None:
         print(f"[?] {activity} {cid}: no answer key for this checkpoint yet.")
         return False
@@ -229,7 +234,7 @@ def check(activity: str, cid: str, value, digits: int | None = None, hint: str =
     if ok:
         print(f"[✓] Checkpoint {cid} passed.")
     else:
-        print(f"[✗] Checkpoint {cid} not yet. Your answer: {_short(value)}" + (f"\n    Hint: {hint}" if hint else ""))
+        print(f"[✗] Checkpoint {cid} not yet. Your answer: {_short(value)}{tip}")
     return ok
 
 
