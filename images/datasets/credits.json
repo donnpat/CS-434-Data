@@ -1,0 +1,106 @@
+{
+ "iris": {
+  "file": "iris.jpg",
+  "title": "Iris versicolor -20200620-RM-100933.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iris_versicolor_-20200620-RM-100933.jpg",
+  "author": "Ermell",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "travel-times": {
+  "file": "travel-times.jpg",
+  "title": "Rush Hour (4476789745).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Rush_Hour_(4476789745).jpg",
+  "author": "Michael Gil from Calgary, AB, Canada",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "adult": {
+  "file": "adult.jpg",
+  "title": "Census Bureau headquarters, Suitland, Maryland, 2007.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Census_Bureau_headquarters,_Suitland,_Maryland,_2007.jpg",
+  "author": "United States Census Bureau / Oficina del Censo de los Estados Unidos",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "glass": {
+  "file": "glass.jpg",
+  "title": "Glass fracture radial concentric.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Glass_fracture_radial_concentric.jpg",
+  "author": "Labdeldayem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "bike-sharing": {
+  "file": "bike-sharing.jpg",
+  "title": "Capital Bikeshare Station National Arboretum Washington DC 2022-04-14 12-09-49 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Capital_Bikeshare_Station_National_Arboretum_Washington_DC_2022-04-14_12-09-49_1.jpg",
+  "author": "G. Edward Johnson",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "spambase": {
+  "file": "spambase.jpg",
+  "title": "Can of Spam on a log.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Can_of_Spam_on_a_log.jpg",
+  "author": "Brennen Bearnes",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "communities": {
+  "file": "communities.jpg",
+  "title": "Downtown Prairie City (Grant County, Oregon scenic images) (graDA0130).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Downtown_Prairie_City_(Grant_County,_Oregon_scenic_images)_(graDA0130).jpg",
+  "author": "Gary Halvorson, Oregon State Archives",
+  "license": "Attribution",
+  "license_url": ""
+ },
+ "vehicle": {
+  "file": "vehicle.jpg",
+  "title": "Saab 9000 CS (ver.3 bumper) - front quarter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saab_9000_CS_(ver.3_bumper)_-_front_quarter.jpg",
+  "author": "Indie102",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "yeast": {
+  "file": "yeast.jpg",
+  "title": "Saccharomyces cerevisiae SEM.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Saccharomyces_cerevisiae_SEM.jpg",
+  "author": "Mogana Das Murtey and Patchamuthu Ramasamy",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "flags": {
+  "file": "flags.jpg",
+  "title": "A World Flags.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_World_Flags.jpg",
+  "author": "Канопус Киля",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "bank-marketing": {
+  "file": "bank-marketing.jpg",
+  "title": "Av. da Liberdade - Lisboa - Portugal (73820885).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Av._da_Liberdade_-_Lisboa_-_Portugal_(73820885).jpg",
+  "author": "Vitor Oliveira from Torres Vedras, PORTUGAL",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "geo-music": {
+  "file": "geo-music.jpg",
+  "title": "Musical instruments on display at the MIM (14165214980).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Musical_instruments_on_display_at_the_MIM_(14165214980).jpg",
+  "author": "Frank Kovalchek from Anchorage, Alaska, USA",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ "wall-robot": {
+  "file": "wall-robot.jpg",
+  "title": "TSD Roboter Tesaro Scitos G5.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:TSD_Roboter_Tesaro_Scitos_G5.jpg",
+  "author": "Kinsme",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ }
+}
