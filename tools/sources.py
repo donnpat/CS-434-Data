@@ -127,6 +127,12 @@ DATASETS = {
         citation="Cortez, P., Cerdeira, A., Almeida, F., Matos, T. & Reis, J. (2009). Wine Quality [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C56S3T",
         files={"winequality-red.csv": UCI + "wine-quality/winequality-red.csv", "winequality.names": UCI + "wine-quality/winequality.names"},
         used_by="Lecture 10"),
+    "sms-spam": dict(
+        title="SMS Spam Collection", source="https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+        license=UCI_LICENSE,
+        citation="Almeida, T. & Hidalgo, J. (2011). SMS Spam Collection [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CC84",
+        files={f: UCI + "00228/smsspamcollection.zip#" + f for f in ["SMSSpamCollection", "readme"]},
+        used_by="Lectures 17-18"),
     "mnist": dict(
         title="MNIST handwritten digits", source="http://yann.lecun.com/exdb/mnist/ (mirror used by torchvision)",
         license="CC BY-SA 3.0 (as distributed by LeCun, Cortes & Burges)",
@@ -134,5 +140,5 @@ DATASETS = {
         files={f: "https://ossci-datasets.s3.amazonaws.com/mnist/" + f for f in
                ["train-images-idx3-ubyte.gz", "train-labels-idx1-ubyte.gz",
                 "t10k-images-idx3-ubyte.gz", "t10k-labels-idx1-ubyte.gz"]},
-        used_by="Lecture 13 (cs434.load_mnist())"),
+        used_by="Lecture 15 (cs434.load_mnist())"),
 }

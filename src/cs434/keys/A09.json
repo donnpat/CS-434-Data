@@ -177,6 +177,11 @@
   }
  },
  "5.4": {
+  "alt": {
+   "religion_f1": [
+    "e87b3a312ecc8000ecdabb0e"
+   ]
+  },
   "digits": 3,
   "gate": false,
   "hint": "model_search with the parameters from 4.2.",

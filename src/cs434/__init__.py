@@ -349,7 +349,7 @@ def check(activity: str, cid: str, value, digits: int | None = None, hint: str =
             parts[lab] = {"hash": _hash(activity, f"{cid}|{lab}", canon)}
             if aspect in ("rows", "shape"):
                 parts[lab]["show"] = shown  # the expected size may be shown: it is not an answer
-        keys[cid] = {**{k: v for k, v in keys.get(cid, {}).items() if k in ("hint", "gate")}, "digits": d, "parts": parts}
+        keys[cid] = {**{k: v for k, v in keys.get(cid, {}).items() if k in ("hint", "gate", "alt")}, "digits": d, "parts": parts}
         p.write_text(json.dumps(keys, indent=1, sort_keys=True, ensure_ascii=False))
         print(f"key recorded: {activity} {cid}")
         return True
@@ -365,7 +365,9 @@ def check(activity: str, cid: str, value, digits: int | None = None, hint: str =
         if n not in names:
             names.append(n)
         got = mine.get(lab)
-        ok = got is not None and any(_hash(activity, f"{cid}|{lab}", c) == k["hash"] for c in _neighbors(got[2], d))
+        # "alt": other hashes accepted for a part whose value differs across CPU types (e.g. A09 5.4 religion_f1)
+        accepted = {k["hash"], *key.get("alt", {}).get(lab, [])}
+        ok = got is not None and any(_hash(activity, f"{cid}|{lab}", c) in accepted for c in _neighbors(got[2], d))
         if not ok:
             aspect = lab[len(n) + 2:] if lab.startswith(n + ": ") else ""
             bad.setdefault(n, []).append((aspect, got[3] if got else None, k.get("show")))
