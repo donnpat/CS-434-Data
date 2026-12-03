@@ -1,22 +1,247 @@
 {
- "1.3": {
+ "1.1": {
   "digits": 3,
-  "hash": "88c7dc764cd3a3b7118f9038",
-  "hint": "Read xaa.dat through xai.dat and append them all."
+  "gate": true,
+  "hint": "No header row: names=header. Values are separated by spaces.",
+  "parts": {
+   "df: columns": {
+    "hash": "007f6d789586ffcc42c1bcba"
+   },
+   "df: first row": {
+    "hash": "0b4d24ccc0a6f085d3ab6f28"
+   },
+   "df: last row": {
+    "hash": "ead322e37a484e0a7b8acf99"
+   },
+   "df: missing values": {
+    "hash": "62fe0829d456e06bcd8018f5"
+   },
+   "df: rows": {
+    "hash": "a54b499b7acbe4635cddaa6c",
+    "show": "94"
+   },
+   "df: types": {
+    "hash": "107d7ed773e991d8d8753948"
+   },
+   "df: values": {
+    "hash": "3ceeef4f94bd5cdf42ed5d15"
+   }
+  }
+ },
+ "1.2": {
+  "digits": 3,
+  "gate": true,
+  "hint": "Read xab.dat through xai.dat the same way and append them all, in order.",
+  "parts": {
+   "df: columns": {
+    "hash": "15c3512bce2c02a837b0c05a"
+   },
+   "df: first row": {
+    "hash": "12e0b7b9352eec99644a76d8"
+   },
+   "df: last row": {
+    "hash": "3903a5895c7b99104668ed94"
+   },
+   "df: missing values": {
+    "hash": "f8bd1a8e6ca919ec98b3718f"
+   },
+   "df: rows": {
+    "hash": "a0a4238bd743dc853174dd75",
+    "show": "846"
+   },
+   "df: types": {
+    "hash": "3f0656022055e7201c583add"
+   },
+   "df: values": {
+    "hash": "b139d470ac98945169d8ac41"
+   }
+  }
+ },
+ "2.3": {
+  "digits": 3,
+  "gate": true,
+  "hint": "test_size=0.2, random_state=1, stratify=y.",
+  "parts": {
+   "X_test: first": {
+    "hash": "2c7e63c352476e02d3e6de45"
+   },
+   "X_test: last": {
+    "hash": "bb0ca79a8228b667b2985ca4"
+   },
+   "X_test: missing values": {
+    "hash": "0a59ed9e757a10cb5be94811"
+   },
+   "X_test: shape": {
+    "hash": "b5d2df1a604d94e0057f4630",
+    "show": "(170, 18)"
+   },
+   "X_test: type": {
+    "hash": "540b088a144c00847a8c7203"
+   },
+   "X_test: values": {
+    "hash": "c912aad54e46f44d9a5eb9f1"
+   },
+   "X_train: first": {
+    "hash": "bb32d5696d4b6755090f3aa8"
+   },
+   "X_train: last": {
+    "hash": "395c5fca71ca97949b2c6d60"
+   },
+   "X_train: missing values": {
+    "hash": "76a1e44db29b59d2ea586855"
+   },
+   "X_train: shape": {
+    "hash": "e63d0e25b4f8b3f8a6c84eae",
+    "show": "(676, 18)"
+   },
+   "X_train: type": {
+    "hash": "c250fe2c7a7ed01d395105bc"
+   },
+   "X_train: values": {
+    "hash": "7558467983186f3c6465f284"
+   },
+   "y_test: first": {
+    "hash": "029ca2ca754ced84af5e1cc1"
+   },
+   "y_test: last": {
+    "hash": "aefc4711d3b2c9e30335c932"
+   },
+   "y_test: missing values": {
+    "hash": "5f4ad551544d38c0ad471d77"
+   },
+   "y_test: shape": {
+    "hash": "9831ee808ad814f7ef981740",
+    "show": "(170,)"
+   },
+   "y_test: type": {
+    "hash": "4c60979f54bf5c33b977f04e"
+   },
+   "y_test: values": {
+    "hash": "a8ba2a073ffcb3bd26c7e5f9"
+   },
+   "y_train: first": {
+    "hash": "86fd04a03e9749a5c26afc18"
+   },
+   "y_train: last": {
+    "hash": "3629ecf78a512dae3c4fc640"
+   },
+   "y_train: missing values": {
+    "hash": "f06cbd1fd3d7a680e2030bff"
+   },
+   "y_train: shape": {
+    "hash": "ada6a21922d9a170fb875b8f",
+    "show": "(676,)"
+   },
+   "y_train: type": {
+    "hash": "377f86bc6ca6511cb4dde3e6"
+   },
+   "y_train: values": {
+    "hash": "6bbf021a1d8b159b4ad9b6fd"
+   }
+  }
  },
  "2.5": {
   "digits": 3,
-  "hash": "9fe7830838ce3e4082200ae6",
-  "hint": "StandardScaler + SVC(kernel='linear', random_state=1); test_size=0.2, random_state=1, stratify=y."
+  "gate": false,
+  "hint": "StandardScaler, then SVC(kernel='linear', random_state=1).",
+  "parts": {
+   "train accuracy": {
+    "hash": "0e69c0bd396ef0e95ee147af"
+   }
+  }
  },
- "3.5": {
+ "2.Q": {
   "digits": 3,
-  "hash": "7522c2cb6acab6e92b0d7635",
-  "hint": "Predict X_test with pipe_svm."
+  "gate": false,
+  "hint": "Compare the ranges of the features in 1.3.",
+  "optional": false,
+  "parts": {
+   "checkin_2": {
+    "hash": "3ebf5afa3d8e41e48f6ed22a"
+   }
+  }
  },
- "4.5": {
+ "3.3": {
   "digits": 3,
-  "hash": "e889dd2d7512f8cb442c7e6d",
-  "hint": "Use the GridSearchCV setup from Lecture 05."
+  "gate": false,
+  "hint": "Predict X_test with pipe_svm.",
+  "parts": {
+   "accuracy": {
+    "hash": "cbbfd45dad7a2a6b0c85ed43"
+   },
+   "y_pred: first": {
+    "hash": "ff73297ab8c6a8d35206e630"
+   },
+   "y_pred: last": {
+    "hash": "ffc1f6105debd02daea49436"
+   },
+   "y_pred: missing values": {
+    "hash": "d147d492972aa49a6f20b462"
+   },
+   "y_pred: shape": {
+    "hash": "d26bb53a7854927a6f4328d2",
+    "show": "(170,)"
+   },
+   "y_pred: type": {
+    "hash": "9c1c99d1aa22748564e2bfe8"
+   },
+   "y_pred: values": {
+    "hash": "8ed064f5c732a50734fc6f79"
+   }
+  }
+ },
+ "3.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Use average='weighted'.",
+  "parts": {
+   "f1": {
+    "hash": "77ff69419e1577b4f13ba84b"
+   },
+   "precision": {
+    "hash": "c575da4300a631aa9af0a636"
+   },
+   "recall": {
+    "hash": "ea354608c3b10e3a76350052"
+   }
+  }
+ },
+ "4.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Use the GridSearchCV setup given in 4.1.",
+  "parts": {
+   "best CV score": {
+    "hash": "ace99ab56b739c2550663e1e"
+   },
+   "best params": {
+    "hash": "49f5b8330d3d18f9323331d8"
+   },
+   "test accuracy": {
+    "hash": "e0bad2f0304f334178c77a7d"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Which data did each score come from?",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "f1b3a6d45b661fbedfc8e8a8"
+   }
+  }
+ },
+ "5.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "make_pipeline(StandardScaler(), SVC(kernel='rbf', random_state=1))",
+  "optional": true,
+  "parts": {
+   "rbf_acc": {
+    "hash": "080e1197c54306c730d3b2c9"
+   }
+  }
  }
 }

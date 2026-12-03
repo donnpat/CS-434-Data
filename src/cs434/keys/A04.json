@@ -1,22 +1,247 @@
 {
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "Read day.csv; the first line is the header.",
+  "parts": {
+   "df: columns": {
+    "hash": "20de689128660d393ae81366"
+   },
+   "df: first row": {
+    "hash": "7f14191924bfd165744da128"
+   },
+   "df: last row": {
+    "hash": "98deebe91ca454461a47ab85"
+   },
+   "df: missing values": {
+    "hash": "fda014ecbd5093d727ee6424"
+   },
+   "df: rows": {
+    "hash": "9752c7c9fd224e8728c5e4b9",
+    "show": "731"
+   },
+   "df: types": {
+    "hash": "f88cc82dc8164b4738ab3c40"
+   },
+   "df: values": {
+    "hash": "8debd09638bf7904a8644185"
+   }
+  }
+ },
  "1.4": {
   "digits": 3,
-  "hash": "d6c5388b71f65bd8a9e8e3a1",
-  "hint": "Drop 'dteday' and 'instant'."
+  "gate": true,
+  "hint": "Drop 'dteday' and 'instant'.",
+  "parts": {
+   "df: columns": {
+    "hash": "40ed4861292ff2e6d8d67703"
+   },
+   "df: first row": {
+    "hash": "b0f2d7716faaaee1fa70a4df"
+   },
+   "df: last row": {
+    "hash": "c329a2800ece94b354e0961b"
+   },
+   "df: missing values": {
+    "hash": "ee55cf5ef68ed79c90b37483"
+   },
+   "df: rows": {
+    "hash": "59e3fa4418166c967a0fa176",
+    "show": "731"
+   },
+   "df: types": {
+    "hash": "9b70118786d7f95485d0e629"
+   },
+   "df: values": {
+    "hash": "941358e1ba65508025fa1109"
+   }
+  }
+ },
+ "2.3": {
+  "digits": 3,
+  "gate": true,
+  "hint": "X is every column but the last, y the last; test_size=0.33, random_state=1.",
+  "parts": {
+   "X_test: first": {
+    "hash": "6253fa6c24faa5a077e6be34"
+   },
+   "X_test: last": {
+    "hash": "69a97188962b53f03903282b"
+   },
+   "X_test: missing values": {
+    "hash": "9ed11885b8cb568266c259e5"
+   },
+   "X_test: shape": {
+    "hash": "a9b11aa80a5174d94244a927",
+    "show": "(242, 13)"
+   },
+   "X_test: type": {
+    "hash": "7fd060a8143b92b13942ba6a"
+   },
+   "X_test: values": {
+    "hash": "9ae77fad6a59e7629ce74780"
+   },
+   "X_train: first": {
+    "hash": "42f5964406ec32f111f94266"
+   },
+   "X_train: last": {
+    "hash": "681e025ddba40d52d7afb825"
+   },
+   "X_train: missing values": {
+    "hash": "beb83a25f3dcb4d9a8a2c8aa"
+   },
+   "X_train: shape": {
+    "hash": "452bd7575524cb75434be9cf",
+    "show": "(489, 13)"
+   },
+   "X_train: type": {
+    "hash": "f22e6e06772705ba6203be81"
+   },
+   "X_train: values": {
+    "hash": "669df9eeb2a65e110fa99ce4"
+   },
+   "y_test: first": {
+    "hash": "a6888b8d0557505ee27e1a1a"
+   },
+   "y_test: last": {
+    "hash": "0cab9e53abf060eba838a1bb"
+   },
+   "y_test: missing values": {
+    "hash": "40c5e23354df817c74d944b2"
+   },
+   "y_test: shape": {
+    "hash": "e6355c934e7aeb9552bb8895",
+    "show": "(242,)"
+   },
+   "y_test: type": {
+    "hash": "b9f887ca7577ae87ed298327"
+   },
+   "y_test: values": {
+    "hash": "7e9d3f0cea9bc6cccab14cf3"
+   },
+   "y_train: first": {
+    "hash": "01b54341c420b02856f13b13"
+   },
+   "y_train: last": {
+    "hash": "f499a2643d836c353c9fee08"
+   },
+   "y_train: missing values": {
+    "hash": "3a2b54b6005bd3e0a504954b"
+   },
+   "y_train: shape": {
+    "hash": "8fcf621cd4b8ca9ad7820ff0",
+    "show": "(489,)"
+   },
+   "y_train: type": {
+    "hash": "d70bb053fa7f3b89bb405a0c"
+   },
+   "y_train: values": {
+    "hash": "82652a3c2973812a8ebbb077"
+   }
+  }
  },
  "2.5": {
   "digits": 3,
-  "hash": "73b88dad1078922f9e122e10",
-  "hint": "StandardScaler + RandomForestRegressor(n_estimators=10, max_features='sqrt', random_state=1); test_size=0.33, random_state=1."
+  "gate": false,
+  "hint": "StandardScaler, then RandomForestRegressor(n_estimators=10, max_features='sqrt', random_state=1).",
+  "parts": {
+   "test score": {
+    "hash": "b9d12b42decc696a86a9fbdb"
+   },
+   "y_pred: first": {
+    "hash": "afd40eca6b10584e7588aea6"
+   },
+   "y_pred: last": {
+    "hash": "4c5d7557b1d78509c560d729"
+   },
+   "y_pred: missing values": {
+    "hash": "e017e545ce88f73018ad28a6"
+   },
+   "y_pred: shape": {
+    "hash": "f967a034e8ad826243da4e00",
+    "show": "(242,)"
+   },
+   "y_pred: type": {
+    "hash": "e15ad5bc8f2b1f664b66cb08"
+   },
+   "y_pred: values": {
+    "hash": "835f2345ceafbdc959058cb8"
+   }
+  }
  },
  "3.6": {
   "digits": 3,
-  "hash": "b64dc9549acbb794dbe06862",
-  "hint": "error = |true - pred|, then MinMaxScaler to [0, 1]."
+  "gate": false,
+  "hint": "Columns true, pred and error; error = |true - pred|, then MinMaxScaler.",
+  "parts": {
+   "df_results: columns": {
+    "hash": "0a53083b76c42dc875175b09"
+   },
+   "df_results: first row": {
+    "hash": "e82893dc74b13fe326626a81"
+   },
+   "df_results: last row": {
+    "hash": "cf2c3ca4a48acd090af160e7"
+   },
+   "df_results: missing values": {
+    "hash": "6c67eb2caee868ec518575f8"
+   },
+   "df_results: rows": {
+    "hash": "eda2406014d0379f436fb8fb",
+    "show": "242"
+   },
+   "df_results: types": {
+    "hash": "ba473e01aea079742f686e15"
+   },
+   "df_results: values": {
+    "hash": "122f4ab07de9dd5d176416bf"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "A model that does much better on data it trained on than on new data is...",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "ccb3859e50b89e3680207584"
+   }
+  }
  },
  "5.1": {
   "digits": 3,
-  "hash": "e8477b903f590efb8495ce78",
-  "hint": "KFold(n_splits=10) on the training set; refit the pipeline on each fold."
+  "gate": false,
+  "hint": "KFold(n_splits=10) on the training set; refit the pipeline on each fold.",
+  "parts": {
+   "scores": {
+    "hash": "9379dc55040237abbb1ddeac"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "What does stratifying keep the same in every fold?",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "8df33e3a950253f12b0edf25"
+   }
+  }
+ },
+ "6.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "param_grid={'randomforestregressor__n_estimators': [10, 50, 100]}, cv=5",
+  "optional": true,
+  "parts": {
+   "best n_estimators": {
+    "hash": "2ef61cb7254c6d0690b15bfd"
+   },
+   "test score": {
+    "hash": "5e353a30083e2746b4e2069a"
+   }
+  }
  }
 }

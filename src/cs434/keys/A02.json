@@ -1,27 +1,282 @@
 {
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "The file has no header row: header=None, names=attributes.",
+  "parts": {
+   "df: columns": {
+    "hash": "a9f71ad04c9427194fa47a5a"
+   },
+   "df: first row": {
+    "hash": "3b1b038538802c4a5d64be5a"
+   },
+   "df: last row": {
+    "hash": "972e249369823bcf2aa206a9"
+   },
+   "df: missing values": {
+    "hash": "4e9ebf6dca25da81675244f6"
+   },
+   "df: rows": {
+    "hash": "b9a56204f1b6b427ede7019a",
+    "show": "32,561"
+   },
+   "df: types": {
+    "hash": "4d6089c41beb36fa062b54d9"
+   },
+   "df: values": {
+    "hash": "6a2659ed40b3ee38017264c1"
+   }
+  }
+ },
  "1.5": {
   "digits": 3,
-  "hash": "0882237a0572b1907dfd8819",
-  "hint": "Map the income strings to 0 and 1 in np.unique order."
+  "gate": true,
+  "hint": "Map the 'income' strings to 0 and 1, in np.unique order.",
+  "parts": {
+   "df: columns": {
+    "hash": "541ce3acb2a67fa14460ea5f"
+   },
+   "df: first row": {
+    "hash": "f289bd5c4251e0ee9d52b97f"
+   },
+   "df: last row": {
+    "hash": "135e26d72d8d2a3930055632"
+   },
+   "df: missing values": {
+    "hash": "bf5dc9de585a5b06337ad3b4"
+   },
+   "df: rows": {
+    "hash": "6c04fb67f6c7683cc40f55e9",
+    "show": "32,561"
+   },
+   "df: types": {
+    "hash": "2bdada43b02a2923ed3f6fb6"
+   },
+   "df: values": {
+    "hash": "5de61f657cefa749a21eb7bb"
+   }
+  }
  },
  "2.5": {
   "digits": 3,
-  "hash": "69c60d98e2cff2ff8c7d922d",
-  "hint": "Map each education string (note the leading space) to its ordinal number."
+  "gate": true,
+  "hint": "Map each 'education' string (note the leading space) to its number, as given.",
+  "parts": {
+   "df: columns": {
+    "hash": "a7b2aed5c357baf2830d09c0"
+   },
+   "df: first row": {
+    "hash": "c078f713f6b4645bde5e21fd"
+   },
+   "df: last row": {
+    "hash": "7124307b7f4f89a6fee60ca4"
+   },
+   "df: missing values": {
+    "hash": "a64965eeeb2b1458c5b19623"
+   },
+   "df: rows": {
+    "hash": "4cc09a06898e7c88fd09f2b1",
+    "show": "32,561"
+   },
+   "df: types": {
+    "hash": "0215de7c8327f2f5575512e2"
+   },
+   "df: values": {
+    "hash": "e12f21a18025a744603c9f1b"
+   }
+  }
  },
  "3.5": {
   "digits": 3,
-  "hash": "7c959544247b538f38990f82",
-  "hint": "One-hot encode 'sex', drop it, join the dummies, and rename the columns to female and male."
+  "gate": true,
+  "hint": "One-hot encode 'sex', drop 'sex', join the dummies, then rename them female and male.",
+  "parts": {
+   "df: columns": {
+    "hash": "8cc00849379624d9724a6c4c"
+   },
+   "df: first row": {
+    "hash": "8fd73405189e0005db304cca"
+   },
+   "df: last row": {
+    "hash": "15ef0ee0010265f024d3dfb1"
+   },
+   "df: missing values": {
+    "hash": "5eb7a14cb56cbb68dad572d6"
+   },
+   "df: rows": {
+    "hash": "315899841ae7db15236294a8",
+    "show": "32,561"
+   },
+   "df: types": {
+    "hash": "30f1c3ffecc745ae7170dd8b"
+   },
+   "df: values": {
+    "hash": "7fd756adfc7a545890fc37aa"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Does it make sense to say one value is *more* than another?",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "27f1263c96d05f212baf2cea"
+   }
+  }
  },
  "4.5": {
   "digits": 3,
-  "hash": "1f07f60bf173674da18d474d",
-  "hint": "After StandardScaler, each of the three columns has mean 0 and standard deviation 1."
+  "gate": true,
+  "hint": "Standardize 'hours-per-week', 'capital-gain' and 'capital-loss' with StandardScaler.",
+  "parts": {
+   "df: columns": {
+    "hash": "bc51ccd7936f11369b53bc03"
+   },
+   "df: first row": {
+    "hash": "90f6e48e1d8dc4c1716d4034"
+   },
+   "df: last row": {
+    "hash": "cfedd88d8e8620fcfab2160e"
+   },
+   "df: missing values": {
+    "hash": "95c3d6e18b902e7f9c4ddc50"
+   },
+   "df: rows": {
+    "hash": "3959a638a1d506b8d1ee8678",
+    "show": "32,561"
+   },
+   "df: types": {
+    "hash": "04e2325094612ee977daf4df"
+   },
+   "df: values": {
+    "hash": "1b570a5eb3cb8d8fb98fca13"
+   }
+  }
  },
  "5.5": {
   "digits": 3,
-  "hash": "9dc5f0aa99ca8851fbd537b0",
-  "hint": "Split with test_size=0.3, random_state=0, stratify=y."
+  "gate": true,
+  "hint": "X is the first 13 columns, y is 'income'; test_size=0.3, random_state=0, stratify=y.",
+  "parts": {
+   "X_test: first": {
+    "hash": "025856d3af610a0f75218e9b"
+   },
+   "X_test: last": {
+    "hash": "a3dad682bc06359741e36de5"
+   },
+   "X_test: missing values": {
+    "hash": "c691b0dc653ca9ec7e7032a3"
+   },
+   "X_test: shape": {
+    "hash": "bd0b49bdff35769f944948ca",
+    "show": "(9769, 13)"
+   },
+   "X_test: type": {
+    "hash": "44a68618489ccb9931f64a34"
+   },
+   "X_test: values": {
+    "hash": "965cfa37f589d3868f0b96a9"
+   },
+   "X_train: first": {
+    "hash": "fd337b15916cd05ba85c0f2c"
+   },
+   "X_train: last": {
+    "hash": "2b4172dbd6e8cfe303698200"
+   },
+   "X_train: missing values": {
+    "hash": "8896d1c9ee759ade8464b6fd"
+   },
+   "X_train: shape": {
+    "hash": "ac95635ed8dce2fb01435215",
+    "show": "(22792, 13)"
+   },
+   "X_train: type": {
+    "hash": "eb43b749cbb2337d5e13af78"
+   },
+   "X_train: values": {
+    "hash": "58b14d30de749201c2aaf1d8"
+   },
+   "y_test: first": {
+    "hash": "e8a56d6763afb4b6cf6ca204"
+   },
+   "y_test: last": {
+    "hash": "7461c41b6e6b37273ab7a38d"
+   },
+   "y_test: missing values": {
+    "hash": "249eca236c4f90a6ce9e3d32"
+   },
+   "y_test: shape": {
+    "hash": "8252f69922c0e103d6c301d6",
+    "show": "(9769,)"
+   },
+   "y_test: type": {
+    "hash": "b2183a48d7c98324bf9ddf30"
+   },
+   "y_test: values": {
+    "hash": "c96c654305ad4da31089ea4f"
+   },
+   "y_train: first": {
+    "hash": "ac84464d8b86bc743c5943e8"
+   },
+   "y_train: last": {
+    "hash": "946de428c8f9f54aa9f9c6a7"
+   },
+   "y_train: missing values": {
+    "hash": "9c9b5961d15521bf172fce4a"
+   },
+   "y_train: shape": {
+    "hash": "9db957f49b0f39ecd466fd97",
+    "show": "(22792,)"
+   },
+   "y_train: type": {
+    "hash": "417202f0f142a74e4a56e61a"
+   },
+   "y_train: values": {
+    "hash": "f033a0c38cf5896c16b37806"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "About a quarter of the adults earn over $50K. What should that be in each set?",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "0e42c41136d8a399c343b076"
+   }
+  }
+ },
+ "6.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "pd.get_dummies(df['race'])",
+  "optional": true,
+  "parts": {
+   "df_race: columns": {
+    "hash": "7e2739f507221e6b4ccc6a48"
+   },
+   "df_race: first row": {
+    "hash": "006552bcef90179677b6a08d"
+   },
+   "df_race: last row": {
+    "hash": "604f3e638fd5573175f03181"
+   },
+   "df_race: missing values": {
+    "hash": "52c09eff1507f54d526f1b0a"
+   },
+   "df_race: rows": {
+    "hash": "a4f9dff02ffe5baa2937934f",
+    "show": "32,561"
+   },
+   "df_race: types": {
+    "hash": "3dfa9e6bc7eb91831dca7615"
+   },
+   "df_race: values": {
+    "hash": "4979c7de7df4829137f6e1ec"
+   }
+  }
  }
 }

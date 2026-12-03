@@ -3,7 +3,7 @@
     import cs434
     cs434.setup()                       # versions vs. course pins, seeds, where we are running
     url = cs434.data_url('wine', 'wine.data')
-    cs434.check('A07', '3.2', lambda: df_results.shape)   # activity checkpoint
+    cs434.check('A06', '3.5', lambda: {'df_results': df_results})   # activity checkpoint
 
 Works the same in Colab, VS Code (local Jupyter) and Gradescope. Standard library only; numpy, pandas and
 torch are used when present.
@@ -188,19 +188,141 @@ def _keys(activity: str) -> dict:
         return {}
 
 
+# ------------------------------------------------------------------------------------------- checkpoints
+def _kind(dtype) -> str:
+    """A platform-independent name for a column or array type."""
+    name = str(dtype)
+    if name == "category":
+        return "category"
+    if name.startswith("datetime"):
+        return "datetime"
+    return {"i": "int", "u": "int", "f": "float", "b": "bool", "c": "complex", "M": "datetime"}.get(
+        getattr(dtype, "kind", "O"), "text")
+
+
+def _total(v, digits: int):
+    """A column total that survives summation order: 6 significant figures, then rounded like any float."""
+    if isinstance(v, int):
+        return v
+    v = float(f"{float(v):.6g}")
+    r = round(v, digits)
+    return 0.0 if r == 0 else r
+
+
+def _col_summary(col, digits: int):
+    import pandas as pd
+    s = pd.Series(col)
+    if pd.api.types.is_bool_dtype(s):
+        return int(s.sum())
+    if pd.api.types.is_numeric_dtype(s):
+        t = s.sum()
+        return int(t) if pd.api.types.is_integer_dtype(s) else _total(t, digits)
+    return sorted(int(n) for n in s.astype(str).value_counts())  # text: how many of each value
+
+
+def _profile(obj, digits: int):
+    """Check a dataframe, series or array by its parts: [(aspect, canonical value, what to show)]."""
+    import numpy as np
+    import pandas as pd
+    if isinstance(obj, pd.DataFrame):
+        n, miss = len(obj), int(obj.isna().sum().sum())
+        cols = [obj.iloc[:, j] for j in range(obj.shape[1])]
+        return [("rows", n, f"{n:,}"),
+                ("columns", [str(c) for c in obj.columns], _short([str(c) for c in obj.columns], 90)),
+                ("types", [_kind(t) for t in obj.dtypes], None),
+                ("missing values", miss, f"{miss:,}"),
+                ("first row", _canon(obj.iloc[0].tolist(), digits) if n else None, None),
+                ("last row", _canon(obj.iloc[-1].tolist(), digits) if n else None, None),
+                ("values", [_col_summary(c, digits) for c in cols], None)]
+    if isinstance(obj, pd.Series):
+        n, miss = len(obj), int(obj.isna().sum())
+        return [("rows", n, f"{n:,}"), ("type", _kind(obj.dtype), _kind(obj.dtype)),
+                ("missing values", miss, f"{miss:,}"),
+                ("first", _canon(obj.iloc[0], digits) if n else None, None),
+                ("last", _canon(obj.iloc[-1], digits) if n else None, None),
+                ("values", _col_summary(obj, digits), None)]
+    a = np.asarray(obj)
+    miss = int(pd.isna(a).sum()) if a.size else 0
+    out = [("shape", list(a.shape), str(tuple(a.shape))), ("type", _kind(a.dtype), _kind(a.dtype)),
+           ("missing values", miss, f"{miss:,}")]
+    if a.ndim >= 1 and len(a):
+        out += [("first", _canon(a[0], digits), None), ("last", _canon(a[-1], digits), None)]
+    if a.ndim == 2:
+        out.append(("values", [_col_summary(a[:, j], digits) for j in range(a.shape[1])], None))
+    elif a.ndim == 1:
+        out.append(("values", _col_summary(a, digits), None))
+    return out
+
+
+_ASPECTS = ["rows", "shape", "columns", "type", "types", "missing values", "first row", "first", "last row", "last", "values"]
+_STRUCTURE = {"rows", "shape", "columns", "type", "types", "missing values"}  # reported first, on their own
+
+
+def _is_data(v) -> bool:
+    try:
+        import numpy as np
+        import pandas as pd
+        return isinstance(v, (pd.DataFrame, pd.Series)) or (isinstance(v, np.ndarray) and v.ndim >= 1)
+    except ImportError:
+        return False
+
+
+def _parts(value, digits: int):
+    """[(name, aspect, canonical, shown)]. A dict answer is checked name by name; data are checked by aspect."""
+    items = value.items() if isinstance(value, dict) else [("answer", value)]
+    out = []
+    for name, v in items:
+        if _is_data(v):
+            out += [(str(name), a, c, sh) for a, c, sh in _profile(v, digits)]
+        else:
+            out.append((str(name), "", _canon(v, digits), _short(v, 80)))
+    return out
+
+
+def _label(name: str, aspect: str) -> str:
+    return f"{name}: {aspect}" if aspect else name
+
+
+def _fail(activity: str, cid: str, msg: str, key: dict | None, hint: str) -> bool:
+    _results[(activity, cid)] = False
+    print(f"[✗] Checkpoint {cid} not yet" + (f": {msg}" if msg and not msg.startswith("\n") else "." + msg))
+    if hint:
+        print(f"    Hint: {hint}")
+    _gate_notes(activity, cid, key)
+    return False
+
+
+def _gate_notes(activity: str, cid: str, key: dict | None):
+    if key and key.get("gate"):
+        print("    STOP: the tasks after this one use this data. Fix this checkpoint before you go on.")
+    keys = _keys(activity)
+    earlier = [c for c, k in keys.items() if k.get("gate") and _order(c) < _order(cid)
+               and _results.get((activity, c)) is False]
+    if earlier:
+        print(f"    Checkpoint {', '.join(earlier)} hasn't passed yet. This one depends on it: fix that first.")
+
+
+def _order(cid: str):
+    return tuple((0, int(x), "") if x.isdigit() else (1, 0, x) for x in cid.split("."))
+
+
 def check(activity: str, cid: str, value, digits: int | None = None, hint: str = "") -> bool:
     """Check an activity answer against its hashed key and print the result.
 
-    Pass the answer as a lambda (check('A01', '1.5', lambda: len(df))): a variable that doesn't exist yet then
-    gives a message instead of an error. Hints are stored with the keys and printed only when an answer is not
-    right yet (a `hint` argument overrides the stored one).
+        cs434.check('A13', '3.4', lambda: {'score_tol': score_tol, 'score_noreg': score_noreg})
+        cs434.check('A01', '1.1', lambda: {'df': df})
+
+    - Pass the answer as a lambda: a variable that doesn't exist yet then gives a message instead of an error.
+    - A dict is checked part by part, and the result says which parts are not right yet.
+    - A dataframe, series or array is checked by its rows (shape), column names, types, missing values, first
+      and last rows, and column totals, so a dropped header, lost rows or a wrong type is named.
+    - Hints are stored with the keys and printed only when something is not right yet. A gate checkpoint
+      (after loading or cleaning data) says to stop and fix it, and later checkpoints point back to it.
 
     When the environment variable CS434_MAKE_KEYS names a folder, record the key instead (run on the
     solution notebook by the course's tools)."""
     make = os.environ.get("CS434_MAKE_KEYS")
     key = None if make else _keys(activity).get(cid)
-    hint = hint or (key or {}).get("hint", "")
-    tip = f"\n    Hint: {hint}" if hint else ""
     if callable(value):
         try:
             value = value()
@@ -208,20 +330,26 @@ def check(activity: str, cid: str, value, digits: int | None = None, hint: str =
             if make:
                 raise
             name = str(e).split("'")[1] if "'" in str(e) else str(e)
-            print(f"[✗] Checkpoint {cid} not yet: `{name}` doesn't exist yet. Run the tasks above first.")
-            _results[(activity, cid)] = False
-            return False
+            h = (key or {}).get("hint", "")
+            return _fail(activity, cid, f"`{name}` doesn't exist yet. Run the tasks above; if one stopped with an "
+                         "error, fix that first.", key, hint or (h if isinstance(h, str) else h.get("", "")))
         except Exception as e:
             if make:
                 raise
-            print(f"[✗] Checkpoint {cid} not yet: computing your answer failed ({type(e).__name__}: {e}).{tip}")
-            _results[(activity, cid)] = False
-            return False
+            h = (key or {}).get("hint", "")
+            return _fail(activity, cid, f"computing your answer failed ({type(e).__name__}: {e}).", key,
+                         hint or (h if isinstance(h, str) else h.get("", "")))
     if make:
-        digits = _DIGITS if digits is None else digits
+        d = _DIGITS if digits is None else digits
         p = Path(make) / f"{activity}.json"
         keys = json.loads(p.read_text()) if p.exists() else {}
-        keys[cid] = {**keys.get(cid, {}), "digits": digits, "hash": _hash(activity, cid, _canon(value, digits))}
+        parts = {}
+        for name, aspect, canon, shown in _parts(value, d):
+            lab = _label(name, aspect)
+            parts[lab] = {"hash": _hash(activity, f"{cid}|{lab}", canon)}
+            if aspect in ("rows", "shape"):
+                parts[lab]["show"] = shown  # the expected size may be shown: it is not an answer
+        keys[cid] = {**{k: v for k, v in keys.get(cid, {}).items() if k in ("hint", "gate")}, "digits": d, "parts": parts}
         p.write_text(json.dumps(keys, indent=1, sort_keys=True, ensure_ascii=False))
         print(f"key recorded: {activity} {cid}")
         return True
@@ -229,13 +357,46 @@ def check(activity: str, cid: str, value, digits: int | None = None, hint: str =
         print(f"[?] {activity} {cid}: no answer key for this checkpoint yet.")
         return False
     d = key["digits"] if digits is None else digits
-    ok = any(_hash(activity, cid, c) == key["hash"] for c in _neighbors(_canon(value, d), d))
-    _results[(activity, cid)] = ok
-    if ok:
+    mine = {_label(n, a): (n, a, c, sh) for n, a, c, sh in _parts(value, d)}
+    bad: dict = {}  # name -> [(aspect, shown, expected)]
+    names: list = []
+    for lab, k in key["parts"].items():
+        n = lab.split(": ")[0] if lab not in mine else mine[lab][0]
+        if n not in names:
+            names.append(n)
+        got = mine.get(lab)
+        ok = got is not None and any(_hash(activity, f"{cid}|{lab}", c) == k["hash"] for c in _neighbors(got[2], d))
+        if not ok:
+            aspect = lab[len(n) + 2:] if lab.startswith(n + ": ") else ""
+            bad.setdefault(n, []).append((aspect, got[3] if got else None, k.get("show")))
+    if not bad:
+        _results[(activity, cid)] = True
         print(f"[✓] Checkpoint {cid} passed.")
-    else:
-        print(f"[✗] Checkpoint {cid} not yet. Your answer: {_short(value)}{tip}")
-    return ok
+        return True
+    lines = []
+    for n, aspects in bad.items():
+        shown = []
+        structural = [x for x in aspects if x[0] in _STRUCTURE]
+        aspects = sorted(structural or aspects, key=lambda x: _ASPECTS.index(x[0]) if x[0] in _ASPECTS else 99)
+        for aspect, yours, expected in aspects:
+            if aspect in ("rows", "shape") and expected is not None:
+                shown.append(f"{aspect} (yours: {yours}, expected: {expected})")
+            elif aspect:
+                shown.append(aspect)
+        if shown:
+            lines.append(f"    ✗ {n}: " + ", ".join(shown))
+        else:
+            yours = aspects[0][1]
+            lines.append(f"    ✗ {n}" + (f" (yours: {yours})" if yours is not None else " (missing)"))
+    stored = key.get("hint", "")
+    if not hint:
+        if isinstance(stored, dict):
+            hint = " ".join(stored[n] for n in bad if n in stored) or stored.get("", "")
+        else:
+            hint = stored
+    right = len(names) - len(bad)
+    msg = f"{right} of {len(names)} right." if len(names) > 1 else ""
+    return _fail(activity, cid, msg + "\n" + "\n".join(lines), key, hint)
 
 
 def _short(value, n: int = 120) -> str:
@@ -244,9 +405,18 @@ def _short(value, n: int = 120) -> str:
 
 
 def summary(activity: str | None = None) -> dict:
-    """Checkpoints passed in this session: {'passed': n, 'total': m, 'ids': [...]}."""
+    """Checkpoints passed in this session. An activity is complete when the number passed reaches the number of
+    required checkpoints; optional checkpoints (the "If you finish early" exercise) count toward it too."""
     items = {k: v for k, v in _results.items() if activity is None or k[0] == activity}
-    passed = sorted(cid for (a, cid), ok in items.items() if ok)
-    total = len(_keys(activity)) if activity else len(items)
-    print(f"{len(passed)} of {total} checkpoints passed.")
-    return {"passed": len(passed), "total": total, "ids": passed}
+    passed = sorted((cid for (a, cid), ok in items.items() if ok), key=_order)
+    if activity:
+        keys = _keys(activity)
+        required = sum(1 for k in keys.values() if not k.get("optional"))
+        optional = len(keys) - required
+    else:
+        required, optional = len(items), 0
+    done = len(passed) >= required
+    print(f"{len(passed)} checkpoint{'' if len(passed) == 1 else 's'} passed; {required} needed"
+          + (f" (the optional one counts too)" if optional == 1 else f" (the {optional} optional ones count too)" if optional else "") + ".")
+    print("[✓] Activity complete." if done else f"    {required - len(passed)} to go.")
+    return {"passed": len(passed), "required": required, "optional": optional, "complete": done, "ids": passed}

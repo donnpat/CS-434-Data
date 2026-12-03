@@ -1,22 +1,180 @@
 {
  "1.3": {
   "digits": 3,
-  "hash": "26e288511474f55751d5fc22",
-  "hint": "Rename the last two columns, then convert degrees to radians."
+  "gate": true,
+  "hint": "header=None; rename the last two columns latitude and longitude; convert both to radians once.",
+  "parts": {
+   "df: columns": {
+    "hash": "25c73152467c0053a9f0fcfc"
+   },
+   "df: first row": {
+    "hash": "04ca0acd0b22b1fbc90e854d"
+   },
+   "df: last row": {
+    "hash": "f553fca3b42d3e45b51040d4"
+   },
+   "df: missing values": {
+    "hash": "c14129b1cb4fb4bb97e3be74"
+   },
+   "df: rows": {
+    "hash": "82fdd1a2f016b66a741ec3c7",
+    "show": "1,059"
+   },
+   "df: types": {
+    "hash": "72d3ad3ffc78aacf03cf433b"
+   },
+   "df: values": {
+    "hash": "64ef7885f3f42fd8635f24e1"
+   }
+  }
+ },
+ "2.2": {
+  "digits": 3,
+  "gate": true,
+  "hint": "X is every column but the last two.",
+  "parts": {
+   "X: first": {
+    "hash": "6a512e748a4c0ea766dad82d"
+   },
+   "X: last": {
+    "hash": "13348c8ad92ab7076c2076a0"
+   },
+   "X: missing values": {
+    "hash": "aa9838388328de93ae75d871"
+   },
+   "X: shape": {
+    "hash": "b1a2c07558c62dcb151c1b43",
+    "show": "(1059, 68)"
+   },
+   "X: type": {
+    "hash": "2e2b0c6fb583431fbe3cd8a1"
+   },
+   "X: values": {
+    "hash": "4bb424d298ca43f5e0382641"
+   },
+   "y_lat: first": {
+    "hash": "c2c65a308e3d5237dec3d0be"
+   },
+   "y_lat: last": {
+    "hash": "eaac09b1e52aa554897a4bc4"
+   },
+   "y_lat: missing values": {
+    "hash": "495974bb2d2c234a775dad01"
+   },
+   "y_lat: shape": {
+    "hash": "34f4a7e6652737e4c4ee167e",
+    "show": "(1059,)"
+   },
+   "y_lat: type": {
+    "hash": "8416d537c07252d4332fe7ca"
+   },
+   "y_lat: values": {
+    "hash": "ff2c2bdf362e0fb421da50c9"
+   },
+   "y_lon: first": {
+    "hash": "85169d48cea314a7b8d0361d"
+   },
+   "y_lon: last": {
+    "hash": "e9ae76556c1d765073c0ade9"
+   },
+   "y_lon: missing values": {
+    "hash": "0fc3be703d69cc67653be8b0"
+   },
+   "y_lon: shape": {
+    "hash": "c3071fa093546805678efc1e",
+    "show": "(1059,)"
+   },
+   "y_lon: type": {
+    "hash": "247a87ed91a07c00065b162f"
+   },
+   "y_lon: values": {
+    "hash": "6907eb7091f922f16b8f2b39"
+   }
+  }
  },
  "3.4": {
   "digits": 3,
-  "hash": "3f292d18318a8b5bb2eaae8a",
-  "hint": "KNeighborsRegressor(n_neighbors=19, metric='chebyshev') after StandardScaler; 10-fold CV."
+  "gate": false,
+  "hint": "KNeighborsRegressor(n_neighbors=19, metric='chebyshev') after StandardScaler; 10-fold CV.",
+  "parts": {
+   "r_lat": {
+    "hash": "d13a7a61d7f9a239ea24c420"
+   },
+   "r_lon": {
+    "hash": "a7ea4c5530e13f2bbb59850f"
+   }
+  }
+ },
+ "4.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "PCA keeps half of the 68 features.",
+  "parts": {
+   "components (lat)": {
+    "hash": "8ce60d2f5749732005e2a04e"
+   },
+   "components (lon)": {
+    "hash": "cc4fd1eb33b8937f657a9ad9"
+   }
+  }
  },
  "4.4": {
   "digits": 3,
-  "hash": "ce06ee77a987a6b8aa95c80b",
-  "hint": "Add PCA(34, random_state=1) between the scaler and the regressor."
+  "gate": false,
+  "hint": "Add PCA(34, random_state=1) between the scaler and the regressor.",
+  "parts": {
+   "r_lat": {
+    "hash": "c409e21434f046191ffb78c3"
+   },
+   "r_lon": {
+    "hash": "33c1fda90a1111b04fe24592"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "The model did about as well with half the inputs.",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "1ed9681f6c233d17422307a5"
+   }
+  }
  },
  "5.6": {
   "digits": 3,
-  "hash": "488deb9e004ae3c36610acbc",
-  "hint": "Sum the explained variance ratios of each PCA."
+  "gate": false,
+  "hint": "Sum the explained variance ratios of each PCA.",
+  "parts": {
+   "lat_sum": {
+    "hash": "a0d5ef04865a6644ae12a30e"
+   },
+   "lon_sum": {
+    "hash": "5b1273e0d691066b5935304a"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Is PCA supervised or unsupervised?",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "a3465a5d86d1330495b4f37e"
+   }
+  }
+ },
+ "6.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "np.argmax(cum_var >= 0.9) is the position of the first True; add 1.",
+  "optional": true,
+  "parts": {
+   "n90": {
+    "hash": "3f72b402d9718de65f2e12f3"
+   }
+  }
  }
 }

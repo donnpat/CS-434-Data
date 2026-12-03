@@ -1,27 +1,241 @@
 {
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "No header row: names=header.",
+  "parts": {
+   "df: columns": {
+    "hash": "544958690bd57d4a13f79408"
+   },
+   "df: first row": {
+    "hash": "1ebc5a3a17f13cdec0f1b2ed"
+   },
+   "df: last row": {
+    "hash": "2a7d79e8e35e44c9f3e8f01b"
+   },
+   "df: missing values": {
+    "hash": "62c0e4b1b8831bd9bd3f9155"
+   },
+   "df: rows": {
+    "hash": "760f251fed45ca69cb470a1a",
+    "show": "5,456"
+   },
+   "df: types": {
+    "hash": "52c2ef2217c65c48bfa76605"
+   },
+   "df: values": {
+    "hash": "83c42ccc5228fe43ad52595d"
+   }
+  }
+ },
  "1.4": {
   "digits": 3,
-  "hash": "a625b51e880c9165685f4076",
-  "hint": "test_size=0.2, random_state=1, stratify=y."
+  "gate": true,
+  "hint": "X is the 24 sensor columns, y is Class; test_size=0.2, random_state=1, stratify=y.",
+  "parts": {
+   "X_test: first": {
+    "hash": "3f6b2477e67435c3808bd094"
+   },
+   "X_test: last": {
+    "hash": "acde992646398c5fae480b38"
+   },
+   "X_test: missing values": {
+    "hash": "6981715eb13bfe52dbe451ab"
+   },
+   "X_test: shape": {
+    "hash": "f0abaa24ec7bf987bd2b895f",
+    "show": "(1092, 24)"
+   },
+   "X_test: type": {
+    "hash": "45a35058e1060d8992961f1f"
+   },
+   "X_test: values": {
+    "hash": "f05a8afa1cf51b715499748d"
+   },
+   "X_train: first": {
+    "hash": "1883cf284e30b2d032a06098"
+   },
+   "X_train: last": {
+    "hash": "63fbaf1b19caf75224e6c865"
+   },
+   "X_train: missing values": {
+    "hash": "936ef78c45fbbe059ac5b3cf"
+   },
+   "X_train: shape": {
+    "hash": "a283a9ec5e2ef0bee508e58d",
+    "show": "(4364, 24)"
+   },
+   "X_train: type": {
+    "hash": "e7ec71a5da6fa30cac3aaabf"
+   },
+   "X_train: values": {
+    "hash": "b59fa320a7994d231872a588"
+   },
+   "y_test: first": {
+    "hash": "f0a80e99a5bdbdf88c886bc5"
+   },
+   "y_test: last": {
+    "hash": "af6816eca6b990e4b3d94dda"
+   },
+   "y_test: missing values": {
+    "hash": "5ade87c12b70b436b34d8704"
+   },
+   "y_test: shape": {
+    "hash": "9531c875c94a007212bc43d5",
+    "show": "(1092,)"
+   },
+   "y_test: type": {
+    "hash": "dd9a627c56bfefd36dd37a63"
+   },
+   "y_test: values": {
+    "hash": "9ea74aa54b507c5764379c33"
+   },
+   "y_train: first": {
+    "hash": "8cf05b0613014c4bffa5a922"
+   },
+   "y_train: last": {
+    "hash": "3146a402dac0afe6a93460d2"
+   },
+   "y_train: missing values": {
+    "hash": "6469c7ad1d9f87102791a0c9"
+   },
+   "y_train: shape": {
+    "hash": "1449d54e5dab94adbeaa196f",
+    "show": "(4364,)"
+   },
+   "y_train: type": {
+    "hash": "9888b94797bc701de2f26d93"
+   },
+   "y_train: values": {
+    "hash": "431c1ee039de144f77121785"
+   }
+  }
  },
  "2.5": {
   "digits": 3,
-  "hash": "0779b4f02f53100d91d2edb9",
-  "hint": "Perceptron(tol=1e-03, penalty='l1', random_state=1, shuffle=True); score on the test set."
+  "gate": false,
+  "hint": "Perceptron(tol=1e-03, penalty='l1', random_state=1, shuffle=True); score on the test set.",
+  "parts": {
+   "score_prc": {
+    "hash": "e9e790903877e132f47c2eb8"
+   },
+   "y_preds_prc: first": {
+    "hash": "af7161cc325ffac4b88d3f3f"
+   },
+   "y_preds_prc: last": {
+    "hash": "72843f64b7e81777a8cd28c1"
+   },
+   "y_preds_prc: missing values": {
+    "hash": "56e6b12b08bd1f033217a70a"
+   },
+   "y_preds_prc: shape": {
+    "hash": "b387aaf0e1bf05b2aac3d1f1",
+    "show": "(1092,)"
+   },
+   "y_preds_prc: type": {
+    "hash": "833ae701703e509574b9f17a"
+   },
+   "y_preds_prc: values": {
+    "hash": "0a01fe86f7160aa26c7dede1"
+   }
+  }
+ },
+ "2.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "This dataset was built to test exactly that.",
+  "optional": false,
+  "parts": {
+   "checkin_2": {
+    "hash": "eebd07136cf118203c76c75b"
+   }
+  }
  },
  "3.4": {
   "digits": 3,
-  "hash": "2a24f6ad35d94a2f2fe61623",
-  "hint": "Change one setting at a time from 2.3; 3.4 trains on X_sorted, y_sorted."
+  "gate": false,
+  "hint": {
+   "score_noreg": "Only remove penalty.",
+   "score_sorted": "shuffle=False, trained on X_sorted and y_sorted.",
+   "score_tol": "Only change tol to 1e-01."
+  },
+  "parts": {
+   "score_noreg": {
+    "hash": "4fa35d04670c3d6efdd71d44"
+   },
+   "score_sorted": {
+    "hash": "9878802042fa88133e20543e"
+   },
+   "score_tol": {
+    "hash": "6b494aae750b65061ac39165"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Compare `score_tol` with your baseline in 2.4.",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "df13c679a3693c7a80a9161e"
+   }
+  }
  },
  "4.3": {
   "digits": 3,
-  "hash": "b549afe9f3a7853813f2c58a",
-  "hint": "MLPClassifier(random_state=1, max_iter=500); score on the test set."
+  "gate": false,
+  "hint": "MLPClassifier(random_state=1, max_iter=500).",
+  "parts": {
+   "score_mlp": {
+    "hash": "93917ffa176d017d04c2d978"
+   },
+   "y_preds_mlp: first": {
+    "hash": "f6d9bf96f06063cd1ce257cb"
+   },
+   "y_preds_mlp: last": {
+    "hash": "8ab7d4b331762a190da69365"
+   },
+   "y_preds_mlp: missing values": {
+    "hash": "d2d3a2153ccfdc1ed70dd6cf"
+   },
+   "y_preds_mlp: shape": {
+    "hash": "5187c2eb551a60773401edfd",
+    "show": "(1092,)"
+   },
+   "y_preds_mlp: type": {
+    "hash": "9bf2a159293b28eb90c0dae0"
+   },
+   "y_preds_mlp: values": {
+    "hash": "4ef661239e861d70ef97a3a6"
+   }
+  }
  },
  "5.5": {
   "digits": 3,
-  "hash": "33f1d22f6a303362c0522669",
-  "hint": "Use the trained clf_mlp."
+  "gate": false,
+  "hint": "Use the trained clf_mlp.",
+  "parts": {
+   "n_layers_": {
+    "hash": "286f0494530936dd41fc39d5"
+   },
+   "n_outputs_": {
+    "hash": "f1d2d035cc4a7ef3bfe6899e"
+   },
+   "weight shapes": {
+    "hash": "dfa80bbfe87601f33cc6af32"
+   }
+  }
+ },
+ "6.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "make_pipeline(StandardScaler(), MLPClassifier(random_state=1, max_iter=500))",
+  "optional": true,
+  "parts": {
+   "score_mlp_sc": {
+    "hash": "f3e6f3e1b592e981d223f34c"
+   }
+  }
  }
 }

@@ -1,22 +1,211 @@
 {
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "No header row: names=header. Values are separated by runs of spaces: sep=r'\\s+'.",
+  "parts": {
+   "df: columns": {
+    "hash": "053a1ffd7906dd5202879fe8"
+   },
+   "df: first row": {
+    "hash": "bb2b0e2e9c096d3487772392"
+   },
+   "df: last row": {
+    "hash": "049ce77b70491f7e6de5c039"
+   },
+   "df: missing values": {
+    "hash": "0c928e695bac83afa4849f99"
+   },
+   "df: rows": {
+    "hash": "bdcad2abb10d71d833ac41f4",
+    "show": "1,484"
+   },
+   "df: types": {
+    "hash": "fd02e72ec9c225c9bb9857d0"
+   },
+   "df: values": {
+    "hash": "74347e12b4be1239c1c5d606"
+   }
+  }
+ },
  "2.3": {
   "digits": 3,
-  "hash": "2d944788c0dee0f45a6e00ff",
-  "hint": "test_size=0.2, random_state=1, stratify=y."
+  "gate": true,
+  "hint": "test_size=0.2, random_state=1, stratify=y.",
+  "parts": {
+   "X_test: first": {
+    "hash": "8e79560ae676eb3e15bd6cb8"
+   },
+   "X_test: last": {
+    "hash": "199c5c6157921436ac878a41"
+   },
+   "X_test: missing values": {
+    "hash": "0a0117246d8c53b901b4867e"
+   },
+   "X_test: shape": {
+    "hash": "250a283a7aa3a62683b03168",
+    "show": "(297, 8)"
+   },
+   "X_test: type": {
+    "hash": "def30d1659f24f7451cebaad"
+   },
+   "X_test: values": {
+    "hash": "c0a779e163ffeb0587045c5a"
+   },
+   "X_train: first": {
+    "hash": "0143f67ef666b76a3470a55c"
+   },
+   "X_train: last": {
+    "hash": "782276c16ea89c92a1bae9e6"
+   },
+   "X_train: missing values": {
+    "hash": "46394930722060bc118120c2"
+   },
+   "X_train: shape": {
+    "hash": "0aabdebe99d9acf515251b56",
+    "show": "(1187, 8)"
+   },
+   "X_train: type": {
+    "hash": "474fb6d433bb872e476e154d"
+   },
+   "X_train: values": {
+    "hash": "8731d6bfbbb598fdb99fbf1b"
+   },
+   "y_test: first": {
+    "hash": "83011721c186feaf9340a477"
+   },
+   "y_test: last": {
+    "hash": "225f069afe30937505684e69"
+   },
+   "y_test: missing values": {
+    "hash": "fd25019e5a67d4c86d6a932e"
+   },
+   "y_test: shape": {
+    "hash": "eff0fd67f9a208f491ab9060",
+    "show": "(297,)"
+   },
+   "y_test: type": {
+    "hash": "ee07d6780ca1ade51dbec2af"
+   },
+   "y_test: values": {
+    "hash": "999dd8f709f930cb468c9b6e"
+   },
+   "y_train: first": {
+    "hash": "e8d117e93e86753b5226e4ca"
+   },
+   "y_train: last": {
+    "hash": "73a1fbeced27f36fdf745750"
+   },
+   "y_train: missing values": {
+    "hash": "5ca18a10637cb800b0863e0d"
+   },
+   "y_train: shape": {
+    "hash": "1e5c3009bf77759f91d7187a",
+    "show": "(1187,)"
+   },
+   "y_train: type": {
+    "hash": "d9d4a18a9fb08675881b2aa9"
+   },
+   "y_train: values": {
+    "hash": "957ad762efed0dbf20d816eb"
+   }
+  }
  },
  "3.5": {
   "digits": 3,
-  "hash": "a8f87c65c20077727286c2b3",
-  "hint": "Call train_and_test with k=11."
+  "gate": false,
+  "hint": "Call train_and_test with k=11; use average='weighted' and zero_division=0.",
+  "parts": {
+   "f1": {
+    "hash": "3038576f1a04ce6fdaf24804"
+   },
+   "precision": {
+    "hash": "3e2dd267c8ae6a61d596f4a6"
+   },
+   "recall": {
+    "hash": "11d874834063617e6ff930ca"
+   },
+   "score": {
+    "hash": "ce4f61b05a236e32919bf0f5"
+   },
+   "y_pred: first": {
+    "hash": "410a267a63ca294f8c06c396"
+   },
+   "y_pred: last": {
+    "hash": "76623e21268d677550e6c6c5"
+   },
+   "y_pred: missing values": {
+    "hash": "a557858f26ba504c110de219"
+   },
+   "y_pred: shape": {
+    "hash": "edfcc6baf61f31c422f444b2",
+    "show": "(297,)"
+   },
+   "y_pred: type": {
+    "hash": "8253e95bb446f55af4921856"
+   },
+   "y_pred: values": {
+    "hash": "3f01864e6da25df34001673f"
+   }
+  }
  },
  "4.3": {
   "digits": 3,
-  "hash": "21106281911cbd651e462b6a",
-  "hint": "k = sqrt(number of training examples), rounded to an odd number."
+  "gate": false,
+  "hint": "k = sqrt(number of training examples), rounded to an odd number.",
+  "parts": {
+   "k": {
+    "hash": "9240a927ddd5b5a2b78d8d77"
+   },
+   "result": {
+    "hash": "6cdc2bf634ce64e3d673d684"
+   }
+  }
  },
  "5.4": {
   "digits": 3,
-  "hash": "2c502a9cf270052d754e309b",
-  "hint": "Try every odd k from 1 to 99."
+  "gate": false,
+  "hint": "Try every odd k from 1 to 99.",
+  "parts": {
+   "k_results": {
+    "hash": "5e87cddd401ac92265473502"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "With k=1, one mislabeled neighbor decides the prediction.",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "fef100f71d6f21ededc97104"
+   }
+  }
+ },
+ "5.Q2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "What should a test set measure, and what did we use it for here?",
+  "optional": false,
+  "parts": {
+   "checkin_5b": {
+    "hash": "22682a717dadb24022109bd7"
+   }
+  }
+ },
+ "6.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "The k for list position i is 2*i + 1.",
+  "optional": true,
+  "parts": {
+   "best_k_cv": {
+    "hash": "fa64dbb05e4ba25643221f40"
+   },
+   "test_cv": {
+    "hash": "d5336c04eba4f1bb2200a75a"
+   }
+  }
  }
 }

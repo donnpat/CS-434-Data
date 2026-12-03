@@ -31,7 +31,7 @@ cs434.check('A06', '3.5', lambda: df_results.shape)   # activity checkpoint
   and PyTorch.
 - `check(activity, checkpoint, answer)` compares an answer with a hashed key (floats to 3 decimals by default).
   Pass the answer as a `lambda` so a variable that doesn't exist yet gives a message instead of an error.
-  Hints are stored with the keys and printed only when an answer is not right yet.
+  Hints are stored with the keys and printed only when an answer is not right yet. `cs434.summary('A05')` reports how many checkpoints passed and how many are needed: an activity is complete when the number passed reaches the number of required checkpoints, and the optional ones (the "If you finish early" exercise) count toward it.
 - `data_url(name, file)` gives a file's URL, or a local path when `CS434_DATA_DIR` is set.
 
 ## Working on your own computer

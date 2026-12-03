@@ -1,22 +1,221 @@
 {
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "The file has no header row: header=None, names=attributes.",
+  "parts": {
+   "df: columns": {
+    "hash": "259fab1dfebfb9ff48b17282"
+   },
+   "df: first row": {
+    "hash": "2045d2040d0026187e7df2aa"
+   },
+   "df: last row": {
+    "hash": "7533714dbb90ad26b4accedd"
+   },
+   "df: missing values": {
+    "hash": "ea7bf6cb46f76bda120565dd"
+   },
+   "df: rows": {
+    "hash": "4935b804a517a8ea439f39ee",
+    "show": "214"
+   },
+   "df: types": {
+    "hash": "f2157bac1c58197ce2d5eb82"
+   },
+   "df: values": {
+    "hash": "e0f0af295efca6a5a603c5e5"
+   }
+  }
+ },
  "1.3": {
   "digits": 3,
-  "hash": "8cf61a3e190d4dcfb3b8d3e0",
-  "hint": "Drop the 'id' column."
+  "gate": true,
+  "hint": "Drop the 'id' column.",
+  "parts": {
+   "df: columns": {
+    "hash": "6db4c9a64f9c30bf675e1684"
+   },
+   "df: first row": {
+    "hash": "d8f48f9cc93d6f0eaa3b036a"
+   },
+   "df: last row": {
+    "hash": "1612665e9ac42934d6914862"
+   },
+   "df: missing values": {
+    "hash": "744ad6045c3526f09b232116"
+   },
+   "df: rows": {
+    "hash": "cdc19500b80b31aae51b45a1",
+    "show": "214"
+   },
+   "df: types": {
+    "hash": "56f2886d8b606d85c67c5b71"
+   },
+   "df: values": {
+    "hash": "45036a78ad5b0977eb41c17a"
+   }
+  }
  },
  "2.4": {
   "digits": 3,
-  "hash": "a52f8ae04f9aa0875741baee",
-  "hint": "Apply np.log1p to 'Mg' and store the result back in the dataframe."
+  "gate": true,
+  "hint": "Apply np.log1p to 'Mg' and store it back in the dataframe (once).",
+  "parts": {
+   "df: columns": {
+    "hash": "c4723d10f6922ab6fc2b889a"
+   },
+   "df: first row": {
+    "hash": "c6b328feb88759e31065c2a6"
+   },
+   "df: last row": {
+    "hash": "470d040ab1d3295b7867fed2"
+   },
+   "df: missing values": {
+    "hash": "406ab5566a8f16c5ccfd07e5"
+   },
+   "df: rows": {
+    "hash": "b9122d0ca122c54156111cd1",
+    "show": "214"
+   },
+   "df: types": {
+    "hash": "35c1768fdca0cc6778233e0c"
+   },
+   "df: values": {
+    "hash": "ee3b36a51f5e9c40f2905cc8"
+   }
+  }
  },
- "3.5": {
+ "3.2": {
   "digits": 3,
-  "hash": "74545d51416695722854bb40",
-  "hint": "Split with test_size=0.1, random_state=0, stratify=y."
+  "gate": true,
+  "hint": "test_size=0.1, random_state=0, stratify=y.",
+  "parts": {
+   "X_test: first": {
+    "hash": "d06d9aaa312cc9fe1d989bbf"
+   },
+   "X_test: last": {
+    "hash": "5f836e83876a20a2eb90e23c"
+   },
+   "X_test: missing values": {
+    "hash": "c30190a9380f0132319d9498"
+   },
+   "X_test: shape": {
+    "hash": "40b02da35628a6cf2980e949",
+    "show": "(22, 9)"
+   },
+   "X_test: type": {
+    "hash": "6c70ede41864470288db63d9"
+   },
+   "X_test: values": {
+    "hash": "ca32d25e2aed3aaa621a4703"
+   },
+   "X_train: first": {
+    "hash": "b226a04cb97d0cc94ee321dc"
+   },
+   "X_train: last": {
+    "hash": "448a261fff4bf3be75b393cf"
+   },
+   "X_train: missing values": {
+    "hash": "cd7a5bd22c4c3e591ada71c7"
+   },
+   "X_train: shape": {
+    "hash": "bc625a201585d5ecc2e0ee58",
+    "show": "(192, 9)"
+   },
+   "X_train: type": {
+    "hash": "de91124a02ad64d18bfb13ac"
+   },
+   "X_train: values": {
+    "hash": "3173af092e8a69d3a5f71639"
+   },
+   "y_test: first": {
+    "hash": "edf60c5d2901f713c2fd3772"
+   },
+   "y_test: last": {
+    "hash": "b2b9acebe06db21a0be007df"
+   },
+   "y_test: missing values": {
+    "hash": "72e8f33ddb0e0c2fbd972040"
+   },
+   "y_test: shape": {
+    "hash": "0c0e178b620666581bdba0d5",
+    "show": "(22,)"
+   },
+   "y_test: type": {
+    "hash": "8ddd92dc9b2c848238a205dd"
+   },
+   "y_test: values": {
+    "hash": "e95706a836b3756aab52f17d"
+   },
+   "y_train: first": {
+    "hash": "38ea54148916ff1221826fff"
+   },
+   "y_train: last": {
+    "hash": "12f297d3678fc80c67ef181b"
+   },
+   "y_train: missing values": {
+    "hash": "027c550f6f413e802d2da538"
+   },
+   "y_train: shape": {
+    "hash": "d0eb34b4f928fce1d00fd5be",
+    "show": "(192,)"
+   },
+   "y_train: type": {
+    "hash": "dcecbe9fe42078102a0cecb4"
+   },
+   "y_train: values": {
+    "hash": "5a38e378474404eb7e171101"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Compare the counts you printed in 3.3 and 3.4.",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "bd608ecdb1748fd679590d29"
+   }
+  }
  },
  "4.5": {
   "digits": 3,
-  "hash": "052164042efe1ad7689c8bdf",
-  "hint": "RandomForestClassifier(n_estimators=500, random_state=1); sort importances from largest to smallest."
+  "gate": false,
+  "hint": "RandomForestClassifier(n_estimators=500, random_state=1); sort the importances from largest to smallest.",
+  "parts": {
+   "top feature": {
+    "hash": "323ca5962a7dab8e448b522b"
+   },
+   "top importance": {
+    "hash": "635e7ee999a6fbfd25b590fc"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Importance measures how much the splits on a feature reduce impurity.",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "60dea9e2f52dc3d68b93c63c"
+   }
+  }
+ },
+ "5.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Use pandas' .skew().",
+  "optional": true,
+  "parts": {
+   "skew_after": {
+    "hash": "67ee57302eac2f796d2e8706"
+   },
+   "skew_before": {
+    "hash": "cac78a0590b35918c59ab912"
+   }
+  }
  }
 }

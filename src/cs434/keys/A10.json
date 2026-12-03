@@ -1,27 +1,275 @@
 {
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "Columns are separated by semicolons: sep=';'.",
+  "parts": {
+   "df: columns": {
+    "hash": "394258b624bf6c0a33cc1323"
+   },
+   "df: first row": {
+    "hash": "af9cb0979114ddf6b4b19079"
+   },
+   "df: last row": {
+    "hash": "ea997b929d758fbb3acb60f5"
+   },
+   "df: missing values": {
+    "hash": "1f32d1368670f85db7549e76"
+   },
+   "df: rows": {
+    "hash": "82a5d1ee0abdf2a26a155195",
+    "show": "4,521"
+   },
+   "df: types": {
+    "hash": "38e571114aee626214f3aeda"
+   },
+   "df: values": {
+    "hash": "584d4129c34f93044de10380"
+   }
+  }
+ },
+ "1.3": {
+  "digits": 3,
+  "gate": true,
+  "hint": "Encode every column with LabelEncoder: df.apply(LabelEncoder().fit_transform).",
+  "parts": {
+   "df: columns": {
+    "hash": "581a81ce75704ce686035105"
+   },
+   "df: first row": {
+    "hash": "228a1b97201120d732ea5cb7"
+   },
+   "df: last row": {
+    "hash": "a1d17dd64466672f31bcb5d4"
+   },
+   "df: missing values": {
+    "hash": "e35990868efaef5794d4c365"
+   },
+   "df: rows": {
+    "hash": "ed787750bb800da6bfeddec3",
+    "show": "4,521"
+   },
+   "df: types": {
+    "hash": "fe274de43a484f104046c013"
+   },
+   "df: values": {
+    "hash": "7dc3a179c97637420c486e93"
+   }
+  }
+ },
  "1.5": {
   "digits": 3,
-  "hash": "fd234efc06ba8d0bdf55b79c",
-  "hint": "Encode every column with LabelEncoder; test_size=0.5, random_state=1, stratify=y."
+  "gate": true,
+  "hint": "test_size=0.5, random_state=1, stratify=y.",
+  "parts": {
+   "X_test: first": {
+    "hash": "34be636e55371a7e9ce65524"
+   },
+   "X_test: last": {
+    "hash": "49066777217448a981d6927b"
+   },
+   "X_test: missing values": {
+    "hash": "c78e119737dcd6252be68946"
+   },
+   "X_test: shape": {
+    "hash": "7c2435233260ecc2c1651264",
+    "show": "(2261, 16)"
+   },
+   "X_test: type": {
+    "hash": "0eda853551d25e4a90a8eb06"
+   },
+   "X_test: values": {
+    "hash": "b71d61124fed940c04891d3e"
+   },
+   "X_train: first": {
+    "hash": "a057ed34efc81c819478ff13"
+   },
+   "X_train: last": {
+    "hash": "752584db5a1f489791f8a91b"
+   },
+   "X_train: missing values": {
+    "hash": "10aeea228de9db71ce3a8a08"
+   },
+   "X_train: shape": {
+    "hash": "dff2dd80c4e6e2b9790604c6",
+    "show": "(2260, 16)"
+   },
+   "X_train: type": {
+    "hash": "9bd48890df61229772d9c015"
+   },
+   "X_train: values": {
+    "hash": "0613b4798d6141ad1c1a2f56"
+   },
+   "y_test: first": {
+    "hash": "aa2499b7558ffdc59235aea3"
+   },
+   "y_test: last": {
+    "hash": "d5a6521d57a44687daf00ef6"
+   },
+   "y_test: missing values": {
+    "hash": "ff8955e53e8ecd827db48940"
+   },
+   "y_test: shape": {
+    "hash": "4b62babcfe1558c40a22c239",
+    "show": "(2261,)"
+   },
+   "y_test: type": {
+    "hash": "26774e9c2c85b08c4265c075"
+   },
+   "y_test: values": {
+    "hash": "3b0603aef69ea0589e056c87"
+   },
+   "y_train: first": {
+    "hash": "fa984056382ee554ba81f6b9"
+   },
+   "y_train: last": {
+    "hash": "9d8565f8165b84ea578d9f5f"
+   },
+   "y_train: missing values": {
+    "hash": "1f36bc4d27dec816611578cc"
+   },
+   "y_train: shape": {
+    "hash": "5e250522c890189c349c023c",
+    "show": "(2260,)"
+   },
+   "y_train: type": {
+    "hash": "61543a745c46bc122b36b81d"
+   },
+   "y_train: values": {
+    "hash": "549dbefd015012664510a74e"
+   }
+  }
  },
  "2.3": {
   "digits": 3,
-  "hash": "af414a491aaa075ba555619d",
-  "hint": "DecisionTreeClassifier(criterion='entropy', max_depth=None, random_state=1)."
+  "gate": false,
+  "hint": "DecisionTreeClassifier(criterion='entropy', max_depth=None, random_state=1).",
+  "parts": {
+   "accuracy": {
+    "hash": "088f4e1109f7d45222519af8"
+   },
+   "f1": {
+    "hash": "2f4a568550f30dee90dcb868"
+   }
+  }
  },
  "3.4": {
   "digits": 3,
-  "hash": "8ec93bb0fbb1ea4289a09ac1",
-  "hint": "Both VotingClassifiers combine pipe_lr, pipe_knn and tree_small, in that order."
+  "gate": false,
+  "hint": "Both VotingClassifiers combine pipe_lr, pipe_knn and tree_small.",
+  "parts": {
+   "hard f1": {
+    "hash": "2269e5d8fd34d231a9aade30"
+   },
+   "soft f1": {
+    "hash": "3fde6170e2c3754e5ececced"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Hard voting counts labels.",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "46d5db161464753f46cdb019"
+   }
+  }
  },
  "4.4": {
   "digits": 3,
-  "hash": "ff0804401725c4be2cec6215",
-  "hint": "Bag the unpruned tree (100 estimators, random_state=1); RandomForestClassifier(n_estimators=100, random_state=1)."
+  "gate": false,
+  "hint": "Bag the unpruned tree (100 estimators, random_state=1); RandomForestClassifier(n_estimators=100, random_state=1).",
+  "parts": {
+   "bagging f1": {
+    "hash": "fa77e6167bd4a25cf192fdb3"
+   },
+   "forest f1": {
+    "hash": "f3ff51fb62376a2ea0766af3"
+   },
+   "top feature": {
+    "hash": "1775d01b6450bd54bedb9ced"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "When do we learn how long a call lasted?",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "bbc282a7c887b9115a3dabb2"
+   }
+  }
  },
  "5.3": {
   "digits": 3,
-  "hash": "66e8028812edb4edc48cec6e",
-  "hint": "AdaBoost on stumps (100 estimators, learning_rate=0.5, random_state=1); HistGradientBoostingClassifier(random_state=1)."
+  "gate": false,
+  "hint": "AdaBoost on stumps (100 estimators, learning_rate=0.5, random_state=1); HistGradientBoostingClassifier(random_state=1).",
+  "parts": {
+   "adaboost f1": {
+    "hash": "e6493ba50af70c735e26fe3d"
+   },
+   "df_scores: columns": {
+    "hash": "7dd5f227d781dd985985be05"
+   },
+   "df_scores: first row": {
+    "hash": "8b475f10a903668c8a494aeb"
+   },
+   "df_scores: last row": {
+    "hash": "c34f51bd0a9a9431c18386f8"
+   },
+   "df_scores: missing values": {
+    "hash": "770f6e183b47a790443eb087"
+   },
+   "df_scores: rows": {
+    "hash": "5b37fd2ca8c4ad4872bcda6b",
+    "show": "7"
+   },
+   "df_scores: types": {
+    "hash": "0de7bcce278345a8d06d4a96"
+   },
+   "df_scores: values": {
+    "hash": "7e94aa54bef28edcfd10b062"
+   },
+   "gradient boosting f1": {
+    "hash": "1e8a8ca7eee5ea1fa988d8f7"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "What does each new stump need from the ones before it?",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "11abc358bebcc746262bf004"
+   }
+  }
+ },
+ "5.Q2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Look at the top of `df_scores`.",
+  "optional": false,
+  "parts": {
+   "checkin_5b": {
+    "hash": "f247f9126a106b68098f6867"
+   }
+  }
+ },
+ "6.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "final_estimator=LogisticRegression(), cv=5",
+  "optional": true,
+  "parts": {
+   "stacking f1": {
+    "hash": "58d19426f13cb0dedeac717d"
+   }
+  }
  }
 }

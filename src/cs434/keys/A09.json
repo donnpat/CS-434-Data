@@ -1,17 +1,198 @@
 {
- "1.7": {
+ "1.1": {
   "digits": 3,
-  "hash": "a6e251dafd46ea5592b82ef9",
-  "hint": "Drop area and population, one-hot encode the three color features (drop_first=True)."
+  "gate": true,
+  "hint": "No header row: names=header.",
+  "parts": {
+   "df: columns": {
+    "hash": "9372f6aac3754ae75f4929b7"
+   },
+   "df: first row": {
+    "hash": "c9e10ecaa14d6d6146e75fed"
+   },
+   "df: last row": {
+    "hash": "4e353b53632b63f13aecc297"
+   },
+   "df: missing values": {
+    "hash": "25b6c12a78d063e3582f0992"
+   },
+   "df: rows": {
+    "hash": "9bf2a72c5126f5ce72b8bd44",
+    "show": "194"
+   },
+   "df: types": {
+    "hash": "8309af2513e35cb88de9a791"
+   },
+   "df: values": {
+    "hash": "55ff2cc826429957e06f2787"
+   }
+  }
+ },
+ "1.5": {
+  "digits": 3,
+  "gate": true,
+  "hint": "Drop area and population, one-hot encode the three color features (drop_first=True), then split the columns.",
+  "parts": {
+   "df_feats: columns": {
+    "hash": "f9153bde0b966f07fcf23247"
+   },
+   "df_feats: first row": {
+    "hash": "ed2e0999005beb361ad8fed1"
+   },
+   "df_feats: last row": {
+    "hash": "69f5128234c8dad8e1b4f7f5"
+   },
+   "df_feats: missing values": {
+    "hash": "4762e43f6357f2b59b471788"
+   },
+   "df_feats: rows": {
+    "hash": "a4d26c4e807757cdab21b144",
+    "show": "194"
+   },
+   "df_feats: types": {
+    "hash": "b49ef9b490b823bbbe78ca3c"
+   },
+   "df_feats: values": {
+    "hash": "085810607e4267c2ebb60ddd"
+   },
+   "df_labels: columns": {
+    "hash": "23b29b1bd415c79b562a59cb"
+   },
+   "df_labels: first row": {
+    "hash": "8b27995974a7e97d23271b04"
+   },
+   "df_labels: last row": {
+    "hash": "fb323cb38cdfff56344b2824"
+   },
+   "df_labels: missing values": {
+    "hash": "f78da6939eef242776dc8529"
+   },
+   "df_labels: rows": {
+    "hash": "142acafb3e073cfbc086b1a6",
+    "show": "194"
+   },
+   "df_labels: types": {
+    "hash": "d0eb797aab4a8f65eb3f0632"
+   },
+   "df_labels: values": {
+    "hash": "53ca072f69073a8022f0b8ec"
+   }
+  }
+ },
+ "1.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "What would a split like `mainhue < 2.5` mean?",
+  "optional": false,
+  "parts": {
+   "checkin_1": {
+    "hash": "40fcd0412d51750720cbd704"
+   }
+  }
+ },
+ "2.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "X is every feature column; y is the one label column.",
+  "parts": {
+   "X: first": {
+    "hash": "4ca44ec79a4f911a8a06ccdc"
+   },
+   "X: last": {
+    "hash": "1d938a237abbfc8e28756829"
+   },
+   "X: missing values": {
+    "hash": "df1f3da2457fbe8c6dc6a23f"
+   },
+   "X: shape": {
+    "hash": "337dedcd7f4a48e624a87983",
+    "show": "(194, 40)"
+   },
+   "X: type": {
+    "hash": "cbb5b23636dfda6553a2e773"
+   },
+   "X: values": {
+    "hash": "42d1cbf783d103c7eb99b1a1"
+   },
+   "y: first": {
+    "hash": "bd1c2e878d5bbf4f8b8154b9"
+   },
+   "y: last": {
+    "hash": "b0e5919fdc2a768efbb9567d"
+   },
+   "y: missing values": {
+    "hash": "5ebe7032cecbc13c13ff18ae"
+   },
+   "y: shape": {
+    "hash": "a49e9c6d913ed56afe14377f",
+    "show": "(194,)"
+   },
+   "y: type": {
+    "hash": "701580426551eefc13a0ce5c"
+   },
+   "y: values": {
+    "hash": "321e82efa92bd560ff23e572"
+   }
+  }
  },
  "3.4": {
   "digits": 3,
-  "hash": "2fb60b50d1f0e76f19888174",
-  "hint": "experiment(label, 10) for each label."
+  "gate": false,
+  "hint": "experiment(label, 10) for each label.",
+  "parts": {
+   "landmass_acc": {
+    "hash": "f86720f3f4e6d1eb6aa8de2e"
+   },
+   "language_acc": {
+    "hash": "df81fb1e6abe5e9cc961d519"
+   },
+   "religion_acc": {
+    "hash": "658e8bca97554fd78df854bb"
+   },
+   "zone_acc": {
+    "hash": "63e39397d7a36eeee079328b"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Compare your four accuracies.",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "ec56300ab84b10bca8c07659"
+   }
+  }
  },
  "5.4": {
   "digits": 3,
-  "hash": "5d5f18838626227a684af232",
-  "hint": "model_search with the parameters from 4.2."
+  "gate": false,
+  "hint": "model_search with the parameters from 4.2.",
+  "parts": {
+   "landmass_f1": {
+    "hash": "db8b11f922f1f341619ace6c"
+   },
+   "language_f1": {
+    "hash": "f747c5946852657a431b159c"
+   },
+   "religion_f1": {
+    "hash": "be785fa8876d0c1ee17ddfba"
+   },
+   "zone_f1": {
+    "hash": "32074ab969d2f849350f4c05"
+   }
+  }
+ },
+ "6.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "df_feats.columns[small_tree.tree_.feature[0]]",
+  "optional": true,
+  "parts": {
+   "top_split": {
+    "hash": "aa2d09cc9cd4eddc208ad6c7"
+   }
+  }
  }
 }

@@ -1,27 +1,215 @@
 {
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "Read the url with pd.read_csv; the first line is the header.",
+  "parts": {
+   "df: columns": {
+    "hash": "a0d6dace866ecc83e5796b4b"
+   },
+   "df: first row": {
+    "hash": "bc89fdd1d3b2417af1035153"
+   },
+   "df: last row": {
+    "hash": "adfbe2183d9b8c2d27e4780d"
+   },
+   "df: missing values": {
+    "hash": "b2c5272559566203cd43a2c6"
+   },
+   "df: rows": {
+    "hash": "2b66348a0adeb4352f277307",
+    "show": "205"
+   },
+   "df: types": {
+    "hash": "d97070a4d34b6e5e271cf9b8"
+   },
+   "df: values": {
+    "hash": "73f18848374de31eb8579163"
+   }
+  }
+ },
  "1.5": {
   "digits": 3,
-  "hash": "dfc421c8eb3b4ca7c701a8d4",
-  "hint": "Drop the rows that contain any missing value (dropna with axis=0), then count the rows."
+  "gate": false,
+  "hint": "Drop the rows that contain any missing value: dropna(axis=0).",
+  "parts": {
+   "df: columns": {
+    "hash": "93fc827e93b917eec6200cc7"
+   },
+   "df: first row": {
+    "hash": "6d6b63367a77111785096043"
+   },
+   "df: last row": {
+    "hash": "1e704ea59a50b53d7eb9e09f"
+   },
+   "df: missing values": {
+    "hash": "272664656b6f2329f1920aab"
+   },
+   "df: rows": {
+    "hash": "01dd8cc449ae9483f70a66bb",
+    "show": "23"
+   },
+   "df: types": {
+    "hash": "d513db33876e4da691b8d354"
+   },
+   "df: values": {
+    "hash": "4f27b3d8c8834d8050c3a57a"
+   }
+  }
  },
  "2.5": {
   "digits": 3,
-  "hash": "438abfa71250ed31c0538676",
-  "hint": "Reload the data, then drop the columns that contain any missing value (axis=1)."
+  "gate": false,
+  "hint": "Reload the data first, then drop the columns that contain a missing value: dropna(axis=1).",
+  "parts": {
+   "df: columns": {
+    "hash": "5fe1aa0e47f8a1ab14757d8c"
+   },
+   "df: first row": {
+    "hash": "688f5226e00030205d833c73"
+   },
+   "df: last row": {
+    "hash": "49c9974edec35b85dc791432"
+   },
+   "df: missing values": {
+    "hash": "970058267c985019d769120e"
+   },
+   "df: rows": {
+    "hash": "3c503397cfc833cd64968400",
+    "show": "205"
+   },
+   "df: types": {
+    "hash": "a5ebcf7f0fb8370f266459f3"
+   },
+   "df: values": {
+    "hash": "73ed895f2d7e0d36e1674abe"
+   }
+  }
  },
  "3.5": {
   "digits": 3,
-  "hash": "41303cb8d77280f488392b2b",
-  "hint": "Reload the data and drop only the 'Comments' column."
+  "gate": true,
+  "hint": "Reload the data first, then drop only the 'Comments' column.",
+  "parts": {
+   "df: columns": {
+    "hash": "96a48a730d1f17baf88dacae"
+   },
+   "df: first row": {
+    "hash": "0592757776ad0db2810f6eda"
+   },
+   "df: last row": {
+    "hash": "ae577f2b9b1eb47b2fb3c0e0"
+   },
+   "df: missing values": {
+    "hash": "2bfd5de014324b4f56f7fc38"
+   },
+   "df: rows": {
+    "hash": "122b4739af4fdde7405a5161",
+    "show": "205"
+   },
+   "df: types": {
+    "hash": "7f4232947533870d7f53b4e1"
+   },
+   "df: values": {
+    "hash": "ccd98c24f5f225b3ef4d1af4"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Count the missing values in each column (Exercise 2.3).",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "a42e24ee2859fa7d15bfbddb"
+   }
+  }
  },
  "4.5": {
   "digits": 3,
-  "hash": "79448960f900a471211a3987",
-  "hint": "Replace '-' with np.nan (regex=True), then use pd.to_numeric."
+  "gate": true,
+  "hint": "Replace '-' with np.nan (regex=True), then convert 'FuelEconomy' with pd.to_numeric.",
+  "parts": {
+   "df: columns": {
+    "hash": "60ef2ba617cc08455161e27f"
+   },
+   "df: first row": {
+    "hash": "318053bc5ced7db4b5e07678"
+   },
+   "df: last row": {
+    "hash": "b0f430a9f92c8bdf7879a935"
+   },
+   "df: missing values": {
+    "hash": "42a463873a22c419e0760189"
+   },
+   "df: rows": {
+    "hash": "69f1506cb8cef215dc0d5bfa",
+    "show": "205"
+   },
+   "df: types": {
+    "hash": "d7373ecea35bba7e79cdc6a1"
+   },
+   "df: values": {
+    "hash": "41c80f448dff36589cf5ff26"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Look at the column's type in 4.2 and its values in 4.3.",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "ed3f0829e6ab7b7d332bf6c1"
+   }
+  }
  },
  "5.5": {
   "digits": 3,
-  "hash": "309fd7f9a5102bbb6702ff9e",
-  "hint": "Impute with the column means after fixing 'FuelEconomy' in Exercise 4."
+  "gate": false,
+  "hint": "Impute with the column means after the conversion in Exercise 4.",
+  "parts": {
+   "mean": {
+    "hash": "6503ade5c6baa84ebfc11595"
+   },
+   "median": {
+    "hash": "b628f986dd09064288d2b2cc"
+   },
+   "std": {
+    "hash": "8951470e29df2b672f3ab421"
+   }
+  }
+ },
+ "6.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Same steps as Exercises 3 and 4, then fillna(df_med.median(numeric_only=True)).",
+  "optional": true,
+  "parts": {
+   "df_med: columns": {
+    "hash": "37ebe3fa5f771d1a97e79b6d"
+   },
+   "df_med: first row": {
+    "hash": "35e8d22bffbb41d0723f41f4"
+   },
+   "df_med: last row": {
+    "hash": "9a786a41d2094d7a14397832"
+   },
+   "df_med: missing values": {
+    "hash": "96a7f9ef2ccd49da744aa104"
+   },
+   "df_med: rows": {
+    "hash": "c96afb529d3f2b08a3b27495",
+    "show": "205"
+   },
+   "df_med: types": {
+    "hash": "ea6674ddfd3c79787c1e67c3"
+   },
+   "df_med: values": {
+    "hash": "05760b3c29fde9b23e9e71cf"
+   }
+  }
  }
 }

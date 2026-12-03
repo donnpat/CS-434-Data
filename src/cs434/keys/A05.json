@@ -1,27 +1,234 @@
 {
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "The file has no header row: header=None, names=attributes.",
+  "parts": {
+   "df: columns": {
+    "hash": "d6faf2d266c9e21c589d4691"
+   },
+   "df: first row": {
+    "hash": "a48625d051a2d3949bde5fa6"
+   },
+   "df: last row": {
+    "hash": "b227ad3faf147bf46fd1e5b5"
+   },
+   "df: missing values": {
+    "hash": "e6692942e1e514c9ce076f93"
+   },
+   "df: rows": {
+    "hash": "3e12b18063159ac9b127ff5d",
+    "show": "4,601"
+   },
+   "df: types": {
+    "hash": "3c0d4186b5fadb9afbcdbc5d"
+   },
+   "df: values": {
+    "hash": "a989079dad6f77fb6de9c931"
+   }
+  }
+ },
  "1.5": {
   "digits": 3,
-  "hash": "58c392031bd282b9d473c9bc",
-  "hint": "Count the rows with spam == 1 and spam == 0."
+  "gate": false,
+  "hint": "Count the rows with spam == 1 and spam == 0.",
+  "parts": {
+   "ham": {
+    "hash": "e3553c3abd49476919ac023c"
+   },
+   "spam": {
+    "hash": "08826acfc6940572a89f90eb"
+   }
+  }
+ },
+ "2.2": {
+  "digits": 3,
+  "gate": true,
+  "hint": "test_size=0.2, stratify=y, random_state=1.",
+  "parts": {
+   "X_test: first": {
+    "hash": "47f1ec94e6d4a8159224b5dc"
+   },
+   "X_test: last": {
+    "hash": "5ddd3fc4a4f15c762f9ca946"
+   },
+   "X_test: missing values": {
+    "hash": "5babd6828b5a1f7f3fcc9903"
+   },
+   "X_test: shape": {
+    "hash": "5d93a946b0755d91cae8e4b0",
+    "show": "(921, 57)"
+   },
+   "X_test: type": {
+    "hash": "7e8f63578858cfcb2e251184"
+   },
+   "X_test: values": {
+    "hash": "f0fb28e1b497d9edcf578c27"
+   },
+   "X_train: first": {
+    "hash": "1d33cfa98915d5749374a665"
+   },
+   "X_train: last": {
+    "hash": "8e3c19f39cb994d86ae20f3e"
+   },
+   "X_train: missing values": {
+    "hash": "d23138ec5b8e19753909676c"
+   },
+   "X_train: shape": {
+    "hash": "ee5436c27140a00d1d1c5e13",
+    "show": "(3680, 57)"
+   },
+   "X_train: type": {
+    "hash": "84c45f66d9b4f5c9e9519f56"
+   },
+   "X_train: values": {
+    "hash": "e677b0cc20e08c54afc84a8d"
+   },
+   "y_test: first": {
+    "hash": "948e1110bf6ff56b6ed54400"
+   },
+   "y_test: last": {
+    "hash": "2b2191dc3f6c055fc2554c9a"
+   },
+   "y_test: missing values": {
+    "hash": "1080d3ebd6a92539b0dfb11a"
+   },
+   "y_test: shape": {
+    "hash": "477e44568878038a4837f46e",
+    "show": "(921,)"
+   },
+   "y_test: type": {
+    "hash": "203d108a019be1752f8b13af"
+   },
+   "y_test: values": {
+    "hash": "e2b6b517f0042c86eefe44e9"
+   },
+   "y_train: first": {
+    "hash": "0a622916019e610b5b0534ed"
+   },
+   "y_train: last": {
+    "hash": "f1d7e3c30b50aa31a43de990"
+   },
+   "y_train: missing values": {
+    "hash": "294b0a17dfac86b96422f24f"
+   },
+   "y_train: shape": {
+    "hash": "5ca917b4be3e9fb2a3e5b65e",
+    "show": "(3680,)"
+   },
+   "y_train: type": {
+    "hash": "2dab3d8866f7578465af393b"
+   },
+   "y_train: values": {
+    "hash": "00dffbb721445a3f399afe78"
+   }
+  }
  },
  "2.5": {
   "digits": 3,
-  "hash": "0f39f0b9a1ba1eb91bc12228",
-  "hint": "Use the split and pipeline settings given in 2.2 and 2.3."
+  "gate": false,
+  "hint": "Fit the pipeline from 2.3 on the training set, then predict X_test.",
+  "parts": {
+   "y_pred: first": {
+    "hash": "a18410c88a477ed487bc412d"
+   },
+   "y_pred: last": {
+    "hash": "00bc50a7ec6b3c1e643b72f0"
+   },
+   "y_pred: missing values": {
+    "hash": "092393cddefebfb257c0a125"
+   },
+   "y_pred: shape": {
+    "hash": "45fde3a7716b8f7e10ed07f1",
+    "show": "(921,)"
+   },
+   "y_pred: type": {
+    "hash": "72b5de7ad213396bc8a10753"
+   },
+   "y_pred: values": {
+    "hash": "612a88e99943f00b5de19389"
+   }
+  }
  },
  "3.5": {
   "digits": 3,
-  "hash": "1ab0e8f68f45fa8365760287",
-  "hint": "Compare y_test with y_pred (not the probabilities)."
+  "gate": false,
+  "hint": "Compare y_test with y_pred (not the probabilities).",
+  "parts": {
+   "f1": {
+    "hash": "55fb35c97b52155929cf782b"
+   },
+   "precision": {
+    "hash": "77ac6fef77d505c74195501b"
+   },
+   "recall": {
+    "hash": "1becd518746e798e790175f8"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Precision = of the emails we called spam, how many were spam?",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "9c4d8540e591f1440c532d3a"
+   }
+  }
  },
  "4.4": {
   "digits": 3,
-  "hash": "f34bc5bf28ab8692bc031405",
-  "hint": "Each function takes (y_test, y_pred)."
+  "gate": false,
+  "hint": "Each function takes (y_test, y_pred).",
+  "parts": {
+   "kappa": {
+    "hash": "d44b668716097419226f49e1"
+   },
+   "pearson_r": {
+    "hash": "da12fb8b42dfc7931868edbd"
+   },
+   "spearman_r": {
+    "hash": "2cc4a03c460626c9e916de7e"
+   }
+  }
  },
  "5.3": {
   "digits": 3,
-  "hash": "7147cd3034a9f629bc4a9401",
-  "hint": "Use y_test and y_pred."
+  "gate": false,
+  "hint": "Use y_test and y_pred.",
+  "parts": {
+   "aprc": {
+    "hash": "85a985ee948708a1a3177225"
+   },
+   "auroc": {
+    "hash": "139f977972646cb076e0ca3f"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Which variable did each one use: `probas_` or `y_pred`?",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "5dd021013248e28a0e1cbe57"
+   }
+  }
+ },
+ "6.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "(probas_[:, 1] >= 0.3).astype(int)",
+  "optional": true,
+  "parts": {
+   "precision_03": {
+    "hash": "cb046584b2fa02cb2385942a"
+   },
+   "recall_03": {
+    "hash": "ef6ace60553619a8829fbbe6"
+   }
+  }
  }
 }
