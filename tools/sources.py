@@ -6,6 +6,7 @@ after that the files in this repo are the source of truth (we never read from up
 
 Each entry: name -> dict(title, files={local_name: url}, source, license, citation, used_by).
 """
+NOT = "https://raw.githubusercontent.com/jukedeck/nottingham-dataset/0992bb6cd864f6d4b90d6663e08c0ef53ffaa08f/"
 UCI = "https://archive.ics.uci.edu/ml/machine-learning-databases/"
 UCI_LICENSE = "CC BY 4.0 (UCI Machine Learning Repository)"
 
@@ -141,4 +142,40 @@ DATASETS = {
                ["train-images-idx3-ubyte.gz", "train-labels-idx1-ubyte.gz",
                 "t10k-images-idx3-ubyte.gz", "t10k-labels-idx1-ubyte.gz"]},
         used_by="Lecture 15 (cs434.load_mnist())"),
+    "dry-bean": dict(
+        title="Dry Bean", source="https://archive.ics.uci.edu/dataset/602/dry+bean+dataset", license=UCI_LICENSE,
+        citation="Koklu, M. & Ozkan, I. A. (2020). Multiclass classification of dry beans using computer vision and machine learning techniques. Computers and Electronics in Agriculture, 174, 105507. https://doi.org/10.1016/j.compag.2020.105507",
+        files={f: "https://archive.ics.uci.edu/static/public/602/dry+bean+dataset.zip#DryBeanDataset/" + f
+               for f in ["Dry_Bean_Dataset.arff", "Dry_Bean_Dataset.txt"]},
+        used_by="Activity 14"),
+    "nottingham": dict(
+        title="Nottingham Music Database (cleaned ABC)", source="https://github.com/jukedeck/nottingham-dataset (commit 0992bb6)",
+        license="GPL-3.0 (LICENSE.md, as distributed by Jukedeck)",
+        citation="Foxley, E. Nottingham Music Database; cleaned ABC version by Jukedeck (2016), https://github.com/jukedeck/nottingham-dataset",
+        files={**{f"{n}.abc": NOT + f"ABC_cleaned/{n}.abc" for n in ['ashover', 'hpps', 'jigs', 'morris', 'playford', 'reelsa-c', 'reelsd-g', 'reelsh-l', 'reelsm-q', 'reelsr-t', 'reelsu-z', 'slip', 'waltzes', 'xmas']},
+               "LICENSE.md": NOT + "LICENSE.md", "upstream-README.md": NOT + "README.md"},
+        used_by="Activity 16"),
+    "bumblebees": dict(
+        title="US bumblebees, four species (128 x 128 photos)", built_by="tools/make_bees.py",
+        source="iNaturalist research-grade observations of Bombus in the US, harvested 2026-12-01 (Soundbendor lab copy)",
+        license="Per photo, as listed in photos.csv: CC0, CC BY, CC BY-SA, CC BY-NC or CC BY-NC-SA (no ND photos). Credit each photographer as in photos.csv",
+        citation="iNaturalist contributors (2026). iNaturalist research-grade observations, https://www.inaturalist.org. Photographers credited per photo in photos.csv",
+        about=("4,000 photos, 1,000 for each of four US species with different color patterns: *Bombus fervidus* "
+               "(golden northern), *impatiens* (common eastern), *melanopygus* (black-tailed) and *ternarius* "
+               "(tricolored). One photo per observation (its first), center-cropped to a square, resized to 128 x 128 "
+               "and stored as JPEG (quality 90). `bumblebees-128.npz` holds `jpeg` (all photos' bytes, concatenated), "
+               "`offsets` (where each photo starts and ends), `y` (species index) and `species` (names, alphabetical). "
+               "Load it with `cs434.load_bees()`, which decodes the photos into a (4000, 128, 128, 3) uint8 array. "
+               "`photos.csv` lists each photo's observation, license and attribution, in the same order."),
+        used_by="Activity 15 (cs434.load_bees())"),
+    "hot100-mood": dict(
+        title="Hot 100 song mood descriptions", built_by="tools/make_hot100_mood.py",
+        source="LLM-Hot100-VA 32k, https://github.com/Soundbendor/llm-hot100-va (Soundbendor lab)",
+        license="CC BY-NC 4.0 (as LLM-Hot100-VA)",
+        citation="Aamir, J. & Donnelly, P. J. (2026). Addressing Dataset Scarcity in Music Emotion Recognition with LLMs. EvoMUSART 2026, LNCS 16523, pp. 3-20. https://doi.org/10.1007/978-3-032-24350-8_1 (the design LLM-Hot100-VA 32k follows)",
+        about=("8,000 Billboard Hot 100 songs (a random sample, seed 434). `description` is GPT-4o-mini's one-paragraph "
+               "description of the song's mood (the release's \"paragraph\" method); `valence` and `arousal` are its "
+               "separate direct ratings from another prompt (0 to 1, steps of 0.1). These are model outputs, not human "
+               "judgments, and the descriptions are the model's words, not lyrics."),
+        used_by="Activities 17-18"),
 }

@@ -4,7 +4,7 @@
 - **Source:** http://yann.lecun.com/exdb/mnist/ (mirror used by torchvision)
 - **License:** CC BY-SA 3.0 (as distributed by LeCun, Cortes & Burges)
 - **Cite:** LeCun, Y., Cortes, C. & Burges, C. J. C. (1998). The MNIST database of handwritten digits.
-- **Used by:** Lecture 13 (cs434.load_mnist())
+- **Used by:** Lecture 15 (cs434.load_mnist())
 - **Snapshot:** 2026-12-02 (files as downloaded, unchanged)
 
 | File | Bytes | SHA-256 |

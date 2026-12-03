@@ -63,10 +63,23 @@ def card(name, d, rows):
              f"- **License:** {d['license']}",
              f"- **Cite:** {d['citation']}",
              f"- **Used by:** {d['used_by']}",
-             f"- **Snapshot:** {time.strftime('%Y-%m-%d')} (files as downloaded, unchanged)", "",
-             "| File | Bytes | SHA-256 |", "|---|---|---|"]
+             (f"- **Built:** {time.strftime('%Y-%m-%d')} by `{d['built_by']}` (a derived subset; see below)"
+              if d.get("built_by") else
+              f"- **Snapshot:** {time.strftime('%Y-%m-%d')} (files as downloaded, unchanged)"), ""]
+    if d.get("about"):
+        lines += [d["about"], ""]
+    lines += ["| File | Bytes | SHA-256 |", "|---|---|---|"]
     lines += [f"| `{r['file']}` | {r['bytes']} | `{r['sha256']}` |" for r in rows]
-    return "\n".join(lines) + "\n"
+    text = "\n".join(lines) + "\n"
+    old = Path(__file__).resolve().parent.parent / "datasets" / name / "README.md"
+    if old.exists():  # same files (same hashes): keep the old card's date, even if other card text changed
+        prev = old.read_text()
+        date_line = next((l for l in prev.splitlines() if l.startswith(("- **Snapshot:**", "- **Built:**"))), None)
+        new_line = next(l for l in text.splitlines() if l.startswith(("- **Snapshot:**", "- **Built:**")))
+        table = lambda t: [l for l in t.splitlines() if l.startswith("| `")]
+        if date_line and date_line.split(":**")[0] == new_line.split(":**")[0] and table(prev) == table(text):
+            return text.replace(new_line, date_line)
+    return text
 
 
 def main():
@@ -82,7 +95,7 @@ def main():
             continue
         out = root / name
         out.mkdir(parents=True, exist_ok=True)
-        for fname, url in d["files"].items():
+        for fname, url in d.get("files", {}).items():  # built datasets have no files to download
             dest = out / fname
             if dest.exists() and not a.refresh:
                 continue

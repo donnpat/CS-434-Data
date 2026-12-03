@@ -121,6 +121,27 @@ def load_mnist():
     return X.reshape(-1, 784).astype(np.float64), y.astype(np.int64)
 
 
+def read_text(url: str, encoding: str = "utf-8") -> str:
+    """The text of a file at a URL (or a local path), e.g. a file in the course data repo."""
+    with _open(url) as f:
+        return f.read().decode(encoding)
+
+
+def load_bees():
+    """The Activity 15 bumblebee photos from the course data repo: X is (4000, 128, 128, 3) uint8 RGB, y is int64
+    (species index), species is the list of four species names (alphabetical; y indexes it)."""
+    import io
+    import numpy as np
+    from PIL import Image
+
+    with _open(data_url("bumblebees", "bumblebees-128.npz")) as f:
+        d = np.load(io.BytesIO(f.read()))
+        jpeg, offsets = d["jpeg"], d["offsets"]
+        X = np.stack([np.asarray(Image.open(io.BytesIO(jpeg[a:b].tobytes())).convert("RGB"))
+                      for a, b in zip(offsets[:-1], offsets[1:])])
+        return X, d["y"].astype(np.int64), [str(s) for s in d["species"]]
+
+
 # ---------------------------------------------------------------- checkpoints
 
 _results: dict = {}
