@@ -1,0 +1,137 @@
+{
+ "1.2": {
+  "digits": 3,
+  "gate": true,
+  "hint": "Split on blank lines and keep pieces starting with 'X:'.",
+  "parts": {
+   "tunes": {
+    "hash": "81d8678c8f9ece0637931fd7"
+   }
+  }
+ },
+ "1.5": {
+  "digits": 3,
+  "gate": true,
+  "hint": "clean() keeps only lines that don't match HEADER or start with %, then removes \"...\" chord names.",
+  "parts": {
+   "corpus length": {
+    "hash": "9e0011b4a0712198af9f8e17"
+   },
+   "n_vocab": {
+    "hash": "66b7f5445aa3e530bf2551c1"
+   }
+  }
+ },
+ "2.3": {
+  "digits": 3,
+  "gate": true,
+  "hint": "n_seq = (len(encoded) - 1) // 64; Y starts one character later.",
+  "parts": {
+   "X": {
+    "hash": "182f32d892217acb7c8d419d"
+   },
+   "Y": {
+    "hash": "4c3319fa9afbf3f950667630"
+   },
+   "Y is X shifted": {
+    "hash": "3b69d4d7e85638f51e9a68e3"
+   }
+  }
+ },
+ "2.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "batch_size=64.",
+  "parts": {
+   "batches": {
+    "hash": "1d02dc13305eb82e3e935acc"
+   }
+  }
+ },
+ "3.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Embedding(n_vocab, 24), LSTM(24, 128, batch_first=True), Linear(128, n_vocab).",
+  "parts": {
+   "n_params": {
+    "hash": "a32930ddde2b0ae5e20572fb"
+   }
+  }
+ },
+ "3.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Reshape scores to (-1, n_vocab), targets to (-1).",
+  "parts": {
+   "close to ln(n_vocab)": {
+    "hash": "4637f196f0551d74bc36ae81"
+   }
+  }
+ },
+ "4.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Train a fresh FolkRNN(n_vocab) after torch.manual_seed(1).",
+  "parts": {
+   "12 epochs": {
+    "hash": "e67d1a7128c4a80a4808bd77"
+   },
+   "loss below 1.5": {
+    "hash": "72358de020d7335c960cbd57"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Cross-entropy is minus the log of the probability given to the right answer: e^-1 is about 0.37.",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "01937dc63558db19b2b4e733"
+   }
+  }
+ },
+ "5.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "softmax(logits / temperature), then torch.multinomial(probs, 1, generator=generator).item().",
+  "parts": {
+   "samples": {
+    "hash": "d764dadeff875b19b9f2e54e"
+   }
+  }
+ },
+ "5.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "generate(model, 'M:6/8\\nK:G\\n').",
+  "parts": {
+   "starts with the prefix": {
+    "hash": "b04a819b75e951332d05aedb"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Dividing the scores by a number below 1 makes the largest one dominate after softmax.",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "6a51b0dc8d61f339e8e483a5"
+   }
+  }
+ },
+ "6.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "body = tune.split('\\n', 2)[2]; chunks of 12 characters.",
+  "optional": true,
+  "parts": {
+   "mostly_new": {
+    "hash": "ecb58fc5c566e5ed0bd4a304"
+   }
+  }
+ }
+}

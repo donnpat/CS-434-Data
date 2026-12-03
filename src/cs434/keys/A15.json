@@ -1,0 +1,149 @@
+{
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "X, y, species = cs434.load_bees().",
+  "parts": {
+   "X": {
+    "hash": "19ae59ced6656b202ad2328a"
+   },
+   "counts": {
+    "hash": "415470b8ab36016de0bfdec1"
+   }
+  }
+ },
+ "1.3": {
+  "digits": 3,
+  "gate": true,
+  "hint": "train_test_split(X, y, test_size=0.25, stratify=y, random_state=1).",
+  "parts": {
+   "first test labels": {
+    "hash": "1f419af243df6a73f017fc7d"
+   },
+   "test": {
+    "hash": "39d7f22ffc1951e5cf6e0924"
+   },
+   "train": {
+    "hash": "afad03042c8f5fcd17433b60"
+   }
+  }
+ },
+ "1.4": {
+  "digits": 3,
+  "gate": true,
+  "hint": "float32, .permute(0, 3, 1, 2), / 255; batch_size=64.",
+  "parts": {
+   "Xt_train": {
+    "hash": "e4914b47d0381f102e5d0a4d"
+   },
+   "batches": {
+    "hash": "fd0efa1a80a1e3ef851f3d04"
+   },
+   "max": {
+    "hash": "bf6afd0ec635a43d5da72b4a"
+   }
+  }
+ },
+ "2.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Three Conv2d-BatchNorm2d-ReLU-MaxPool2d blocks (3->16->32->64), then AdaptiveAvgPool2d(1), Flatten, Linear(64, 4).",
+  "parts": {
+   "n_params": {
+    "hash": "06920ba7460aaeb218dba468"
+   }
+  }
+ },
+ "2.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "train(cnn, loader, epochs=6).",
+  "parts": {
+   "above chance": {
+    "hash": "9f19d8bc23dbbb07bf11ed5f"
+   }
+  }
+ },
+ "3.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Standardize each batch with mean and std, run mobilenet under torch.no_grad().",
+  "parts": {
+   "F_test": {
+    "hash": "1dca165bcc97713c8dc2c59e"
+   },
+   "F_train": {
+    "hash": "ce75d77bcce9c887e6539c30"
+   }
+  }
+ },
+ "3.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "LogisticRegression(C=0.1, max_iter=3000) on F_train.",
+  "parts": {
+   "above 0.42": {
+    "hash": "5c67c7f521563c4fa6fff32b"
+   },
+   "beats scratch": {
+    "hash": "fb04f383a369b21f5c4f2670"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Transfer learning reuses what a network learned on a large dataset.",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "d9fb33454b19c1829fa4bd29"
+   }
+  }
+ },
+ "4.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Clone, then set [:, :, a:a + size, a:a + size] = 0.5 with a = (128 - size) // 2.",
+  "parts": {
+   "center gray": {
+    "hash": "cf6435e3647de8d430ac72c3"
+   },
+   "edges kept": {
+    "hash": "bea925cd1d7c3a3a22e6499a"
+   }
+  }
+ },
+ "4.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "clf.score(features(Xt_hidden), y_test).",
+  "parts": {
+   "drops": {
+    "hash": "e97ec18489b9ef6b8cb1b0a0"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Species live in different regions and fly at different times, so the backgrounds differ too.",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "b6a0062fc83cfd46a65b66eb"
+   }
+  }
+ },
+ "5.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Crop [a:a + size] on both image axes, then interpolate to 128.",
+  "optional": true,
+  "parts": {
+   "zoom above chance": {
+    "hash": "fd87be9963c81fcce00cf18d"
+   }
+  }
+ }
+}

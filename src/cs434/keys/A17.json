@@ -1,0 +1,117 @@
+{
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "pd.read_csv(url).",
+  "parts": {
+   "songs": {
+    "hash": "dddea296fc8e7b29aba3083c"
+   }
+  }
+ },
+ "1.4": {
+  "digits": 3,
+  "gate": true,
+  "hint": "songs.sample(1500, random_state=1), then train_test_split(sample, test_size=0.2, random_state=1).",
+  "parts": {
+   "first test song": {
+    "hash": "63664ff20d36ed14542e6936"
+   },
+   "test": {
+    "hash": "a404fb0057be9e62e18aa838"
+   },
+   "train": {
+    "hash": "8f257f76449ff936aef00061"
+   }
+  }
+ },
+ "1.5": {
+  "digits": 3,
+  "gate": false,
+  "hint": "MAE of predicting y_train.mean() for every test song.",
+  "parts": {
+   "mae_mean": {
+    "hash": "4c688d9e016e5dec72ded967"
+   }
+  }
+ },
+ "2.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "len(tokenizer(t)['input_ids']) for each training description.",
+  "parts": {
+   "median": {
+    "hash": "40c0ecc135d3c5c69b3fc5c0"
+   },
+   "n_tokens": {
+    "hash": "5777b53c63b5234376fc92ed"
+   }
+  }
+ },
+ "3.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Ridge(alpha=1) on A_train; MAE on A_test.",
+  "parts": {
+   "beats the mean": {
+    "hash": "b544a9a6bd16ff2b546ef8c0"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Words like heartbreak and joy appear in the descriptions themselves.",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "fadd360469d4cf190369b125"
+   }
+  }
+ },
+ "4.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "embed(list of descriptions) returns one 768-number row per text.",
+  "parts": {
+   "E_test": {
+    "hash": "f83ffca194849e6813207b5d"
+   },
+   "E_train": {
+    "hash": "15b6cb878434587872205fee"
+   }
+  }
+ },
+ "4.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Ridge(alpha=10) on E_train; MAE on E_test.",
+  "parts": {
+   "beats the mean": {
+    "hash": "140550f0dca818fcf814258a"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Transformers help most when meaning depends on context: negation, irony, word order.",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "46376547fa15a7d2c48bb479"
+   }
+  }
+ },
+ "6.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Labels: y_train >= 0.7; LogisticRegression(max_iter=3000).",
+  "optional": true,
+  "parts": {
+   "f1 above 0.6": {
+    "hash": "83028d5c602587257e1aa70c"
+   }
+  }
+ }
+}

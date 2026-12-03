@@ -1,0 +1,117 @@
+{
+ "1.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "rng = np.random.default_rng(1); seeds range(100).",
+  "parts": {
+   "n_actions": {
+    "hash": "b0611dad0620f4967209282b"
+   },
+   "random_return": {
+    "hash": "032c40cda7e02c4f3b4fe883"
+   }
+  }
+ },
+ "2.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "int(state[2] > 0); int(state[2] + state[3] > 0).",
+  "parts": {
+   "lean_return": {
+    "hash": "cf26d7a3c792bc74a40d0884"
+   },
+   "turn_return": {
+    "hash": "a1965e4ebbf32cda1c1b32c1"
+   }
+  }
+ },
+ "2.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Try a weighted sum of all four numbers.",
+  "parts": {
+   "at least 475": {
+    "hash": "5b97b9699e6c545da394050a"
+   }
+  }
+ },
+ "3.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": {
+   "epsilon": "max(0.05, 1 - step / 5000)",
+   "targets": "reward + gamma * max Q(next) * (1 - done)"
+  },
+  "parts": {
+   "epsilon": {
+    "hash": "ab885be858eeade22f04494c"
+   },
+   "targets": {
+    "hash": "cf648c8c8ff155c995a24631"
+   }
+  }
+ },
+ "3.5": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Load best[1] before testing.",
+  "parts": {
+   "at least 100 steps": {
+    "hash": "899f61fa7df1de3ae287ccd1"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "You knew some physics. The DQN knew nothing but the reward.",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "e6546a93d57b346a1b4b8aad"
+   }
+  }
+ },
+ "4.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Hit (1) while your total s[0] is below 17.",
+  "parts": {
+   "rule_17": {
+    "hash": "4c554a31f2ef86485c2d1dae"
+   }
+  }
+ },
+ "4.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Q[state][action] += alpha * (target - Q[state][action]).",
+  "parts": {
+   "beats the rule": {
+    "hash": "c2253852c0601846f5dcc20d"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Find the S cells in rows 12 to 16 (your plot may differ in a few cells).",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "a43493d9a4db62f0902c3e5b"
+   }
+  }
+ },
+ "5.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Wins minus losses, from the dicts rule_17 and learned.",
+  "optional": true,
+  "parts": {
+   "better": {
+    "hash": "db4fa744990d8b62f2520d04"
+   }
+  }
+ }
+}

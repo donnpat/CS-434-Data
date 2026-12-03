@@ -1,0 +1,385 @@
+{
+ "1.1": {
+  "digits": 3,
+  "gate": true,
+  "hint": "skiprows=25, names=names.",
+  "parts": {
+   "df: columns": {
+    "hash": "88465f34d6da8a2975524448"
+   },
+   "df: first row": {
+    "hash": "f865e7aedd616d76dd91c866"
+   },
+   "df: last row": {
+    "hash": "a49db65f5a240f3f82ceff24"
+   },
+   "df: missing values": {
+    "hash": "4c4d8b4c3d9675821fae9683"
+   },
+   "df: rows": {
+    "hash": "c8fac48ba4c6b5fb9830da9c",
+    "show": "13,611"
+   },
+   "df: types": {
+    "hash": "67a52e79620d33069bf1cbcf"
+   },
+   "df: values": {
+    "hash": "0df8d3d83b7ac1634d5d48b6"
+   }
+  }
+ },
+ "1.3": {
+  "digits": 3,
+  "gate": true,
+  "hint": "classes = sorted(df['Class'].unique()); map each name to its index.",
+  "parts": {
+   "X: first": {
+    "hash": "03610b2c7a90fb3e4ba730d4"
+   },
+   "X: last": {
+    "hash": "c7bf9b604e1dc5c115e548a4"
+   },
+   "X: missing values": {
+    "hash": "a05aa8a3c617e802c63893de"
+   },
+   "X: shape": {
+    "hash": "9aa106b6d821915eca1f9c4f",
+    "show": "(13611, 16)"
+   },
+   "X: type": {
+    "hash": "d33c7cdd1c623659dd47ffde"
+   },
+   "X: values": {
+    "hash": "ff0a06c241cdd77dec7624a7"
+   },
+   "classes": {
+    "hash": "902f60291c4874bcb3ec2e6c"
+   },
+   "y: first": {
+    "hash": "ffb7b3b3c2bc247824882cc3"
+   },
+   "y: last": {
+    "hash": "88d134b6d7cd17fe53cc05f8"
+   },
+   "y: missing values": {
+    "hash": "9aeaa90f39aa6200cd1a0ec2"
+   },
+   "y: shape": {
+    "hash": "693e75dec86e63178e889b52",
+    "show": "(13611,)"
+   },
+   "y: type": {
+    "hash": "7d71de17d9bac7d1fbfea699"
+   },
+   "y: values": {
+    "hash": "917f02518794c832da2e9556"
+   }
+  }
+ },
+ "1.4": {
+  "digits": 3,
+  "gate": true,
+  "hint": "test_size=0.2, stratify, random_state=1; then the same again on the training part.",
+  "parts": {
+   "X_test: first": {
+    "hash": "4252ec227c8c86decb67d47b"
+   },
+   "X_test: last": {
+    "hash": "89b6f21513366812715a91a7"
+   },
+   "X_test: missing values": {
+    "hash": "771128ff171c71259d93f91f"
+   },
+   "X_test: shape": {
+    "hash": "be1109ed84a9b87037f335ac",
+    "show": "(2723, 16)"
+   },
+   "X_test: type": {
+    "hash": "201b8cfd64fa137a440e0506"
+   },
+   "X_test: values": {
+    "hash": "609c207848d33c43bd9c7d30"
+   },
+   "X_train: first": {
+    "hash": "7fff27711a89d9d215f45055"
+   },
+   "X_train: last": {
+    "hash": "737ea24d59fb37faec95e591"
+   },
+   "X_train: missing values": {
+    "hash": "4773037f8c22eb9846be4eaf"
+   },
+   "X_train: shape": {
+    "hash": "02713561a5b9ba68c9f7bdc0",
+    "show": "(8710, 16)"
+   },
+   "X_train: type": {
+    "hash": "36ba9a65202021800d08b795"
+   },
+   "X_train: values": {
+    "hash": "6a4eb6f6ec969d5679d7916c"
+   },
+   "X_val: first": {
+    "hash": "b58924e17ace63099516762e"
+   },
+   "X_val: last": {
+    "hash": "e7d8c78a43bf95ae8732d85f"
+   },
+   "X_val: missing values": {
+    "hash": "c0023e4c2c65336430266a2e"
+   },
+   "X_val: shape": {
+    "hash": "0e23c766f6ca0422cd681f95",
+    "show": "(2178, 16)"
+   },
+   "X_val: type": {
+    "hash": "580c30143859f0ef04df3f96"
+   },
+   "X_val: values": {
+    "hash": "4140e169f21400c2abe9ec71"
+   },
+   "y_test: first": {
+    "hash": "f889de0c33663bdeceb085ec"
+   },
+   "y_test: last": {
+    "hash": "9f1196bffa89451c34fe6d9b"
+   },
+   "y_test: missing values": {
+    "hash": "f3e08c2837dc061a9b1ac2fb"
+   },
+   "y_test: shape": {
+    "hash": "54e9e2db53f2e7c604921e6f",
+    "show": "(2723,)"
+   },
+   "y_test: type": {
+    "hash": "ea62b97dee4e2136e42ab697"
+   },
+   "y_test: values": {
+    "hash": "7d5d76df78e3598f51943fc2"
+   },
+   "y_train: first": {
+    "hash": "5ff65e7c926948c572477a74"
+   },
+   "y_train: last": {
+    "hash": "123e5831a238cd0ebdc271dd"
+   },
+   "y_train: missing values": {
+    "hash": "e0d7b0efcc1c97ce46fc34ad"
+   },
+   "y_train: shape": {
+    "hash": "1235b0244a4915927820830d",
+    "show": "(8710,)"
+   },
+   "y_train: type": {
+    "hash": "12e08be352ff6ac2aa1d583f"
+   },
+   "y_train: values": {
+    "hash": "194dc4c5b353e0eefe391ffe"
+   },
+   "y_val: first": {
+    "hash": "49748f2857a4a143c00f2ab5"
+   },
+   "y_val: last": {
+    "hash": "c8c75e4c7aab3322470ea6ff"
+   },
+   "y_val: missing values": {
+    "hash": "5c759156d5b53caf1f3ff425"
+   },
+   "y_val: shape": {
+    "hash": "c03df3f9e782e7f13e6580b3",
+    "show": "(2178,)"
+   },
+   "y_val: type": {
+    "hash": "6c330a935ef699d0fcb0be2a"
+   },
+   "y_val: values": {
+    "hash": "ee86c5f5e57dc9cbc3e89be4"
+   }
+  }
+ },
+ "1.5": {
+  "digits": 3,
+  "gate": true,
+  "hint": "Fit the scaler on X_train only.",
+  "parts": {
+   "X_test_s: first": {
+    "hash": "0d8b44ffe12f0d87f784d349"
+   },
+   "X_test_s: last": {
+    "hash": "f0659ffe6cb85e17d0e986dc"
+   },
+   "X_test_s: missing values": {
+    "hash": "537b1130410ba23550b8e2fb"
+   },
+   "X_test_s: shape": {
+    "hash": "52cdb3f2bf0b7966969bc120",
+    "show": "(2723, 16)"
+   },
+   "X_test_s: type": {
+    "hash": "8f1d5ae55144611a7288e4a4"
+   },
+   "X_test_s: values": {
+    "hash": "e156de87bb82d4ff5b46bceb"
+   },
+   "X_train_s: first": {
+    "hash": "7c89858936ac878854b4ac32"
+   },
+   "X_train_s: last": {
+    "hash": "9b4d36ea59c43d75aa9f8ddd"
+   },
+   "X_train_s: missing values": {
+    "hash": "14cc29c8f5382bb16d44a26b"
+   },
+   "X_train_s: shape": {
+    "hash": "9ea6d9ea418e81ff87ca87e6",
+    "show": "(8710, 16)"
+   },
+   "X_train_s: type": {
+    "hash": "8c51b5d2da685e972b58656e"
+   },
+   "X_train_s: values": {
+    "hash": "7e1cae2088951efed3af049b"
+   },
+   "X_val_s: first": {
+    "hash": "793ddbbbfbe8da1be6fc4c94"
+   },
+   "X_val_s: last": {
+    "hash": "2c6f6607349f8ff0ea3778bc"
+   },
+   "X_val_s: missing values": {
+    "hash": "b89ecf9a24867078c63f337c"
+   },
+   "X_val_s: shape": {
+    "hash": "7effd38b8f8780ee5c7fae76",
+    "show": "(2178, 16)"
+   },
+   "X_val_s: type": {
+    "hash": "d648dd01c92464612c0587b3"
+   },
+   "X_val_s: values": {
+    "hash": "e186bb6d4e01786b89136fc8"
+   }
+  }
+ },
+ "2.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "dtype=torch.float32 for features; torch.tensor(y_train) for labels.",
+  "parts": {
+   "X dtype": {
+    "hash": "c9d438e0b70f44bfd6c5171f"
+   },
+   "X_train_t": {
+    "hash": "719b4d10dee37d732eddd729"
+   },
+   "y dtype": {
+    "hash": "4fbc86968708ee2cd555ee82"
+   }
+  }
+ },
+ "2.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "batch_size=64; len(train_loader) counts the batches.",
+  "parts": {
+   "n_batches": {
+    "hash": "2f1b82fc2681e47647bc2b62"
+   }
+  }
+ },
+ "3.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "16*32 + 32 + 32*16 + 16 + 16*7 + 7.",
+  "parts": {
+   "n_params": {
+    "hash": "fbaeee4bdab3e74e1df78c68"
+   }
+  }
+ },
+ "3.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "One row of 7 logits per bean in the batch.",
+  "parts": {
+   "logits shape": {
+    "hash": "39e7a95a4c01ba640aede58f"
+   }
+  }
+ },
+ "3.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "nn.CrossEntropyLoss() on X_val_t, y_val_t.",
+  "parts": {
+   "close to ln 7": {
+    "hash": "7b0dfa565c4b3f71610b7d10"
+   }
+  }
+ },
+ "4.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Train with lr=1e-3 for 15 epochs; append evaluate(model, X_val_t, y_val_t) after each epoch.",
+  "parts": {
+   "15 epochs": {
+    "hash": "621ac89f0fec146b8b135533"
+   },
+   "test above 0.9": {
+    "hash": "4b84e2f59a8a1000ea95cb45"
+   },
+   "validation above 0.9": {
+    "hash": "b5432ca57f1435bbfead476d"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Logistic regression draws straight boundaries. If that is enough, extra layers can't help much.",
+  "optional": false,
+  "parts": {
+   "checkin_4": {
+    "hash": "8d1d6f8336f2f1f71f78eafe"
+   }
+  }
+ },
+ "5.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Each run: torch.manual_seed(1), a new BeanNet, 15 epochs.",
+  "parts": {
+   "fast is worse": {
+    "hash": "0df95b3b1f998af93e1a06fb"
+   },
+   "slow is worse": {
+    "hash": "5b0cc686c13323262421b32d"
+   },
+   "unscaled is worse": {
+    "hash": "5fd66b304e7a152aca889dfd"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Compare the three curves from 5.3.",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "fe73161f0af28a72f2eb8d25"
+   }
+  }
+ },
+ "6.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "torch.save(model.state_dict(), 'beans.pt'), then reloaded.load_state_dict(torch.load('beans.pt')).",
+  "optional": true,
+  "parts": {
+   "same": {
+    "hash": "028858b77848cbcee28c26ba"
+   }
+  }
+ }
+}
