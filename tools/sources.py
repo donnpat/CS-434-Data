@@ -178,4 +178,19 @@ DATASETS = {
                "separate direct ratings from another prompt (0 to 1, steps of 0.1). These are model outputs, not human "
                "judgments, and the descriptions are the model's words, not lyrics."),
         used_by="Activities 17-18"),
+    "nyphil-programs": dict(
+        title="New York Philharmonic concert programs (Lab 1)",
+        built_by="lab/lab1/make_data.py", built_in="the course repo",
+        source="New York Philharmonic Performance History, https://github.com/nyphilarchive/PerformanceHistory "
+               "(commit c3d7132, downloaded 2026-11-25)",
+        license="CC0 1.0 (public domain dedication, New York Philharmonic Leon Levy Digital Archives)",
+        citation="New York Philharmonic Leon Levy Digital Archives. Performance History [Dataset]. "
+                 "https://github.com/nyphilarchive/PerformanceHistory",
+        about=("`lab1-train.json.gz`: 12,000 of the 15,083 programs, chosen at random (seed 434), exactly as published "
+               "(the upstream `{\"programs\": [...]}` layout, in upstream order). `lab1-messy-sample.json`: 300 of "
+               "those programs with text and times deliberately roughed up (letter case, extra spaces, other time "
+               "formats, a few missing times and conductors) and with program ids, seasons and dates removed; "
+               "`train_index` gives each one's position in the training file. Another 3,000 programs, roughed up "
+               "the same way, are kept back for grading and are not in this repo."),
+        used_by="Lab 1"),
 }

@@ -63,7 +63,7 @@ def card(name, d, rows):
              f"- **License:** {d['license']}",
              f"- **Cite:** {d['citation']}",
              f"- **Used by:** {d['used_by']}",
-             (f"- **Built:** {time.strftime('%Y-%m-%d')} by `{d['built_by']}` (a derived subset; see below)"
+             (f"- **Built:** {time.strftime('%Y-%m-%d')} by `{d['built_by']}`{' in ' + d['built_in'] if d.get('built_in') else ''} (a derived subset; see below)"
               if d.get("built_by") else
               f"- **Snapshot:** {time.strftime('%Y-%m-%d')} (files as downloaded, unchanged)"), ""]
     if d.get("about"):
