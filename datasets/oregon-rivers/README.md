@@ -7,7 +7,7 @@
 - **Used by:** Lab 2
 - **Built:** 2026-12-03 by `lab/lab2/make_data.py` in the course repo (a derived subset; see below)
 
-`lab2-train.csv`: 36,000 random river-days (seed 434) from 2021-02-01 to 2024-12-31 for 30 Oregon gauges (tier A, at least 98% of hours present, spread over basin sizes from 11 to 7,600 square miles). Flow is the mean of the hourly values on each Pacific calendar day (at least 20 hours); weather is ERA5 averaged over each basin's sites (weighted by basin share). Columns: river, date, basin_mi2, flow, flow_lag1, flow_lag2, flow_7d, precip_mm, precip_3d, precip_7d, precip_30d, temp_c, temp_max_c, snow_m, snow_change_m, radiation_wm2, soil_moisture, doy, and the targets flow_tomorrow and surge (flow_tomorrow >= 1.2 x flow). 8,000 river-days from 2025-2026 are kept back for grading and are not in this repo.
+`lab2-train.csv`: 36,000 random river-days (seed 434) from 2021-02-01 to 2024-12-31 for 30 Oregon gauges (tier A, at least 98% of hours present, spread over basin sizes from 11 to 7,600 square miles). Flow is the mean of the hourly values on each Pacific calendar day (at least 20 hours); weather is ERA5 averaged over each basin's sites (weighted by basin share). Columns: river, date, basin_mi2, flow, flow_lag1, flow_lag2, flow_7d, precip_mm, precip_3d, precip_7d, precip_30d, precip_forecast_mm (the day t+1 total, standing in for a perfect next-day forecast), temp_c, temp_max_c, snow_m, snow_change_m, radiation_wm2, soil_moisture, doy, and the targets flow_tomorrow and surge (flow_tomorrow >= 1.2 x flow). 8,000 river-days from 2025-2026 are kept back for grading and are not in this repo.
 
 | File | Bytes | SHA-256 |
 |---|---|---|
