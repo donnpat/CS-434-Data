@@ -169,6 +169,17 @@
    }
   }
  },
+ "2.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Which rows does `pipe_lr.fit(X_train, y_train)` look at?",
+  "optional": false,
+  "parts": {
+   "checkin_2": {
+    "hash": "0ee19305c33ed10915e22b31"
+   }
+  }
+ },
  "3.6": {
   "digits": 3,
   "gate": false,
@@ -201,63 +212,22 @@
  "4.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "A model that does much better on data it trained on than on new data is...",
+  "hint": "At the right end of the plot, is the red line above or below the diagonal?",
   "optional": false,
   "parts": {
    "checkin_4": {
-    "hash": "ccb3859e50b89e3680207584"
+    "hash": "e389c4522e5973d40be2b608"
    }
   }
  },
  "5.1": {
   "digits": 3,
   "gate": false,
-  "hint": "KFold(n_splits=10) on the training set; refit the pipeline on each fold.",
-  "parts": {
-   "scores": {
-    "hash": "fd88dd9110e0b061c926c65f"
-   }
-  }
- },
- "5.5": {
-  "digits": 3,
-  "gate": false,
-  "hint": "cross_val_score(pipe_lr, X_train, y_train, cv=KFold(n_splits=10)), then n_splits=5; refit before scoring the test set.",
-  "optional": false,
-  "parts": {
-   "scores_5": {
-    "hash": "f9538d9fe0164743ebbf14d1"
-   },
-   "scores_cv": {
-    "hash": "e810a1ef78807316e371e446"
-   },
-   "test_r2": {
-    "hash": "b19bef8eccef8cd2b6f1c833"
-   }
-  }
- },
- "5.Q": {
-  "digits": 3,
-  "gate": false,
-  "hint": "What does stratifying keep the same in every fold?",
-  "optional": false,
-  "parts": {
-   "checkin_5": {
-    "hash": "8df33e3a950253f12b0edf25"
-   }
-  }
- },
- "6.2": {
-  "digits": 3,
-  "gate": false,
-  "hint": "param_grid={'randomforestregressor__n_estimators': [10, 50, 100]}, cv=5",
+  "hint": "make_pipeline(StandardScaler(), LinearRegression()), fit on X_train, y_train.",
   "optional": true,
   "parts": {
-   "best n_estimators": {
-    "hash": "2ef61cb7254c6d0690b15bfd"
-   },
-   "test score": {
-    "hash": "b4b3390d9190ea0abdc3ae09"
+   "linear test score": {
+    "hash": "23e72b9e752cd7f8d5033bda"
    }
   }
  }

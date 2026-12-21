@@ -2,174 +2,202 @@
  "1.1": {
   "digits": 3,
   "gate": true,
-  "hint": "The file has no header row: header=None, names=attributes.",
+  "hint": "Run the provided cell as it is.",
   "parts": {
    "df: columns": {
-    "hash": "d6faf2d266c9e21c589d4691"
+    "hash": "d2874731f0af79827937668a"
    },
    "df: first row": {
-    "hash": "a48625d051a2d3949bde5fa6"
+    "hash": "10c7d16c8ccc6824bc3fbc55"
    },
    "df: last row": {
-    "hash": "b227ad3faf147bf46fd1e5b5"
+    "hash": "433f9ba241602666a8017f28"
    },
    "df: missing values": {
     "hash": "e6692942e1e514c9ce076f93"
    },
    "df: rows": {
-    "hash": "3e12b18063159ac9b127ff5d",
-    "show": "4,601"
+    "hash": "86fbb0cfa88eadc2350f1832",
+    "show": "731"
    },
    "df: types": {
-    "hash": "3c0d4186b5fadb9afbcdbc5d"
+    "hash": "164e89ce42c652e7371d27bf"
    },
    "df: values": {
-    "hash": "a989079dad6f77fb6de9c931"
+    "hash": "8f2693279a312669ba5b6c55"
    }
   }
  },
- "1.5": {
-  "digits": 3,
-  "gate": false,
-  "hint": "Count the rows with spam == 1 and spam == 0.",
-  "parts": {
-   "ham": {
-    "hash": "e3553c3abd49476919ac023c"
-   },
-   "spam": {
-    "hash": "08826acfc6940572a89f90eb"
-   }
-  }
- },
- "2.2": {
+ "1.2": {
   "digits": 3,
   "gate": true,
-  "hint": "test_size=0.2, stratify=y, random_state=1.",
+  "hint": "Run the provided cell as it is (after 1.1).",
   "parts": {
    "X_test: first": {
-    "hash": "47f1ec94e6d4a8159224b5dc"
+    "hash": "3c18d4832b1a264428a9779f"
    },
    "X_test: last": {
-    "hash": "5ddd3fc4a4f15c762f9ca946"
+    "hash": "f55de43fc8f078f616f80b0c"
    },
    "X_test: missing values": {
-    "hash": "5babd6828b5a1f7f3fcc9903"
+    "hash": "26689c9f1fc71279e559e885"
    },
    "X_test: shape": {
-    "hash": "5d93a946b0755d91cae8e4b0",
-    "show": "(921, 57)"
+    "hash": "c401251d73d39bdf322259fb",
+    "show": "(242, 11)"
    },
    "X_test: type": {
-    "hash": "7e8f63578858cfcb2e251184"
+    "hash": "5ba9f603d41094c4558079ae"
    },
    "X_test: values": {
-    "hash": "f0fb28e1b497d9edcf578c27"
+    "hash": "b6d5c54fe224dfcdb2cfab71"
    },
    "X_train: first": {
-    "hash": "1d33cfa98915d5749374a665"
+    "hash": "6c486f0c1197b005f77e2789"
    },
    "X_train: last": {
-    "hash": "8e3c19f39cb994d86ae20f3e"
+    "hash": "9c0bbc838866bd1b0e4b0210"
    },
    "X_train: missing values": {
-    "hash": "d23138ec5b8e19753909676c"
+    "hash": "6f70cc078bc7ec681dff09b2"
    },
    "X_train: shape": {
-    "hash": "ee5436c27140a00d1d1c5e13",
-    "show": "(3680, 57)"
+    "hash": "e86aeeca6556b1903c3519c7",
+    "show": "(489, 11)"
    },
    "X_train: type": {
-    "hash": "84c45f66d9b4f5c9e9519f56"
+    "hash": "f76136df6b5a1b3af5aba13f"
    },
    "X_train: values": {
-    "hash": "e677b0cc20e08c54afc84a8d"
+    "hash": "c4067ed5f9d6162dd279c6ce"
    },
    "y_test: first": {
-    "hash": "948e1110bf6ff56b6ed54400"
+    "hash": "969b40aebe60e327d56620e2"
    },
    "y_test: last": {
-    "hash": "2b2191dc3f6c055fc2554c9a"
+    "hash": "a488fb15413f6048da0becf7"
    },
    "y_test: missing values": {
-    "hash": "1080d3ebd6a92539b0dfb11a"
+    "hash": "291b1712e193a19147f22f4d"
    },
    "y_test: shape": {
-    "hash": "477e44568878038a4837f46e",
-    "show": "(921,)"
+    "hash": "f81c46b27d40f7a189cb82f8",
+    "show": "(242,)"
    },
    "y_test: type": {
-    "hash": "203d108a019be1752f8b13af"
+    "hash": "02559ffefa1ec0c16dc27c8f"
    },
    "y_test: values": {
-    "hash": "e2b6b517f0042c86eefe44e9"
+    "hash": "bed3d7ee9cb9083c8713f4d4"
    },
    "y_train: first": {
-    "hash": "0a622916019e610b5b0534ed"
+    "hash": "ed19f4d085be218d33d8f10e"
    },
    "y_train: last": {
-    "hash": "f1d7e3c30b50aa31a43de990"
+    "hash": "4b1f6e547a47feb6f26efbd8"
    },
    "y_train: missing values": {
-    "hash": "294b0a17dfac86b96422f24f"
+    "hash": "e51f79659a3ba9176abdd18b"
    },
    "y_train: shape": {
-    "hash": "5ca917b4be3e9fb2a3e5b65e",
-    "show": "(3680,)"
+    "hash": "8c3bb4bcc813a03fd1eb5f6b",
+    "show": "(489,)"
    },
    "y_train: type": {
-    "hash": "2dab3d8866f7578465af393b"
+    "hash": "bf74e8df55ae3e3bf051e214"
    },
    "y_train: values": {
-    "hash": "00dffbb721445a3f399afe78"
+    "hash": "e015071d910f8de7c055387f"
    }
   }
  },
- "2.5": {
+ "2.1": {
   "digits": 3,
   "gate": false,
-  "hint": "Fit the pipeline from 2.3 on the training set, then predict X_test.",
+  "hint": "learning_curve(pipe_lr, X_train, y_train, train_sizes=np.linspace(0.1, 1.0, 10), cv=10); test_mean = np.mean(test_scores, axis=1).",
   "parts": {
-   "y_pred: first": {
-    "hash": "a18410c88a477ed487bc412d"
+   "test_mean: first": {
+    "hash": "4911960d68745ffd29830a61"
    },
-   "y_pred: last": {
-    "hash": "00bc50a7ec6b3c1e643b72f0"
+   "test_mean: last": {
+    "hash": "b4b78f73a2441908a6213d1e"
    },
-   "y_pred: missing values": {
-    "hash": "092393cddefebfb257c0a125"
+   "test_mean: missing values": {
+    "hash": "a0e973413a2c8894ebc99291"
    },
-   "y_pred: shape": {
-    "hash": "45fde3a7716b8f7e10ed07f1",
-    "show": "(921,)"
+   "test_mean: shape": {
+    "hash": "9c9910db4fa28b1f09b931a5",
+    "show": "(10,)"
    },
-   "y_pred: type": {
-    "hash": "72b5de7ad213396bc8a10753"
+   "test_mean: type": {
+    "hash": "ad201b284a8ef020d998d3c3"
    },
-   "y_pred: values": {
-    "hash": "612a88e99943f00b5de19389"
+   "test_mean: values": {
+    "hash": "baeb4974a1bfb0e68aec2e9d"
+   },
+   "train_sizes: first": {
+    "hash": "31b3cca14e6a787276f5d779"
+   },
+   "train_sizes: last": {
+    "hash": "7e50c53963e3de2a0fd79814"
+   },
+   "train_sizes: missing values": {
+    "hash": "ade66317ba6a6dc8d3ac3fc7"
+   },
+   "train_sizes: shape": {
+    "hash": "80a3f827faf55bbf56bb876c",
+    "show": "(10,)"
+   },
+   "train_sizes: type": {
+    "hash": "a958b0f7a4b98d57fa7f123b"
+   },
+   "train_sizes: values": {
+    "hash": "173e9139f8f5bae12bf1d83a"
+   }
+  }
+ },
+ "2.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "A model that does much better on data it trained on than on new data is...",
+  "optional": false,
+  "parts": {
+   "checkin_2": {
+    "hash": "587df3eba0ef0b18ea0c2f37"
+   }
+  }
+ },
+ "3.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "KFold(n_splits=10) on the training set; refit the pipeline on each fold.",
+  "parts": {
+   "scores": {
+    "hash": "37f3cef86b8e474834489e97"
    }
   }
  },
  "3.5": {
   "digits": 3,
   "gate": false,
-  "hint": "Compare y_test with y_pred (not the probabilities).",
+  "hint": "cross_val_score(pipe_lr, X_train, y_train, cv=KFold(n_splits=10)), then n_splits=5; refit before scoring the test set.",
+  "optional": false,
   "parts": {
-   "f1": {
-    "hash": "55fb35c97b52155929cf782b"
+   "scores_5": {
+    "hash": "97debffa40b5250827bfe60f"
    },
-   "precision": {
-    "hash": "77ac6fef77d505c74195501b"
+   "scores_cv": {
+    "hash": "8cf2dd73d6cb201fba80cf14"
    },
-   "recall": {
-    "hash": "1becd518746e798e790175f8"
+   "test_r2": {
+    "hash": "999c00d7ac9ca6c63648179a"
    }
   }
  },
  "3.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "Precision = of the emails we called spam, how many were spam?",
+  "hint": "What does stratifying keep the same in every fold?",
   "optional": false,
   "parts": {
    "checkin_3": {
@@ -177,82 +205,80 @@
    }
   }
  },
- "4.4": {
+ "4.2": {
   "digits": 3,
   "gate": false,
-  "hint": "Each function takes (y_test, y_pred).",
+  "hint": "GridSearchCV(pipe_lr, param_grid={'randomforestregressor__n_estimators': [10, 50, 100]}, cv=5), fit on the training set.",
   "parts": {
-   "kappa": {
-    "hash": "d44b668716097419226f49e1"
+   "best n_estimators": {
+    "hash": "427ef0759f9a015b5ca23c54"
    },
-   "pearson_r": {
-    "hash": "da12fb8b42dfc7931868edbd"
-   },
-   "spearman_r": {
-    "hash": "2cc4a03c460626c9e916de7e"
+   "test score": {
+    "hash": "0e78812f6ff21ed4a04bd9a5"
    }
   }
  },
- "4.5": {
+ "4.3": {
   "digits": 3,
   "gate": false,
-  "hint": "matthews_corrcoef(y_test, y_pred)",
+  "hint": "RandomizedSearchCV(pipe_lr, ranges, n_iter=10, cv=5, random_state=1) with the three ranges given; fit on the training set.",
+  "parts": {
+   "best min_samples_leaf": {
+    "hash": "f91f19d407e73714a0df3ba3"
+   },
+   "best n_estimators": {
+    "hash": "263f6e43c82c978049ab8ec8"
+   },
+   "test score": {
+    "hash": "cf5945717cc0920c2906ba63"
+   }
+  }
+ },
+ "4.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "A grid of 3 settings with 5 values each is 125 fits per fold. How many does `n_iter=10` make?",
   "optional": false,
   "parts": {
-   "mcc": {
-    "hash": "2a00099325da12a4d9514792"
+   "checkin_4": {
+    "hash": "b8224d59b032d2f909fd1a8b"
    }
   }
  },
- "5.3": {
+ "5.2": {
   "digits": 3,
   "gate": false,
-  "hint": "Use y_test and y_pred.",
+  "hint": "On all of X, y: KFold(n_splits=5, shuffle=True, random_state=1), then TimeSeriesSplit(n_splits=5); scoring='neg_mean_absolute_error', and negate the mean.",
   "parts": {
-   "aprc": {
-    "hash": "85a985ee948708a1a3177225"
+   "mae_shuffled": {
+    "hash": "f78730b8003c6285a476b40d"
    },
-   "auroc": {
-    "hash": "139f977972646cb076e0ca3f"
+   "mae_time": {
+    "hash": "d028b8b6186a682805038969"
    }
   }
  },
- "5.5": {
+ "5.4": {
   "digits": 3,
   "gate": false,
-  "hint": "Pass probas_[:, 1], not y_pred.",
-  "optional": false,
+  "hint": "Fit on the rows with yr == 0, score the rows with yr == 1; then GroupKFold(n_splits=6) with groups = df['yr'] * 12 + df['mnth'].",
   "parts": {
-   "aprc_p": {
-    "hash": "ac2d22680a105a95ce1bcd9a"
+   "mae_2012": {
+    "hash": "120073d6205ad0af56ddb774"
    },
-   "auroc_p": {
-    "hash": "46d49f535b8a744cf54c55eb"
+   "mae_group": {
+    "hash": "6f5796255b7120298e24465e"
    }
   }
  },
  "5.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "Which variable did each one use: `probas_` or `y_pred`?",
+  "hint": "Which split looks most like the real job: learn from the past, predict the future?",
   "optional": false,
   "parts": {
    "checkin_5": {
-    "hash": "5dd021013248e28a0e1cbe57"
-   }
-  }
- },
- "6.2": {
-  "digits": 3,
-  "gate": false,
-  "hint": "(probas_[:, 1] >= 0.3).astype(int)",
-  "optional": true,
-  "parts": {
-   "precision_03": {
-    "hash": "cb046584b2fa02cb2385942a"
-   },
-   "recall_03": {
-    "hash": "ef6ace60553619a8829fbbe6"
+    "hash": "353a8f643774cf88dfce6d9b"
    }
   }
  }

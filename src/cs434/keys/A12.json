@@ -5,13 +5,13 @@
   "hint": "header=None; rename the last two columns latitude and longitude; convert both to radians once.",
   "parts": {
    "df: columns": {
-    "hash": "d3a98fd0c2dd8ee00c7eeed7"
+    "hash": "21d183e338df7af33f7ff682"
    },
    "df: first row": {
-    "hash": "6f8b85c25e20f7f77ebd1d74"
+    "hash": "e7121875b3c657ae04491cf6"
    },
    "df: last row": {
-    "hash": "6cfdc837e71aec03100e18ea"
+    "hash": "9f3ab86743ef18c55a6ce47a"
    },
    "df: missing values": {
     "hash": "bcb89b90b74779beef975583"
@@ -21,193 +21,159 @@
     "show": "1,059"
    },
    "df: types": {
-    "hash": "8aad4206dc7ca32f7cb655f6"
+    "hash": "0f13e865dfd07d87730f5209"
    },
    "df: values": {
-    "hash": "4d42c26a106dd66c1c199f06"
+    "hash": "fe5918fdbf41b5bf3ce89741"
    }
   }
  },
- "2.3": {
+ "2.2": {
   "digits": 3,
   "gate": true,
   "hint": "X is every column but the last two.",
   "parts": {
    "X: first": {
-    "hash": "80be2c98ea6daaee77ff9e66"
+    "hash": "cd712f97c7728c3ba78fd3d1"
    },
    "X: last": {
-    "hash": "bef4b40fbf0d4655ea5eb58a"
+    "hash": "f89500f8000bd475a6d3113e"
    },
    "X: missing values": {
-    "hash": "909dc4e747acd752879d9d0a"
+    "hash": "e6624e3346ed9267f61b5722"
    },
    "X: shape": {
-    "hash": "421395d92fc8c1e9000fec1c",
-    "show": "(1059, 116)"
+    "hash": "a538e4aabc35b9a090e8e0af",
+    "show": "(1059, 68)"
    },
    "X: type": {
-    "hash": "0418de0e72b210dfcb95b176"
+    "hash": "8acd50a03aa9ac12507d9d44"
    },
    "X: values": {
-    "hash": "fb5f2d8575ec3d90aa8918d2"
+    "hash": "6ca716c7de501bbd7c527add"
    },
    "y_lat: first": {
-    "hash": "623b128039ca431cb6897cfc"
+    "hash": "a0d85b647a0c43132531e87b"
    },
    "y_lat: last": {
-    "hash": "166749ec4a3496dfb26ed6a4"
+    "hash": "4809d336fdc6accbd3ae8a12"
    },
    "y_lat: missing values": {
-    "hash": "bc76d7df601fec5bfca97075"
+    "hash": "17efd8a49fa055dd6312936c"
    },
    "y_lat: shape": {
-    "hash": "cc9fae9ab0ab7e12b74f2cda",
+    "hash": "36432e341e5c4e9939a4fd23",
     "show": "(1059,)"
    },
    "y_lat: type": {
-    "hash": "7b2e5d1b1a0cb0e32f64dfc8"
+    "hash": "5f1df611608f6557f5e4f00e"
    },
    "y_lat: values": {
-    "hash": "4e839e8d8aa1f2128bdfd919"
+    "hash": "d1d662d0e68482d0bb152b12"
    },
    "y_lon: first": {
-    "hash": "7cf27667a08f42d33d0b79b5"
+    "hash": "c8b202e82ef6f78254499d9d"
    },
    "y_lon: last": {
-    "hash": "a3218a9b763099bb12fffc6c"
+    "hash": "6f2c8514176e2ee5c2514e44"
    },
    "y_lon: missing values": {
-    "hash": "3363a9896848843a72dbb958"
+    "hash": "1c38e4b1ea635a826799cc7f"
    },
    "y_lon: shape": {
-    "hash": "266408e13389dd6411abda0d",
+    "hash": "e168cfc1e5f87c4f2b303ec9",
     "show": "(1059,)"
    },
    "y_lon: type": {
-    "hash": "7c0aacfcae849caacc91ea5a"
+    "hash": "1bfaae78998326972dc7b735"
    },
    "y_lon: values": {
-    "hash": "4bc5e228b4ddf875863eaef8"
+    "hash": "f1973894fd3aa9f7ffa8d033"
    }
   }
  },
- "2.4": {
-  "digits": 3,
-  "gate": true,
-  "hint": "QuantileTransformer(random_state=1), fit and transform X (once).",
-  "parts": {
-   "X: first": {
-    "hash": "8478faa0600272752b66029e"
-   },
-   "X: last": {
-    "hash": "4716e79df9df6aacec96984a"
-   },
-   "X: missing values": {
-    "hash": "01cd304e534e525cf3d8f3fc"
-   },
-   "X: shape": {
-    "hash": "cb59012a160913a3475cb2b6",
-    "show": "(1059, 116)"
-   },
-   "X: type": {
-    "hash": "ef05dbf7c1a4a9427b2be8f1"
-   },
-   "X: values": {
-    "hash": "89906fe7e9a12552fe211512"
-   }
-  }
- },
- "2.5": {
-  "digits": 3,
-  "gate": true,
-  "hint": "PCA(2, random_state=1), fit and transform X.",
-  "parts": {
-   "X shape": {
-    "hash": "1291f3713bbca1a95a6eceb3"
-   },
-   "X std": {
-    "hash": "5abe0c5ba15c803dfcbf475d"
-   }
-  }
- },
- "3.3": {
+ "3.4": {
   "digits": 3,
   "gate": false,
-  "hint": "KMeans(n_clusters=3, init='random', tol=1e-5, random_state=1).",
+  "hint": "KNeighborsRegressor(n_neighbors=19, metric='chebyshev') after StandardScaler; 10-fold CV.",
   "parts": {
-   "cluster sizes": {
-    "hash": "80331e98b33bc391a6262338"
+   "r_lat": {
+    "hash": "02d3e8b8ae77bc6f55397359"
+   },
+   "r_lon": {
+    "hash": "878b6286124f87a2b9f6d59a"
    }
   }
  },
- "3.Q": {
+ "4.2": {
   "digits": 3,
   "gate": false,
-  "hint": "Where does adding another cluster stop helping much?",
-  "optional": false,
+  "hint": "PCA keeps half of the 68 features.",
   "parts": {
-   "checkin_3": {
-    "hash": "b16a6090058021fc13ff693e"
+   "components (lat)": {
+    "hash": "80c1e3d6b0601283069c6b8a"
+   },
+   "components (lon)": {
+    "hash": "52992b46fee0fd53c00ca77f"
    }
   }
  },
  "4.4": {
   "digits": 3,
   "gate": false,
-  "hint": "silhouette_samples with metric='euclidean', then the mean.",
+  "hint": "Add PCA(34, random_state=1) between the scaler and the regressor.",
   "parts": {
-   "inertia": {
-    "hash": "cd5391ff7982437eb2a713f9"
+   "r_lat": {
+    "hash": "5d4093f3110eab22bbb865f9"
    },
-   "silhouette_avg": {
-    "hash": "1fc7b78b6ae523a535effff8"
+   "r_lon": {
+    "hash": "52b056d33d5a51c6f415c146"
    }
   }
  },
- "5.2": {
+ "4.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "Use km.cluster_centers_.",
+  "hint": "The model did about as well with half the inputs.",
+  "optional": false,
   "parts": {
-   "center distances": {
-    "hash": "15ee1154d1117b7576976555"
+   "checkin_4": {
+    "hash": "773cfb8b9a69908d51d8a1be"
+   }
+  }
+ },
+ "5.6": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Sum the explained variance ratios of each PCA.",
+  "parts": {
+   "lat_sum": {
+    "hash": "9324d8a82ed2adce3e72bc6d"
+   },
+   "lon_sum": {
+    "hash": "2dc33eb0bc29cd16e066678d"
    }
   }
  },
  "5.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "Compare the three maps in 5.3.",
+  "hint": "Is PCA supervised or unsupervised?",
   "optional": false,
   "parts": {
    "checkin_5": {
-    "hash": "fd26d13f55a85936dd8b745a"
-   }
-  }
- },
- "5.Q2": {
-  "digits": 3,
-  "gate": false,
-  "hint": "Look at the colors around each centroid.",
-  "optional": false,
-  "parts": {
-   "checkin_5b": {
-    "hash": "b2a324bc082221af67ce87b0"
+    "hash": "ff7f297d38d2f2fb4e6b154d"
    }
   }
  },
  "6.2": {
   "digits": 3,
   "gate": false,
-  "hint": "silhouette_score(X, labels) for each k.",
+  "hint": "np.argmax(cum_var >= 0.9) is the position of the first True; add 1.",
   "optional": true,
   "parts": {
-   "best_k_sil": {
-    "hash": "92e73b18f4c6353afb25df65"
-   },
-   "sil": {
-    "hash": "693b4bca7c95be2c89c2bcd6"
+   "n90": {
+    "hash": "c5ddad821ac29bb9c4fa59eb"
    }
   }
  }

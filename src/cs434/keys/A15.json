@@ -2,132 +2,341 @@
  "1.1": {
   "digits": 3,
   "gate": true,
-  "hint": "X, y, species = cs434.load_bees().",
+  "hint": "skiprows=25, names=names.",
   "parts": {
-   "X": {
-    "hash": "19ae59ced6656b202ad2328a"
+   "df: columns": {
+    "hash": "4b208d0af7ca00423efb4916"
    },
-   "counts": {
-    "hash": "415470b8ab36016de0bfdec1"
+   "df: first row": {
+    "hash": "4e8205466acc548b37a380c7"
+   },
+   "df: last row": {
+    "hash": "70a4f1dfb4f9ac26e12844e9"
+   },
+   "df: missing values": {
+    "hash": "b9475c00d7042e97a1b7dca9"
+   },
+   "df: rows": {
+    "hash": "c385037e83d930fc6b518a14",
+    "show": "13,611"
+   },
+   "df: types": {
+    "hash": "88b22eb3224e4a725256ff89"
+   },
+   "df: values": {
+    "hash": "2272e9ce9b6fe7207b22c499"
    }
   }
  },
  "1.3": {
   "digits": 3,
   "gate": true,
-  "hint": "train_test_split(X, y, test_size=0.25, stratify=y, random_state=1).",
+  "hint": "classes = sorted(df['Class'].unique()); map each name to its index.",
   "parts": {
-   "first test labels": {
-    "hash": "1f419af243df6a73f017fc7d"
+   "X: first": {
+    "hash": "92f448880d692ef1ec70c188"
    },
-   "test": {
-    "hash": "39d7f22ffc1951e5cf6e0924"
+   "X: last": {
+    "hash": "8da28ac29c9d09d8309fec15"
    },
-   "train": {
-    "hash": "afad03042c8f5fcd17433b60"
+   "X: missing values": {
+    "hash": "b55be5e3cdd45e33efbb78f6"
+   },
+   "X: shape": {
+    "hash": "83a47a36cf59dc9834f154a7",
+    "show": "(13611, 16)"
+   },
+   "X: type": {
+    "hash": "732ed3772fb4e4de80dd8bd6"
+   },
+   "X: values": {
+    "hash": "ecafac65b6b0bb3aa14d559f"
+   },
+   "classes": {
+    "hash": "7b264f91237200c2d303c7b4"
+   },
+   "y: first": {
+    "hash": "3cdc034c728997acc2d8cd5b"
+   },
+   "y: last": {
+    "hash": "86980a57d130b04448d4a13c"
+   },
+   "y: missing values": {
+    "hash": "7fcaa5c2b604d804014d1026"
+   },
+   "y: shape": {
+    "hash": "4135a8fa6a2fb36843ba46f1",
+    "show": "(13611,)"
+   },
+   "y: type": {
+    "hash": "a7a89ea3478fabdfeb04be38"
+   },
+   "y: values": {
+    "hash": "d50220cf39a9f25eb4e53254"
    }
   }
  },
  "1.4": {
   "digits": 3,
   "gate": true,
-  "hint": "float32, .permute(0, 3, 1, 2), / 255; batch_size=64.",
+  "hint": "test_size=0.2, stratify, random_state=1; then the same again on the training part.",
   "parts": {
-   "Xt_train": {
-    "hash": "e4914b47d0381f102e5d0a4d"
+   "X_test: first": {
+    "hash": "012062f43153bf69f460141c"
    },
-   "batches": {
-    "hash": "fd0efa1a80a1e3ef851f3d04"
+   "X_test: last": {
+    "hash": "dc6949d0181b86117b18d7cd"
    },
-   "max": {
-    "hash": "bf6afd0ec635a43d5da72b4a"
+   "X_test: missing values": {
+    "hash": "b99b509d2ce4a1116d11e60c"
+   },
+   "X_test: shape": {
+    "hash": "baba5e4bde5716562f4118cd",
+    "show": "(2723, 16)"
+   },
+   "X_test: type": {
+    "hash": "5038b2bd5736bc3cea7ccc6a"
+   },
+   "X_test: values": {
+    "hash": "e907869cc4604e4de95df883"
+   },
+   "X_train: first": {
+    "hash": "1f31514254927a7f813e48cc"
+   },
+   "X_train: last": {
+    "hash": "2da7c307a42b4a2be6c19e14"
+   },
+   "X_train: missing values": {
+    "hash": "4679da079ff77ccf41908f92"
+   },
+   "X_train: shape": {
+    "hash": "789599bc422d795067271abd",
+    "show": "(8710, 16)"
+   },
+   "X_train: type": {
+    "hash": "b553bfe2f3cef4e8eb468e1a"
+   },
+   "X_train: values": {
+    "hash": "3374dcfd72f4e9672d726248"
+   },
+   "X_val: first": {
+    "hash": "9d433fc11f760a06896add06"
+   },
+   "X_val: last": {
+    "hash": "260ee2840523952e5d51d27a"
+   },
+   "X_val: missing values": {
+    "hash": "7a0265985b3766214a2fd4fd"
+   },
+   "X_val: shape": {
+    "hash": "4e3e99cf87f2c69bbcb75497",
+    "show": "(2178, 16)"
+   },
+   "X_val: type": {
+    "hash": "391e7ceff1490293990a80fc"
+   },
+   "X_val: values": {
+    "hash": "7c42a98aba06df117206cc5a"
+   },
+   "y_test: first": {
+    "hash": "b23d37b9b705955590b931b3"
+   },
+   "y_test: last": {
+    "hash": "cad5efe602adaa77f9287e78"
+   },
+   "y_test: missing values": {
+    "hash": "83ffbd8cea590685c9c1a7ec"
+   },
+   "y_test: shape": {
+    "hash": "f3dbf8af1fe5eff5b5fa0b5c",
+    "show": "(2723,)"
+   },
+   "y_test: type": {
+    "hash": "ceafa5da1cfe0b447949f8d1"
+   },
+   "y_test: values": {
+    "hash": "339d6d3a9cc89d8e088c080d"
+   },
+   "y_train: first": {
+    "hash": "3e66f86ec18f222f2b15a1e1"
+   },
+   "y_train: last": {
+    "hash": "0afdc6c597bb7831c0fb7141"
+   },
+   "y_train: missing values": {
+    "hash": "72ff227c1b7c16354bdd04de"
+   },
+   "y_train: shape": {
+    "hash": "aa7bbc03d496d0895081bbe3",
+    "show": "(8710,)"
+   },
+   "y_train: type": {
+    "hash": "07299ca5db4073ae3bff84f0"
+   },
+   "y_train: values": {
+    "hash": "18eda816562e95eafe0566a6"
+   },
+   "y_val: first": {
+    "hash": "85c7797fa9620e000a0b71c5"
+   },
+   "y_val: last": {
+    "hash": "efeaefed804cb9b53897f102"
+   },
+   "y_val: missing values": {
+    "hash": "b0190e109141884475176433"
+   },
+   "y_val: shape": {
+    "hash": "819094a37fbaa9315249ddd5",
+    "show": "(2178,)"
+   },
+   "y_val: type": {
+    "hash": "e87fce43df3c784effe71bd3"
+   },
+   "y_val: values": {
+    "hash": "d9e7d495452454adb5d60eb8"
    }
   }
  },
- "2.2": {
+ "1.5": {
   "digits": 3,
-  "gate": false,
-  "hint": "Three Conv2d-BatchNorm2d-ReLU-MaxPool2d blocks (3->16->32->64), then AdaptiveAvgPool2d(1), Flatten, Linear(64, 4).",
+  "gate": true,
+  "hint": "Fit the scaler on X_train only.",
   "parts": {
-   "n_params": {
-    "hash": "06920ba7460aaeb218dba468"
+   "X_test_s: first": {
+    "hash": "c37e349e8b38169f1da97d3f"
+   },
+   "X_test_s: last": {
+    "hash": "63d3c4791f958e0b8da662e8"
+   },
+   "X_test_s: missing values": {
+    "hash": "a0801737d4d85b4587b4741c"
+   },
+   "X_test_s: shape": {
+    "hash": "66e50b824ed17e809ede66df",
+    "show": "(2723, 16)"
+   },
+   "X_test_s: type": {
+    "hash": "ad79c33de8bf38696faa8e30"
+   },
+   "X_test_s: values": {
+    "hash": "b0923b54806af891dde2f464"
+   },
+   "X_train_s: first": {
+    "hash": "cbb0cadaf0c8c10e88f02d0c"
+   },
+   "X_train_s: last": {
+    "hash": "aac1e258b48d5496d0aa20ff"
+   },
+   "X_train_s: missing values": {
+    "hash": "fe4fb29ceb7c86ad163d1776"
+   },
+   "X_train_s: shape": {
+    "hash": "8f5b24b99e55a9f5d80310e0",
+    "show": "(8710, 16)"
+   },
+   "X_train_s: type": {
+    "hash": "4a6cc361f5c694365599f70e"
+   },
+   "X_train_s: values": {
+    "hash": "c97ea7815377cb176144aeff"
+   },
+   "X_val_s: first": {
+    "hash": "ddae6643bc4983298b105c36"
+   },
+   "X_val_s: last": {
+    "hash": "3ecb78fba86b7c547a08c4c7"
+   },
+   "X_val_s: missing values": {
+    "hash": "4deab212d52f73bbb12f2f5b"
+   },
+   "X_val_s: shape": {
+    "hash": "3b262521a030b4b1779dfd55",
+    "show": "(2178, 16)"
+   },
+   "X_val_s: type": {
+    "hash": "4918ce5e673b6ec6111b9d32"
+   },
+   "X_val_s: values": {
+    "hash": "e27753b433005efa9bf684dd"
    }
   }
  },
- "2.4": {
+ "2.1": {
   "digits": 3,
   "gate": false,
-  "hint": "train(cnn, loader, epochs=6).",
+  "hint": "dtype=torch.float32 for features; torch.tensor(y_train) for labels.",
   "parts": {
-   "above chance": {
-    "hash": "9f19d8bc23dbbb07bf11ed5f"
+   "X dtype": {
+    "hash": "26b1fb0cc20e0e83b37f37fe"
+   },
+   "X_train_t": {
+    "hash": "cc415044721080cd62e75594"
+   },
+   "y dtype": {
+    "hash": "b0313437ec3d7f6adf062ff1"
+   }
+  }
+ },
+ "2.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "batch_size=64; len(train_loader) counts the batches.",
+  "parts": {
+   "n_batches": {
+    "hash": "a392705b88f53ca7a8f65385"
    }
   }
  },
  "3.2": {
   "digits": 3,
   "gate": false,
-  "hint": "Standardize each batch with mean and std, run mobilenet under torch.no_grad().",
+  "hint": "16*32 + 32 + 32*16 + 16 + 16*7 + 7.",
   "parts": {
-   "F_test": {
-    "hash": "1dca165bcc97713c8dc2c59e"
-   },
-   "F_train": {
-    "hash": "ce75d77bcce9c887e6539c30"
+   "n_params": {
+    "hash": "d1bed4f3e83611dfbeef6e38"
    }
   }
  },
  "3.3": {
   "digits": 3,
   "gate": false,
-  "hint": "LogisticRegression(C=0.1, max_iter=3000) on F_train.",
+  "hint": "One row of 7 logits per bean in the batch.",
   "parts": {
-   "above 0.42": {
-    "hash": "5c67c7f521563c4fa6fff32b"
+   "logits shape": {
+    "hash": "32030a63c00ae776bca6c1ac"
+   }
+  }
+ },
+ "3.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "nn.CrossEntropyLoss() on X_val_t, y_val_t.",
+  "parts": {
+   "close to ln 7": {
+    "hash": "bfc2c388c02bc41a9173e201"
+   }
+  }
+ },
+ "4.4": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Train with lr=1e-3 for 15 epochs; append evaluate(model, X_val_t, y_val_t) after each epoch.",
+  "parts": {
+   "15 epochs": {
+    "hash": "d37065e269f5f3357d637224"
    },
-   "beats scratch": {
-    "hash": "fb04f383a369b21f5c4f2670"
-   }
-  }
- },
- "3.Q": {
-  "digits": 3,
-  "gate": false,
-  "hint": "Transfer learning reuses what a network learned on a large dataset.",
-  "optional": false,
-  "parts": {
-   "checkin_3": {
-    "hash": "d9fb33454b19c1829fa4bd29"
-   }
-  }
- },
- "4.1": {
-  "digits": 3,
-  "gate": false,
-  "hint": "Clone, then set [:, :, a:a + size, a:a + size] = 0.5 with a = (128 - size) // 2.",
-  "parts": {
-   "center gray": {
-    "hash": "cf6435e3647de8d430ac72c3"
+   "test above 0.9": {
+    "hash": "a4ec3557400d094fcb1562a0"
    },
-   "edges kept": {
-    "hash": "bea925cd1d7c3a3a22e6499a"
-   }
-  }
- },
- "4.2": {
-  "digits": 3,
-  "gate": false,
-  "hint": "clf.score(features(Xt_hidden), y_test).",
-  "parts": {
-   "drops": {
-    "hash": "e97ec18489b9ef6b8cb1b0a0"
+   "validation above 0.9": {
+    "hash": "9ee2bafc07429c9bd1b00d0a"
    }
   }
  },
  "4.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "Species live in different regions and fly at different times, so the backgrounds differ too.",
+  "hint": "Logistic regression draws straight boundaries. If that is enough, extra layers can't help much.",
   "optional": false,
   "parts": {
    "checkin_4": {
@@ -135,14 +344,41 @@
    }
   }
  },
- "5.1": {
+ "5.4": {
   "digits": 3,
   "gate": false,
-  "hint": "Crop [a:a + size] on both image axes, then interpolate to 128.",
+  "hint": "Each run: torch.manual_seed(1), a new BeanNet, 15 epochs.",
+  "parts": {
+   "fast is worse": {
+    "hash": "94d01f578a29a94cf1687543"
+   },
+   "slow is worse": {
+    "hash": "3decd67a72fdd9bc9ceab162"
+   },
+   "unscaled is worse": {
+    "hash": "00d61a9145f6bd79d897480e"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Compare the three curves from 5.3.",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "0775960ef9a323668c8d0531"
+   }
+  }
+ },
+ "6.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "torch.save(model.state_dict(), 'beans.pt'), then reloaded.load_state_dict(torch.load('beans.pt')).",
   "optional": true,
   "parts": {
-   "zoom above chance": {
-    "hash": "fd87be9963c81fcce00cf18d"
+   "same": {
+    "hash": "ad082f6bf4f4c40f5b5293ac"
    }
   }
  }

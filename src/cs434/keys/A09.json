@@ -2,207 +2,209 @@
  "1.1": {
   "digits": 3,
   "gate": true,
-  "hint": "No header row: names=header.",
+  "hint": "No header row: names=header. Values are separated by runs of spaces: sep=r'\\s+'.",
   "parts": {
    "df: columns": {
-    "hash": "9372f6aac3754ae75f4929b7"
+    "hash": "7c8e1497c6987fb4cea14495"
    },
    "df: first row": {
-    "hash": "c9e10ecaa14d6d6146e75fed"
+    "hash": "6f1d4739493b9386d19005a4"
    },
    "df: last row": {
-    "hash": "4e353b53632b63f13aecc297"
+    "hash": "a070c90fe36f563659879bd5"
    },
    "df: missing values": {
     "hash": "25b6c12a78d063e3582f0992"
    },
    "df: rows": {
-    "hash": "9bf2a72c5126f5ce72b8bd44",
-    "show": "194"
+    "hash": "b18a5e189fdcf66fa95f3fdb",
+    "show": "1,484"
    },
    "df: types": {
-    "hash": "8309af2513e35cb88de9a791"
+    "hash": "927c509aa6f1dd083d693261"
    },
    "df: values": {
-    "hash": "55ff2cc826429957e06f2787"
+    "hash": "4acd130a5353b428229a4e83"
    }
   }
  },
- "1.5": {
+ "2.3": {
   "digits": 3,
   "gate": true,
-  "hint": "Drop area and population, one-hot encode the three color features (drop_first=True), then split the columns.",
+  "hint": "test_size=0.2, random_state=1, stratify=y.",
   "parts": {
-   "df_feats: columns": {
-    "hash": "f9153bde0b966f07fcf23247"
+   "X_test: first": {
+    "hash": "75dcaa1c4749193a0eda275e"
    },
-   "df_feats: first row": {
-    "hash": "ed2e0999005beb361ad8fed1"
+   "X_test: last": {
+    "hash": "b0af67f965151b1655861d73"
    },
-   "df_feats: last row": {
-    "hash": "69f5128234c8dad8e1b4f7f5"
+   "X_test: missing values": {
+    "hash": "dc3851032df2881c68cf2e20"
    },
-   "df_feats: missing values": {
-    "hash": "4762e43f6357f2b59b471788"
+   "X_test: shape": {
+    "hash": "2cd7044df1bfac4f65907534",
+    "show": "(297, 8)"
    },
-   "df_feats: rows": {
-    "hash": "a4d26c4e807757cdab21b144",
-    "show": "194"
+   "X_test: type": {
+    "hash": "0dacfa29c69034584f0784ac"
    },
-   "df_feats: types": {
-    "hash": "b49ef9b490b823bbbe78ca3c"
+   "X_test: values": {
+    "hash": "44104aeb75e8b578169c4138"
    },
-   "df_feats: values": {
-    "hash": "085810607e4267c2ebb60ddd"
+   "X_train: first": {
+    "hash": "087e4cdc3b2b75ec8e624871"
    },
-   "df_labels: columns": {
-    "hash": "23b29b1bd415c79b562a59cb"
+   "X_train: last": {
+    "hash": "2b4e9e50871a59d28b8275f9"
    },
-   "df_labels: first row": {
-    "hash": "8b27995974a7e97d23271b04"
+   "X_train: missing values": {
+    "hash": "97e2002f264b39755a6eab84"
    },
-   "df_labels: last row": {
-    "hash": "fb323cb38cdfff56344b2824"
+   "X_train: shape": {
+    "hash": "11613a0b4003d9c4bc96ebfb",
+    "show": "(1187, 8)"
    },
-   "df_labels: missing values": {
-    "hash": "f78da6939eef242776dc8529"
+   "X_train: type": {
+    "hash": "2f2299228e09f1a9b3ecfbb7"
    },
-   "df_labels: rows": {
-    "hash": "142acafb3e073cfbc086b1a6",
-    "show": "194"
+   "X_train: values": {
+    "hash": "fa2929e512ac1a08ae119969"
    },
-   "df_labels: types": {
-    "hash": "d0eb797aab4a8f65eb3f0632"
+   "y_test: first": {
+    "hash": "f3fd542097a506fd8c6d3d0e"
    },
-   "df_labels: values": {
-    "hash": "53ca072f69073a8022f0b8ec"
-   }
-  }
- },
- "1.Q": {
-  "digits": 3,
-  "gate": false,
-  "hint": "What would a split like `mainhue < 2.5` mean?",
-  "optional": false,
-  "parts": {
-   "checkin_1": {
-    "hash": "40fcd0412d51750720cbd704"
-   }
-  }
- },
- "2.1": {
-  "digits": 3,
-  "gate": true,
-  "hint": "X is every feature column; y is the one label column.",
-  "parts": {
-   "X: first": {
-    "hash": "4ca44ec79a4f911a8a06ccdc"
+   "y_test: last": {
+    "hash": "34b2786ca11e70052774e88a"
    },
-   "X: last": {
-    "hash": "1d938a237abbfc8e28756829"
+   "y_test: missing values": {
+    "hash": "f15b00bc2fda86ae4b536ff9"
    },
-   "X: missing values": {
-    "hash": "df1f3da2457fbe8c6dc6a23f"
+   "y_test: shape": {
+    "hash": "8dfd9b946acdae26c5c497fc",
+    "show": "(297,)"
    },
-   "X: shape": {
-    "hash": "337dedcd7f4a48e624a87983",
-    "show": "(194, 40)"
+   "y_test: type": {
+    "hash": "dcc6ba06212bc4b0f5631439"
    },
-   "X: type": {
-    "hash": "cbb5b23636dfda6553a2e773"
+   "y_test: values": {
+    "hash": "b4d04ab361b7db058d89cd55"
    },
-   "X: values": {
-    "hash": "42d1cbf783d103c7eb99b1a1"
+   "y_train: first": {
+    "hash": "ebee53d1f917d66dedbe1baa"
    },
-   "y: first": {
-    "hash": "bd1c2e878d5bbf4f8b8154b9"
+   "y_train: last": {
+    "hash": "a2bc8ec6851e4651d98f57ea"
    },
-   "y: last": {
-    "hash": "b0e5919fdc2a768efbb9567d"
+   "y_train: missing values": {
+    "hash": "af5ff7ad703cca12b8f0c475"
    },
-   "y: missing values": {
-    "hash": "5ebe7032cecbc13c13ff18ae"
+   "y_train: shape": {
+    "hash": "10377e9bcdd99020837e1ef5",
+    "show": "(1187,)"
    },
-   "y: shape": {
-    "hash": "a49e9c6d913ed56afe14377f",
-    "show": "(194,)"
+   "y_train: type": {
+    "hash": "2c821c151c71740a4051416a"
    },
-   "y: type": {
-    "hash": "701580426551eefc13a0ce5c"
-   },
-   "y: values": {
-    "hash": "321e82efa92bd560ff23e572"
-   }
-  }
- },
- "3.4": {
-  "digits": 3,
-  "gate": false,
-  "hint": "experiment(label, 10) for each label.",
-  "parts": {
-   "landmass_acc": {
-    "hash": "f86720f3f4e6d1eb6aa8de2e"
-   },
-   "language_acc": {
-    "hash": "df81fb1e6abe5e9cc961d519"
-   },
-   "religion_acc": {
-    "hash": "658e8bca97554fd78df854bb"
-   },
-   "zone_acc": {
-    "hash": "63e39397d7a36eeee079328b"
+   "y_train: values": {
+    "hash": "ec1e47643dac3173d9d8c2b9"
    }
   }
  },
  "3.5": {
   "digits": 3,
   "gate": false,
-  "hint": "df_labels['landmass'].value_counts(normalize=True).max()",
-  "optional": false,
+  "hint": "Call train_and_test with k=11; use average='weighted' and zero_division=0.",
   "parts": {
-   "baseline": {
-    "hash": "5d6e7acb2f78f60dbc99a436"
+   "f1": {
+    "hash": "7ab50e904168234f796654dd"
+   },
+   "precision": {
+    "hash": "73c83cebfa085883ee24fe84"
+   },
+   "recall": {
+    "hash": "9598f0b537e88840c9a787ca"
+   },
+   "score": {
+    "hash": "d9bbbe88a339ac5f1e41c061"
+   },
+   "y_pred: first": {
+    "hash": "5755f2e60c372ff280ffe610"
+   },
+   "y_pred: last": {
+    "hash": "8a247e389d38525cbf8b91b0"
+   },
+   "y_pred: missing values": {
+    "hash": "22cd16aa0954878ea2a50cc0"
+   },
+   "y_pred: shape": {
+    "hash": "5a45882fad4c9bec4d050aae",
+    "show": "(297,)"
+   },
+   "y_pred: type": {
+    "hash": "add168cf54e624e36aa8415b"
+   },
+   "y_pred: values": {
+    "hash": "a688e946cf1e0a2cd074889b"
    }
   }
  },
- "3.Q": {
+ "4.3": {
   "digits": 3,
   "gate": false,
-  "hint": "Compare your four accuracies.",
-  "optional": false,
+  "hint": "k = sqrt(number of training examples), rounded to an odd number.",
   "parts": {
-   "checkin_3": {
-    "hash": "ec56300ab84b10bca8c07659"
+   "k": {
+    "hash": "a313c45f1617f8031239df5a"
+   },
+   "result": {
+    "hash": "3e0579fa688f7583105474d1"
    }
   }
  },
  "5.4": {
   "digits": 3,
   "gate": false,
-  "hint": "model_search with the parameters from 4.2.",
+  "hint": "Try every odd k from 1 to 99.",
   "parts": {
-   "landmass_f1": {
-    "hash": "db8b11f922f1f341619ace6c"
-   },
-   "language_f1": {
-    "hash": "f747c5946852657a431b159c"
-   },
-   "religion_f1": {
-    "hash": "ecd11b73cde562ffac422ea9"
-   },
-   "zone_f1": {
-    "hash": "4ce9622d68ba8ee4d9642e01"
+   "k_results": {
+    "hash": "f5a6c737dcb6bc87107ae56f"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "With k=1, one mislabeled neighbor decides the prediction.",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "49d38c9391490428b46965fc"
+   }
+  }
+ },
+ "5.Q2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "What should a test set measure, and what did we use it for here?",
+  "optional": false,
+  "parts": {
+   "checkin_5b": {
+    "hash": "3012ea39bf2d7dd10f14c228"
    }
   }
  },
  "6.2": {
   "digits": 3,
   "gate": false,
-  "hint": "df_feats.columns[small_tree.tree_.feature[0]]",
+  "hint": "The k for list position i is 2*i + 1.",
   "optional": true,
   "parts": {
-   "top_split": {
-    "hash": "aa2d09cc9cd4eddc208ad6c7"
+   "best_k_cv": {
+    "hash": "f446e27d570023d3edb9c354"
+   },
+   "test_cv": {
+    "hash": "ebaf30bbb757244159e36eae"
    }
   }
  }

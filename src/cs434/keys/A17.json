@@ -1,101 +1,90 @@
 {
- "1.1": {
+ "1.2": {
   "digits": 3,
   "gate": true,
-  "hint": "pd.read_csv(url).",
+  "hint": "Split on blank lines and keep pieces starting with 'X:'.",
   "parts": {
-   "songs": {
-    "hash": "dddea296fc8e7b29aba3083c"
-   }
-  }
- },
- "1.4": {
-  "digits": 3,
-  "gate": true,
-  "hint": "songs.sample(1500, random_state=1), then train_test_split(sample, test_size=0.2, random_state=1).",
-  "parts": {
-   "first test song": {
-    "hash": "63664ff20d36ed14542e6936"
-   },
-   "test": {
-    "hash": "a404fb0057be9e62e18aa838"
-   },
-   "train": {
-    "hash": "8f257f76449ff936aef00061"
+   "tunes": {
+    "hash": "846b614367ae3721c86bfbfa"
    }
   }
  },
  "1.5": {
   "digits": 3,
-  "gate": false,
-  "hint": "MAE of predicting y_train.mean() for every test song.",
+  "gate": true,
+  "hint": "clean() keeps only lines that don't match HEADER or start with %, then removes \"...\" chord names.",
   "parts": {
-   "mae_mean": {
-    "hash": "4c688d9e016e5dec72ded967"
+   "corpus length": {
+    "hash": "0895e1563e3fa91d23f1f61d"
+   },
+   "n_vocab": {
+    "hash": "d8ba673079329f85fca134d8"
    }
   }
  },
- "2.2": {
+ "2.3": {
+  "digits": 3,
+  "gate": true,
+  "hint": "n_seq = (len(encoded) - 1) // 64; Y starts one character later.",
+  "parts": {
+   "X": {
+    "hash": "8b5b4dca78e57e20471420a7"
+   },
+   "Y": {
+    "hash": "96e4468fd65a8f34a20fb668"
+   },
+   "Y is X shifted": {
+    "hash": "75afaca747ad2075222c6443"
+   }
+  }
+ },
+ "2.4": {
   "digits": 3,
   "gate": false,
-  "hint": "len(tokenizer(t)['input_ids']) for each training description.",
+  "hint": "batch_size=64.",
   "parts": {
-   "median": {
-    "hash": "40c0ecc135d3c5c69b3fc5c0"
-   },
-   "n_tokens": {
-    "hash": "5777b53c63b5234376fc92ed"
+   "batches": {
+    "hash": "abcdb031751c51de3ed90341"
    }
   }
  },
  "3.2": {
   "digits": 3,
   "gate": false,
-  "hint": "Ridge(alpha=1) on A_train; MAE on A_test.",
+  "hint": "Embedding(n_vocab, 24), LSTM(24, 128, batch_first=True), Linear(128, n_vocab).",
   "parts": {
-   "beats the mean": {
-    "hash": "b544a9a6bd16ff2b546ef8c0"
+   "n_params": {
+    "hash": "5b398e43cb23e223e275b755"
    }
   }
  },
- "3.Q": {
+ "3.3": {
   "digits": 3,
   "gate": false,
-  "hint": "Words like heartbreak and joy appear in the descriptions themselves.",
-  "optional": false,
+  "hint": "Reshape scores to (-1, n_vocab), targets to (-1).",
   "parts": {
-   "checkin_3": {
-    "hash": "fadd360469d4cf190369b125"
+   "close to ln(n_vocab)": {
+    "hash": "b6d7e6d6f034ed063e49dde3"
    }
   }
  },
- "4.3": {
+ "4.2": {
   "digits": 3,
   "gate": false,
-  "hint": "embed(list of descriptions) returns one 768-number row per text.",
+  "hint": "Train a fresh FolkRNN(n_vocab) after torch.manual_seed(1).",
   "parts": {
-   "E_test": {
-    "hash": "f83ffca194849e6813207b5d"
+   "12 epochs": {
+    "hash": "b429739c916cd216496185d4"
    },
-   "E_train": {
-    "hash": "15b6cb878434587872205fee"
-   }
-  }
- },
- "4.4": {
-  "digits": 3,
-  "gate": false,
-  "hint": "Ridge(alpha=10) on E_train; MAE on E_test.",
-  "parts": {
-   "beats the mean": {
-    "hash": "140550f0dca818fcf814258a"
+   "loss below 1.5": {
+    "hash": "83b4d7f6a4b643b5c95428d3"
    }
   }
  },
  "4.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "Transformers help most when meaning depends on context: negation, irony, word order.",
+  "hint": "Cross-entropy is minus the log of the probability given to the right answer: e^-1 is about 0.37.",
   "optional": false,
   "parts": {
    "checkin_4": {
@@ -103,14 +92,45 @@
    }
   }
  },
+ "5.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "softmax(logits / temperature), then torch.multinomial(probs, 1, generator=generator).item().",
+  "parts": {
+   "samples": {
+    "hash": "34df0cb75bce12551e055bfe"
+   }
+  }
+ },
+ "5.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "generate(model, 'M:6/8\\nK:G\\n').",
+  "parts": {
+   "starts with the prefix": {
+    "hash": "259f1b3f531f844aedf1e778"
+   }
+  }
+ },
+ "5.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Dividing the scores by a number below 1 makes the largest one dominate after softmax.",
+  "optional": false,
+  "parts": {
+   "checkin_5": {
+    "hash": "4028dd5f2532ae7cbf3de495"
+   }
+  }
+ },
  "6.1": {
   "digits": 3,
   "gate": false,
-  "hint": "Labels: y_train >= 0.7; LogisticRegression(max_iter=3000).",
+  "hint": "body = tune.split('\\n', 2)[2]; chunks of 12 characters.",
   "optional": true,
   "parts": {
-   "f1 above 0.6": {
-    "hash": "83028d5c602587257e1aa70c"
+   "mostly_new": {
+    "hash": "e1d65986f03f26e9c4877cb5"
    }
   }
  }

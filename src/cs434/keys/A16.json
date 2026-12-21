@@ -1,90 +1,133 @@
 {
- "1.2": {
+ "1.1": {
   "digits": 3,
   "gate": true,
-  "hint": "Split on blank lines and keep pieces starting with 'X:'.",
-  "parts": {
-   "tunes": {
-    "hash": "81d8678c8f9ece0637931fd7"
-   }
-  }
- },
- "1.5": {
-  "digits": 3,
-  "gate": true,
-  "hint": "clean() keeps only lines that don't match HEADER or start with %, then removes \"...\" chord names.",
-  "parts": {
-   "corpus length": {
-    "hash": "9e0011b4a0712198af9f8e17"
-   },
-   "n_vocab": {
-    "hash": "66b7f5445aa3e530bf2551c1"
-   }
-  }
- },
- "2.3": {
-  "digits": 3,
-  "gate": true,
-  "hint": "n_seq = (len(encoded) - 1) // 64; Y starts one character later.",
+  "hint": "X, y, species = cs434.load_bees().",
   "parts": {
    "X": {
-    "hash": "182f32d892217acb7c8d419d"
+    "hash": "355bef0ef315192fb324d364"
    },
-   "Y": {
-    "hash": "4c3319fa9afbf3f950667630"
+   "counts": {
+    "hash": "0935d9bc702d547d322be016"
+   }
+  }
+ },
+ "1.3": {
+  "digits": 3,
+  "gate": true,
+  "hint": "train_test_split(X, y, test_size=0.25, stratify=y, random_state=1).",
+  "parts": {
+   "first test labels": {
+    "hash": "062fec3ab1152e71ee9ceda0"
    },
-   "Y is X shifted": {
-    "hash": "3b69d4d7e85638f51e9a68e3"
+   "test": {
+    "hash": "0a0a613499ccee8906a5bae6"
+   },
+   "train": {
+    "hash": "c07743ee7589c0db7e0cfbd3"
+   }
+  }
+ },
+ "1.4": {
+  "digits": 3,
+  "gate": true,
+  "hint": "float32, .permute(0, 3, 1, 2), / 255; batch_size=64.",
+  "parts": {
+   "Xt_train": {
+    "hash": "09ebfa5f3b1c39b980ac7ae0"
+   },
+   "batches": {
+    "hash": "4e1c8a149976c0dfba5c498b"
+   },
+   "max": {
+    "hash": "4a1caedf62a06aaab6674123"
+   }
+  }
+ },
+ "2.2": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Three Conv2d-BatchNorm2d-ReLU-MaxPool2d blocks (3->16->32->64), then AdaptiveAvgPool2d(1), Flatten, Linear(64, 4).",
+  "parts": {
+   "n_params": {
+    "hash": "1fa81ee5ba720e5a125683ce"
    }
   }
  },
  "2.4": {
   "digits": 3,
   "gate": false,
-  "hint": "batch_size=64.",
+  "hint": "train(cnn, loader, epochs=6).",
   "parts": {
-   "batches": {
-    "hash": "1d02dc13305eb82e3e935acc"
+   "above chance": {
+    "hash": "66e39064137424925b09561d"
    }
   }
  },
  "3.2": {
   "digits": 3,
   "gate": false,
-  "hint": "Embedding(n_vocab, 24), LSTM(24, 128, batch_first=True), Linear(128, n_vocab).",
+  "hint": "Standardize each batch with mean and std, run mobilenet under torch.no_grad().",
   "parts": {
-   "n_params": {
-    "hash": "a32930ddde2b0ae5e20572fb"
+   "F_test": {
+    "hash": "5e86b6e5bc231980e230010e"
+   },
+   "F_train": {
+    "hash": "4b5bcdd340496ef5d68a9e05"
    }
   }
  },
  "3.3": {
   "digits": 3,
   "gate": false,
-  "hint": "Reshape scores to (-1, n_vocab), targets to (-1).",
+  "hint": "LogisticRegression(C=0.1, max_iter=3000) on F_train.",
   "parts": {
-   "close to ln(n_vocab)": {
-    "hash": "4637f196f0551d74bc36ae81"
+   "above 0.42": {
+    "hash": "2822ec8b3f0d0fc02d84006a"
+   },
+   "beats scratch": {
+    "hash": "461e55d319d352ce676940d4"
+   }
+  }
+ },
+ "3.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Transfer learning reuses what a network learned on a large dataset.",
+  "optional": false,
+  "parts": {
+   "checkin_3": {
+    "hash": "be39f1ab8e726359111dd814"
+   }
+  }
+ },
+ "4.1": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Clone, then set [:, :, a:a + size, a:a + size] = 0.5 with a = (128 - size) // 2.",
+  "parts": {
+   "center gray": {
+    "hash": "c09cbfaa701e8c1e75863691"
+   },
+   "edges kept": {
+    "hash": "88f9088414f4b4eac91fd610"
    }
   }
  },
  "4.2": {
   "digits": 3,
   "gate": false,
-  "hint": "Train a fresh FolkRNN(n_vocab) after torch.manual_seed(1).",
+  "hint": "clf.score(features(Xt_hidden), y_test).",
   "parts": {
-   "12 epochs": {
-    "hash": "e67d1a7128c4a80a4808bd77"
-   },
-   "loss below 1.5": {
-    "hash": "72358de020d7335c960cbd57"
+   "drops": {
+    "hash": "3fc8bf9498a2a998a4138769"
    }
   }
  },
  "4.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "Cross-entropy is minus the log of the probability given to the right answer: e^-1 is about 0.37.",
+  "hint": "Species live in different regions and fly at different times, so the backgrounds differ too.",
   "optional": false,
   "parts": {
    "checkin_4": {
@@ -95,42 +138,11 @@
  "5.1": {
   "digits": 3,
   "gate": false,
-  "hint": "softmax(logits / temperature), then torch.multinomial(probs, 1, generator=generator).item().",
-  "parts": {
-   "samples": {
-    "hash": "d764dadeff875b19b9f2e54e"
-   }
-  }
- },
- "5.3": {
-  "digits": 3,
-  "gate": false,
-  "hint": "generate(model, 'M:6/8\\nK:G\\n').",
-  "parts": {
-   "starts with the prefix": {
-    "hash": "b04a819b75e951332d05aedb"
-   }
-  }
- },
- "5.Q": {
-  "digits": 3,
-  "gate": false,
-  "hint": "Dividing the scores by a number below 1 makes the largest one dominate after softmax.",
-  "optional": false,
-  "parts": {
-   "checkin_5": {
-    "hash": "6a51b0dc8d61f339e8e483a5"
-   }
-  }
- },
- "6.1": {
-  "digits": 3,
-  "gate": false,
-  "hint": "body = tune.split('\\n', 2)[2]; chunks of 12 characters.",
+  "hint": "Crop [a:a + size] on both image axes, then interpolate to 128.",
   "optional": true,
   "parts": {
-   "mostly_new": {
-    "hash": "ecb58fc5c566e5ed0bd4a304"
+   "zoom above chance": {
+    "hash": "e4b2af0aa853df2d8783735e"
    }
   }
  }

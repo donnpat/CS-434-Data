@@ -2,75 +2,66 @@
  "1.1": {
   "digits": 3,
   "gate": true,
+  "hint": "pd.read_csv(url).",
+  "parts": {
+   "songs": {
+    "hash": "1b90266f766ca2c293651511"
+   }
+  }
+ },
+ "1.4": {
+  "digits": 3,
+  "gate": true,
   "hint": "songs.sample(1500, random_state=1), then train_test_split(sample, test_size=0.2, random_state=1).",
   "parts": {
    "first test song": {
-    "hash": "0a40e0e4a0f6636b69a31a96"
+    "hash": "a288e425e5a3670c446c5590"
    },
    "test": {
-    "hash": "f931db5b23b9fe34f0f77249"
+    "hash": "8d4770280d7dff48b0a96af1"
    },
    "train": {
-    "hash": "8047d1debc0c9a5927a3322b"
+    "hash": "0f6df5949944533f0c4e940a"
    }
   }
  },
- "1.2": {
+ "1.5": {
   "digits": 3,
   "gate": false,
-  "hint": "Ridge(alpha=1) on TfidfVectorizer(min_df=3, stop_words='english') features.",
+  "hint": "MAE of predicting y_train.mean() for every test song.",
   "parts": {
    "mae_mean": {
-    "hash": "a6c00b99448d80b9ca93bbbe"
-   },
-   "tfidf beats mean": {
-    "hash": "48a3588d4de113e655778afd"
-   }
-  }
- },
- "2.1": {
-  "digits": 3,
-  "gate": true,
-  "hint": "padding='max_length', truncation=True, max_length=128; labels as torch.float32.",
-  "parts": {
-   "ids": {
-    "hash": "dca60680875941ce6229eb12"
-   },
-   "label dtype": {
-    "hash": "208b1411e82d50c60986c6f9"
-   },
-   "n": {
-    "hash": "208402147ea1afdf2fdee55f"
+    "hash": "2073fae929f5bc80f2dbcf4b"
    }
   }
  },
  "2.2": {
   "digits": 3,
   "gate": false,
-  "hint": "batch_size=16 (shuffled) and 64.",
+  "hint": "len(tokenizer(t)['input_ids']) for each training description.",
   "parts": {
-   "batches": {
-    "hash": "cc8158ba70b77a02b48ed931"
+   "median": {
+    "hash": "d48ec11ee039edffa36522d3"
+   },
+   "n_tokens": {
+    "hash": "c33f653558814ba9e35701b8"
    }
   }
  },
  "3.2": {
   "digits": 3,
   "gate": false,
-  "hint": "Freeze model.distilbert.embeddings and transformer.layer[:4].",
+  "hint": "Ridge(alpha=1) on A_train; MAE on A_test.",
   "parts": {
-   "total": {
-    "hash": "8e2de7249e617a93dfad8b8c"
-   },
-   "trainable": {
-    "hash": "33643acb3860363523b88e0d"
+   "beats the mean": {
+    "hash": "c5a44d43a995827c08c033a3"
    }
   }
  },
  "3.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "AutoModelForSequenceClassification adds a fresh head for our task.",
+  "hint": "Words like heartbreak and joy appear in the descriptions themselves.",
   "optional": false,
   "parts": {
    "checkin_3": {
@@ -78,30 +69,33 @@
    }
   }
  },
- "4.1": {
+ "4.3": {
   "digits": 3,
   "gate": false,
-  "hint": "fine_tune(model, train_loader, test_loader, epochs=3, lr=5e-5).",
+  "hint": "embed(list of descriptions) returns one 768-number row per text.",
   "parts": {
-   "3 epochs": {
-    "hash": "cc25ad0fffb8739984b61639"
+   "E_test": {
+    "hash": "cfdfff3b4cfcde9940e4b8ea"
+   },
+   "E_train": {
+    "hash": "c85848b956d147bb518ea7ba"
    }
   }
  },
- "4.2": {
+ "4.4": {
   "digits": 3,
   "gate": false,
-  "hint": "mean_absolute_error(y_test, evaluate(model, test_loader)).",
+  "hint": "Ridge(alpha=10) on E_train; MAE on E_test.",
   "parts": {
    "beats the mean": {
-    "hash": "61003da9f4aa6eaad1935b20"
+    "hash": "b6a75b616508afe70080ecd7"
    }
   }
  },
  "4.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "Transformers pay off when meaning depends on context, or with more data.",
+  "hint": "Transformers help most when meaning depends on context: negation, irony, word order.",
   "optional": false,
   "parts": {
    "checkin_4": {
@@ -112,11 +106,11 @@
  "6.1": {
   "digits": 3,
   "gate": false,
-  "hint": "save_pretrained, then from_pretrained on the same folder.",
+  "hint": "Labels: y_train >= 0.7; LogisticRegression(max_iter=3000).",
   "optional": true,
   "parts": {
-   "same": {
-    "hash": "b6d8906b08200ef584c490f7"
+   "f1 above 0.6": {
+    "hash": "2f66a7af493a2f6180c1d67d"
    }
   }
  }

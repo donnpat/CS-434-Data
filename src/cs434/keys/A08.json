@@ -2,29 +2,58 @@
  "1.1": {
   "digits": 3,
   "gate": true,
-  "hint": "No header row: names=header. Values are separated by runs of spaces: sep=r'\\s+'.",
+  "hint": "No header row: names=header. Values are separated by spaces.",
   "parts": {
    "df: columns": {
-    "hash": "053a1ffd7906dd5202879fe8"
+    "hash": "e079d887d60978624c8e136a"
    },
    "df: first row": {
-    "hash": "bb2b0e2e9c096d3487772392"
+    "hash": "115f8028151203d012cd82c6"
    },
    "df: last row": {
-    "hash": "049ce77b70491f7e6de5c039"
+    "hash": "1344e02744743de983927785"
    },
    "df: missing values": {
     "hash": "0c928e695bac83afa4849f99"
    },
    "df: rows": {
-    "hash": "bdcad2abb10d71d833ac41f4",
-    "show": "1,484"
+    "hash": "658c797f678fb783b04174ca",
+    "show": "94"
    },
    "df: types": {
-    "hash": "fd02e72ec9c225c9bb9857d0"
+    "hash": "c04091ef068cce4e2ac5bf9f"
    },
    "df: values": {
-    "hash": "74347e12b4be1239c1c5d606"
+    "hash": "e015757c5ab94403ed3529b7"
+   }
+  }
+ },
+ "1.2": {
+  "digits": 3,
+  "gate": true,
+  "hint": "Read xab.dat through xai.dat the same way and append them all, in order.",
+  "parts": {
+   "df: columns": {
+    "hash": "ee2299fbf79abad52c76166e"
+   },
+   "df: first row": {
+    "hash": "cf19777e8b7d586c61f28820"
+   },
+   "df: last row": {
+    "hash": "97bfa5894ae69a2f4f586ac3"
+   },
+   "df: missing values": {
+    "hash": "48cc3005689b17eee67496f2"
+   },
+   "df: rows": {
+    "hash": "46dc6b6bdeeec34fc46a7e23",
+    "show": "846"
+   },
+   "df: types": {
+    "hash": "a58c43f7395dfa4ae3f8aa35"
+   },
+   "df: values": {
+    "hash": "053c81c9466bcddb45f03d35"
    }
   }
  },
@@ -34,177 +63,184 @@
   "hint": "test_size=0.2, random_state=1, stratify=y.",
   "parts": {
    "X_test: first": {
-    "hash": "8e79560ae676eb3e15bd6cb8"
+    "hash": "54a35293a7e71bf3c06a4f03"
    },
    "X_test: last": {
-    "hash": "199c5c6157921436ac878a41"
+    "hash": "ebe3dcb673d88e976194fb8f"
    },
    "X_test: missing values": {
     "hash": "0a0117246d8c53b901b4867e"
    },
    "X_test: shape": {
-    "hash": "250a283a7aa3a62683b03168",
-    "show": "(297, 8)"
+    "hash": "7c89faa4ce2f481d79de4568",
+    "show": "(170, 18)"
    },
    "X_test: type": {
-    "hash": "def30d1659f24f7451cebaad"
+    "hash": "7f607b750d67edac36d75aaa"
    },
    "X_test: values": {
-    "hash": "c0a779e163ffeb0587045c5a"
+    "hash": "8d097c826f6fc39ed83bfcaa"
    },
    "X_train: first": {
-    "hash": "0143f67ef666b76a3470a55c"
+    "hash": "6f1b803c98e83700c227c20a"
    },
    "X_train: last": {
-    "hash": "782276c16ea89c92a1bae9e6"
+    "hash": "c076218c6bbdff9d130713dc"
    },
    "X_train: missing values": {
     "hash": "46394930722060bc118120c2"
    },
    "X_train: shape": {
-    "hash": "0aabdebe99d9acf515251b56",
-    "show": "(1187, 8)"
+    "hash": "af7a291041d303a26bd2a1a2",
+    "show": "(676, 18)"
    },
    "X_train: type": {
-    "hash": "474fb6d433bb872e476e154d"
+    "hash": "ca50733265ac3d8820de53b3"
    },
    "X_train: values": {
-    "hash": "8731d6bfbbb598fdb99fbf1b"
+    "hash": "3fae86d9084a6c3d04c6262a"
    },
    "y_test: first": {
-    "hash": "83011721c186feaf9340a477"
+    "hash": "24eb759c6a01ed6b2f2cc3bf"
    },
    "y_test: last": {
-    "hash": "225f069afe30937505684e69"
+    "hash": "b4a14a40545aeb8bbd4fe2f4"
    },
    "y_test: missing values": {
     "hash": "fd25019e5a67d4c86d6a932e"
    },
    "y_test: shape": {
-    "hash": "eff0fd67f9a208f491ab9060",
-    "show": "(297,)"
+    "hash": "337cf54d38c5011f45b3a626",
+    "show": "(170,)"
    },
    "y_test: type": {
     "hash": "ee07d6780ca1ade51dbec2af"
    },
    "y_test: values": {
-    "hash": "999dd8f709f930cb468c9b6e"
+    "hash": "369f71d0c53577f809bf3299"
    },
    "y_train: first": {
-    "hash": "e8d117e93e86753b5226e4ca"
+    "hash": "e2df3d64949fa34c3ee2f978"
    },
    "y_train: last": {
-    "hash": "73a1fbeced27f36fdf745750"
+    "hash": "a05f5ee11a4e3929d55a21e8"
    },
    "y_train: missing values": {
     "hash": "5ca18a10637cb800b0863e0d"
    },
    "y_train: shape": {
-    "hash": "1e5c3009bf77759f91d7187a",
-    "show": "(1187,)"
+    "hash": "02851c36b895ed355261f1d0",
+    "show": "(676,)"
    },
    "y_train: type": {
     "hash": "d9d4a18a9fb08675881b2aa9"
    },
    "y_train: values": {
-    "hash": "957ad762efed0dbf20d816eb"
+    "hash": "7355ba2cfebc549b2fe70912"
    }
   }
  },
- "3.5": {
+ "2.5": {
   "digits": 3,
   "gate": false,
-  "hint": "Call train_and_test with k=11; use average='weighted' and zero_division=0.",
+  "hint": "StandardScaler, then SVC(kernel='linear', random_state=1).",
   "parts": {
-   "f1": {
-    "hash": "3038576f1a04ce6fdaf24804"
-   },
-   "precision": {
-    "hash": "3e2dd267c8ae6a61d596f4a6"
-   },
-   "recall": {
-    "hash": "11d874834063617e6ff930ca"
-   },
-   "score": {
-    "hash": "ce4f61b05a236e32919bf0f5"
+   "train accuracy": {
+    "hash": "337225f7ab4b2ed7b5bcb6ab"
+   }
+  }
+ },
+ "2.Q": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Compare the ranges of the features in 1.3.",
+  "optional": false,
+  "parts": {
+   "checkin_2": {
+    "hash": "6cd1cfe220c44d60c8bfa7b4"
+   }
+  }
+ },
+ "3.3": {
+  "digits": 3,
+  "gate": false,
+  "hint": "Predict X_test with pipe_svm.",
+  "parts": {
+   "accuracy": {
+    "hash": "bb36d49c5d5aa25e9262fa36"
    },
    "y_pred: first": {
-    "hash": "410a267a63ca294f8c06c396"
+    "hash": "e8fb0fc3e74f8f4fd9abd968"
    },
    "y_pred: last": {
-    "hash": "76623e21268d677550e6c6c5"
+    "hash": "62d4cdc458e86861a83442b4"
    },
    "y_pred: missing values": {
-    "hash": "a557858f26ba504c110de219"
+    "hash": "c4c33b07ca0b951995d1a7b2"
    },
    "y_pred: shape": {
-    "hash": "edfcc6baf61f31c422f444b2",
-    "show": "(297,)"
+    "hash": "5833d2ec059736bb0a799cd0",
+    "show": "(170,)"
    },
    "y_pred: type": {
-    "hash": "8253e95bb446f55af4921856"
+    "hash": "f8a1b4ef361980e286f257a5"
    },
    "y_pred: values": {
-    "hash": "3f01864e6da25df34001673f"
+    "hash": "940ca166f80d503f879ec3e6"
    }
   }
  },
- "4.3": {
+ "3.4": {
   "digits": 3,
   "gate": false,
-  "hint": "k = sqrt(number of training examples), rounded to an odd number.",
+  "hint": "Use average='weighted'.",
   "parts": {
-   "k": {
-    "hash": "9240a927ddd5b5a2b78d8d77"
+   "f1": {
+    "hash": "89ac3081c70dd53d34c1427d"
    },
-   "result": {
-    "hash": "6cdc2bf634ce64e3d673d684"
+   "precision": {
+    "hash": "45bc25e09fc6e856de0d9097"
+   },
+   "recall": {
+    "hash": "d1ef3087031e17b72e386bad"
    }
   }
  },
- "5.4": {
+ "4.4": {
   "digits": 3,
   "gate": false,
-  "hint": "Try every odd k from 1 to 99.",
+  "hint": "Use the GridSearchCV setup given in 4.1.",
   "parts": {
-   "k_results": {
-    "hash": "5e87cddd401ac92265473502"
+   "best CV score": {
+    "hash": "911547518215990ab5454ad3"
+   },
+   "best params": {
+    "hash": "a6a81db9c0184772b36c6f21"
+   },
+   "test accuracy": {
+    "hash": "f7d2ef604312cc38853a2277"
    }
   }
  },
- "5.Q": {
+ "4.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "With k=1, one mislabeled neighbor decides the prediction.",
+  "hint": "Which data did each score come from?",
   "optional": false,
   "parts": {
-   "checkin_5": {
-    "hash": "fef100f71d6f21ededc97104"
+   "checkin_4": {
+    "hash": "2b1b0c9eb2bce8172c91ec87"
    }
   }
  },
- "5.Q2": {
+ "5.1": {
   "digits": 3,
   "gate": false,
-  "hint": "What should a test set measure, and what did we use it for here?",
-  "optional": false,
-  "parts": {
-   "checkin_5b": {
-    "hash": "22682a717dadb24022109bd7"
-   }
-  }
- },
- "6.2": {
-  "digits": 3,
-  "gate": false,
-  "hint": "The k for list position i is 2*i + 1.",
+  "hint": "make_pipeline(StandardScaler(), SVC(kernel='rbf', random_state=1))",
   "optional": true,
   "parts": {
-   "best_k_cv": {
-    "hash": "fa64dbb05e4ba25643221f40"
-   },
-   "test_cv": {
-    "hash": "d5336c04eba4f1bb2200a75a"
+   "rbf_acc": {
+    "hash": "dd723c2d3a4c30cf37f88938"
    }
   }
  }
