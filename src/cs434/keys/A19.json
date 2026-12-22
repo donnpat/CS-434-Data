@@ -40,17 +40,17 @@
     "hash": "8644f0d210018e6cbfeec449"
    },
    "n": {
-    "hash": "fa1eadf3bad06b8d88aa7fe3"
+    "hash": "e10dff34ef4bef91b32cce72"
    }
   }
  },
  "2.2": {
   "digits": 3,
   "gate": false,
-  "hint": "batch_size=16 (shuffled) and 64.",
+  "hint": "batch_size=16 (shuffled), then 64 and 64.",
   "parts": {
    "batches": {
-    "hash": "fb120b8b205f0f32d921c75f"
+    "hash": "d6e045b6aa4dcf2148382555"
    }
   }
  },
@@ -81,7 +81,7 @@
  "4.1": {
   "digits": 3,
   "gate": false,
-  "hint": "fine_tune(model, train_loader, test_loader, epochs=3, lr=5e-5).",
+  "hint": "fine_tune(model, train_loader, val_loader, epochs=3, lr=5e-5).",
   "parts": {
    "3 epochs": {
     "hash": "78cd4eeefa7e27f80f03a0f6"

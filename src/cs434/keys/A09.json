@@ -167,8 +167,11 @@
   "gate": false,
   "hint": "Try every odd k from 1 to 99.",
   "parts": {
-   "k_results": {
-    "hash": "f5a6c737dcb6bc87107ae56f"
+   "mean score": {
+    "hash": "308dd74aadc12dee754baef1"
+   },
+   "number of k values": {
+    "hash": "5e9d93c4dd9abd59a4afedda"
    }
   }
  },

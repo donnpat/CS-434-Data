@@ -179,16 +179,16 @@
  "5.4": {
   "digits": 3,
   "gate": false,
-  "hint": "model_search with the parameters from 4.2.",
+  "hint": "model_search with the parameters from 4.2, and scoring='f1_weighted' in GridSearchCV.",
   "parts": {
    "landmass_f1": {
-    "hash": "09f03d9ad7a5900086358dee"
+    "hash": "35c0dcc96d5cb4430d51c583"
    },
    "language_f1": {
-    "hash": "19ad15d397f6b12e874814c5"
+    "hash": "b8bf02813ca1f351672929ee"
    },
    "religion_f1": {
-    "hash": "37b0b90e1a5d959049c1565e"
+    "hash": "663cd3612f4ecff18fc6b550"
    },
    "zone_f1": {
     "hash": "80db283fc81e68a5fab4b084"

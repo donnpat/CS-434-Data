@@ -145,10 +145,10 @@
   "hint": "10-fold CV of LogisticRegression(random_state=1, solver='lbfgs', max_iter=1000).",
   "parts": {
    "mean score": {
-    "hash": "f84bb153b3fa8d252e8dcb3b"
+    "hash": "bbb97be996a251dfd7f2a5dc"
    },
    "std score": {
-    "hash": "beb5f23aae2bb87d2545fe0f"
+    "hash": "f940f036fb3704c7a5eb9441"
    }
   }
  },
@@ -169,13 +169,13 @@
   "hint": "Use average='weighted'.",
   "parts": {
    "f1": {
-    "hash": "2f9e96edc173ff304b14fb56"
+    "hash": "f8aab3029e9e09460d8ff074"
    },
    "precision": {
-    "hash": "0989605dbed5951e251bb04f"
+    "hash": "c807d814e0b0e8bd3c2b7122"
    },
    "recall": {
-    "hash": "c55964dcb05df33159c799ee"
+    "hash": "e4b4a43265fe66d061972474"
    }
   }
  },
@@ -186,7 +186,7 @@
   "optional": true,
   "parts": {
    "mean score": {
-    "hash": "ef7f65c550497428938c59ee"
+    "hash": "aeb9d8360159f68c9d369526"
    }
   }
  }

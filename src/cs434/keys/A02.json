@@ -129,112 +129,118 @@
  "4.5": {
   "digits": 3,
   "gate": true,
-  "hint": "Standardize 'hours-per-week', 'capital-gain' and 'capital-loss' with StandardScaler.",
+  "hint": "Copy df to df_scaled, then standardize 'hours-per-week', 'capital-gain' and 'capital-loss' there.",
   "parts": {
-   "df: columns": {
-    "hash": "bc51ccd7936f11369b53bc03"
+   "df_scaled: columns": {
+    "hash": "c5caa664778cd0fc4f4514f8"
    },
-   "df: first row": {
-    "hash": "90f6e48e1d8dc4c1716d4034"
+   "df_scaled: first row": {
+    "hash": "50c9599155f0ef142ae662f2"
    },
-   "df: last row": {
-    "hash": "cfedd88d8e8620fcfab2160e"
+   "df_scaled: last row": {
+    "hash": "3bdbfd87e4eb3dbcd3f26d79"
    },
-   "df: missing values": {
-    "hash": "95c3d6e18b902e7f9c4ddc50"
+   "df_scaled: missing values": {
+    "hash": "279dd677cfa4bb8d1ffa5f3e"
    },
-   "df: rows": {
-    "hash": "3959a638a1d506b8d1ee8678",
+   "df_scaled: rows": {
+    "hash": "eda57baa4d4888ff9f2a9755",
     "show": "32,561"
    },
-   "df: types": {
-    "hash": "04e2325094612ee977daf4df"
+   "df_scaled: types": {
+    "hash": "5714802211d5f03f4ffafeba"
    },
-   "df: values": {
-    "hash": "1b570a5eb3cb8d8fb98fca13"
+   "df_scaled: values": {
+    "hash": "29ef33e7b05d368fab676d58"
    }
   }
  },
  "5.5": {
   "digits": 3,
   "gate": true,
-  "hint": "X is the first 13 columns, y is 'income'; test_size=0.3, random_state=1, stratify=y.",
+  "hint": "y is the 'income' column, X every other column of df (not df_scaled); test_size=0.3, random_state=1, stratify=y. Then fit the scaler on X_train only.",
   "parts": {
-   "X_test: first": {
-    "hash": "01e192c957e16db11ba9c21c"
+   "X_test: columns": {
+    "hash": "1c415be11dadfded98888acf"
    },
-   "X_test: last": {
-    "hash": "df66acdb07940a3d3ea341c8"
+   "X_test: first row": {
+    "hash": "34a32c36cce44d7b02c42633"
+   },
+   "X_test: last row": {
+    "hash": "1df628e230fee1d7e409c087"
    },
    "X_test: missing values": {
     "hash": "c691b0dc653ca9ec7e7032a3"
    },
-   "X_test: shape": {
-    "hash": "bd0b49bdff35769f944948ca",
-    "show": "(9769, 13)"
+   "X_test: rows": {
+    "hash": "c6cfb7cf9730bf3ec648c731",
+    "show": "9,769"
    },
-   "X_test: type": {
-    "hash": "44a68618489ccb9931f64a34"
+   "X_test: types": {
+    "hash": "6ba6b3d9cecedceb16e7a07c"
    },
    "X_test: values": {
-    "hash": "62662d38a1e1493db1b7c3b6"
+    "hash": "2acfdf6f058628b8277970dc"
    },
-   "X_train: first": {
-    "hash": "a26e39ebb83f9b89753ce224"
+   "X_train: columns": {
+    "hash": "dcba47e13805e9997cc18ee0"
    },
-   "X_train: last": {
-    "hash": "99f6e54e04a02099a8f6b289"
+   "X_train: first row": {
+    "hash": "da64751bea76ca650517b425"
+   },
+   "X_train: last row": {
+    "hash": "65b87f26ddf3599108863e9a"
    },
    "X_train: missing values": {
     "hash": "8896d1c9ee759ade8464b6fd"
    },
-   "X_train: shape": {
-    "hash": "ac95635ed8dce2fb01435215",
-    "show": "(22792, 13)"
+   "X_train: rows": {
+    "hash": "23efe2f979a96cc0ddaf4bb3",
+    "show": "22,792"
    },
-   "X_train: type": {
-    "hash": "eb43b749cbb2337d5e13af78"
+   "X_train: types": {
+    "hash": "c5556b748625d372a3a2c8f9"
    },
    "X_train: values": {
-    "hash": "6a01d844059070a18761cf3f"
+    "hash": "4b0cc6665ddb085a9e6fe2f2"
    },
    "y_test: first": {
-    "hash": "e8a56d6763afb4b6cf6ca204"
+    "hash": "f19e8b47a2401bedbd1b1ba8"
    },
    "y_test: last": {
-    "hash": "7461c41b6e6b37273ab7a38d"
+    "hash": "1622b7073066ff76cecc0623"
    },
    "y_test: missing values": {
     "hash": "249eca236c4f90a6ce9e3d32"
    },
-   "y_test: shape": {
-    "hash": "8252f69922c0e103d6c301d6",
-    "show": "(9769,)"
+   "y_test: rows": {
+    "hash": "39e478b2747171237c8ed7bb",
+    "show": "9,769"
    },
    "y_test: type": {
-    "hash": "b2183a48d7c98324bf9ddf30"
+    "hash": "814003a0501fbd89cde2a35b"
    },
    "y_test: values": {
-    "hash": "c96c654305ad4da31089ea4f"
+    "hash": "55d22dbc6e3a5187d2b3d1da"
    },
    "y_train: first": {
-    "hash": "c84feaf8b26e409dc478151b"
+    "hash": "40a6e3f4f354703a45966e14"
    },
    "y_train: last": {
-    "hash": "df5b7193089c5c6bbd33210b"
+    "hash": "bdbc17763e891ea4b14d4bb1"
    },
    "y_train: missing values": {
     "hash": "9c9b5961d15521bf172fce4a"
    },
-   "y_train: shape": {
-    "hash": "9db957f49b0f39ecd466fd97",
-    "show": "(22792,)"
+   "y_train: rows": {
+    "hash": "2ce7f1830b487acfdb9ba38a",
+    "show": "22,792"
    },
    "y_train: type": {
-    "hash": "417202f0f142a74e4a56e61a"
+    "hash": "96e97f6785ac995a0e2f030b"
    },
    "y_train: values": {
-    "hash": "f033a0c38cf5896c16b37806"
+    "hash": "4f0d214abb4590290248b74e"
    }
   }
  },
