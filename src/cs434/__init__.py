@@ -429,13 +429,15 @@ def _short(value, n: int = 120) -> str:
 
 def summary(activity: str | None = None) -> dict:
     """Checkpoints passed in this session. An activity is complete when the number passed reaches the number of
-    required checkpoints; optional checkpoints (the "If you finish early" exercise) count toward it too."""
-    items = {k: v for k, v in _results.items() if activity is None or k[0] == activity}
+    required checkpoints; optional checkpoints (the "If you finish early" exercise) count toward it too.
+    Checkpoints on code we provide ("given") don't count either way."""
+    keys = _keys(activity) if activity else {}
+    items = {k: v for k, v in _results.items()
+             if activity is None or (k[0] == activity and not keys.get(k[1], {}).get("given"))}
     passed = sorted((cid for (a, cid), ok in items.items() if ok), key=_order)
     if activity:
-        keys = _keys(activity)
-        required = sum(1 for k in keys.values() if not k.get("optional"))
-        optional = len(keys) - required
+        required = sum(1 for k in keys.values() if not k.get("optional") and not k.get("given"))
+        optional = sum(1 for k in keys.values() if k.get("optional"))
     else:
         required, optional = len(items), 0
     done = len(passed) >= required
