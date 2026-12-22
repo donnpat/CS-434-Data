@@ -31,7 +31,7 @@
  "1.4": {
   "digits": 3,
   "gate": true,
-  "hint": "X is the 24 sensor columns, y is Class; test_size=0.2, random_state=1, stratify=y.",
+  "hint": "X is the 24 sensor columns, y is Class. First test_size=0.2, stratify=y; then split X_rest with test_size=0.25, stratify=y_rest. random_state=1 both times.",
   "parts": {
    "X_test: first": {
     "hash": "b07bc56714bd4f60a7f2c713"
@@ -53,23 +53,42 @@
     "hash": "396905e6ad57e7d605238041"
    },
    "X_train: first": {
-    "hash": "7fbed984179159ccffb13b23"
+    "hash": "862878a77d43806ac0f8fba6"
    },
    "X_train: last": {
-    "hash": "04065f391980256f0f6b608b"
+    "hash": "d23379112eccb4d75530e07c"
    },
    "X_train: missing values": {
     "hash": "4773037f8c22eb9846be4eaf"
    },
    "X_train: shape": {
-    "hash": "aa096d8c30786e255fa9affc",
-    "show": "(4364, 24)"
+    "hash": "d210b1a99e8e68117c9e6e1e",
+    "show": "(3273, 24)"
    },
    "X_train: type": {
     "hash": "36ba9a65202021800d08b795"
    },
    "X_train: values": {
-    "hash": "3490f37e030600beca6d4c4b"
+    "hash": "a70fabe0f18882c21a49a26a"
+   },
+   "X_val: first": {
+    "hash": "753a668566b6209397e20ddd"
+   },
+   "X_val: last": {
+    "hash": "d096587d81be24576275b73e"
+   },
+   "X_val: missing values": {
+    "hash": "c0023e4c2c65336430266a2e"
+   },
+   "X_val: shape": {
+    "hash": "1fcd351f850e70c8a3f2faa7",
+    "show": "(1091, 24)"
+   },
+   "X_val: type": {
+    "hash": "580c30143859f0ef04df3f96"
+   },
+   "X_val: values": {
+    "hash": "f8b9a09c99853eb4ec1c9225"
    },
    "y_test: first": {
     "hash": "09c7504f707568b9565028e2"
@@ -94,33 +113,52 @@
     "hash": "c9f509ac5f63ae572ec95459"
    },
    "y_train: last": {
-    "hash": "9c9cdcce8b81d70b0ee17a18"
+    "hash": "c572f90f702599335bd3035e"
    },
    "y_train: missing values": {
     "hash": "e0d7b0efcc1c97ce46fc34ad"
    },
    "y_train: shape": {
-    "hash": "716e64accc543cc3de704397",
-    "show": "(4364,)"
+    "hash": "8bd960a769299da9bd2a3707",
+    "show": "(3273,)"
    },
    "y_train: type": {
     "hash": "35785d2afd05e2e35cf22025"
    },
    "y_train: values": {
-    "hash": "b2b20f9b47794e380e5d51ba"
+    "hash": "f54573054f5e2ec0fbfc6c57"
+   },
+   "y_val: first": {
+    "hash": "b424f32ce0cf169d165c22b7"
+   },
+   "y_val: last": {
+    "hash": "d4198d5d39154ccad0d1c355"
+   },
+   "y_val: missing values": {
+    "hash": "5c759156d5b53caf1f3ff425"
+   },
+   "y_val: shape": {
+    "hash": "63ad190e0b407f2ec2d7fdee",
+    "show": "(1091,)"
+   },
+   "y_val: type": {
+    "hash": "e8bb9d4253c8750249b92d0e"
+   },
+   "y_val: values": {
+    "hash": "7f9b08f9d6eca8b15c94bcfa"
    }
   }
  },
  "2.5": {
   "digits": 3,
   "gate": false,
-  "hint": "Perceptron(tol=1e-03, penalty='l1', random_state=1, shuffle=True); score on the test set.",
+  "hint": "Perceptron(tol=1e-03, penalty='l1', random_state=1, shuffle=True); score on the validation set.",
   "parts": {
    "score_prc": {
-    "hash": "5b991b10456cbf495e320c20"
+    "hash": "5d30a153b3d7f42c1e408ebb"
    },
    "y_preds_prc: first": {
-    "hash": "512900ae9b9062109d0c4592"
+    "hash": "c4c4d1624efb14b6123bac55"
    },
    "y_preds_prc: last": {
     "hash": "7c65acebac21305bea698a83"
@@ -129,14 +167,14 @@
     "hash": "9ec59e8a6cf29a4b05d62b1b"
    },
    "y_preds_prc: shape": {
-    "hash": "f9f10b9152af02a26e97e51b",
-    "show": "(1092,)"
+    "hash": "5815ae103e7e76092f25e699",
+    "show": "(1091,)"
    },
    "y_preds_prc: type": {
     "hash": "c5869d879d522778a7fe559a"
    },
    "y_preds_prc: values": {
-    "hash": "06cfa1b01776e46d9ddeec4c"
+    "hash": "ab7652d73b19a9ac30ba64cd"
    }
   }
  },
@@ -161,20 +199,20 @@
   },
   "parts": {
    "score_noreg": {
-    "hash": "d41830705b25e68466b19ea0"
+    "hash": "2f44da43e852037dd02f1656"
    },
    "score_sorted": {
-    "hash": "86cbed5962f8053399702b10"
+    "hash": "83c6dc8b418c18574d22114b"
    },
    "score_tol": {
-    "hash": "5f737f0183e16241edd69e38"
+    "hash": "3f1396e72c5ff3d183c677a0"
    }
   }
  },
  "3.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "Compare `score_tol` with your baseline in 2.4.",
+  "hint": "Compare `n_iter_` and `score_tol` with your baseline in 2.4. On data like this, which no line separates, a Perceptron's score jumps from epoch to epoch, so stopping earlier doesn't always cost this much.",
   "optional": false,
   "parts": {
    "checkin_3": {
@@ -188,26 +226,26 @@
   "hint": "MLPClassifier(random_state=1, max_iter=500).",
   "parts": {
    "score_mlp": {
-    "hash": "bf773217b3815531e9035c79"
+    "hash": "c258e75c26d790509c2a05aa"
    },
    "y_preds_mlp: first": {
-    "hash": "4a211724f8768a2413548d34"
+    "hash": "845e6a9c90064b7b4933f3ed"
    },
    "y_preds_mlp: last": {
-    "hash": "c9b9828842f873bfc2da5a0e"
+    "hash": "56b3823e1ab83019afcce0c7"
    },
    "y_preds_mlp: missing values": {
     "hash": "23ddae8a4608ac8755e1f7b9"
    },
    "y_preds_mlp: shape": {
-    "hash": "d4f355a0eb7edab982db9c1f",
-    "show": "(1092,)"
+    "hash": "6246a329885b153930dbb73b",
+    "show": "(1091,)"
    },
    "y_preds_mlp: type": {
     "hash": "729671607a417f19a1d8fd23"
    },
    "y_preds_mlp: values": {
-    "hash": "1a509c15cd0810472828cacf"
+    "hash": "583ce282960406beed977aec"
    }
   }
  },
@@ -218,7 +256,7 @@
   "optional": false,
   "parts": {
    "score_small": {
-    "hash": "0ae7b080ad22c31f8e16a9a5"
+    "hash": "b1939af9f49a9094146d260a"
    }
   }
  },
@@ -238,6 +276,35 @@
    }
   }
  },
+ "5.6": {
+  "digits": 3,
+  "gate": false,
+  "hint": "A new MLPClassifier(random_state=1, max_iter=500), trained on X_rest and y_rest, scored on X_test.",
+  "parts": {
+   "score_final": {
+    "hash": "2c676558306a5aec36032ed2"
+   },
+   "y_preds_final: first": {
+    "hash": "a0da680ba2e691e0fa3521f5"
+   },
+   "y_preds_final: last": {
+    "hash": "ecaf03b7956c30ada6df2a72"
+   },
+   "y_preds_final: missing values": {
+    "hash": "9319a894d38f2b9bbf06d357"
+   },
+   "y_preds_final: shape": {
+    "hash": "afd6a36b377c7973bc734f86",
+    "show": "(1092,)"
+   },
+   "y_preds_final: type": {
+    "hash": "9e4a3ed6f90e702a7274978d"
+   },
+   "y_preds_final: values": {
+    "hash": "a13970d4517ab33b396c41f7"
+   }
+  }
+ },
  "6.1": {
   "digits": 3,
   "gate": false,
@@ -245,7 +312,7 @@
   "optional": true,
   "parts": {
    "score_mlp_sc": {
-    "hash": "b45eb1649995722cc994d93f"
+    "hash": "39ee1edfbaf9775d82525605"
    }
   }
  }

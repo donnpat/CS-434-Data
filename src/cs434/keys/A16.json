@@ -127,7 +127,7 @@
  "4.Q": {
   "digits": 3,
   "gate": false,
-  "hint": "Species live in different regions and fly at different times, so the backgrounds differ too.",
+  "hint": "Species live in different regions and visit different flowers, so backgrounds can differ too. This test can't separate the two explanations: look at your hidden photos for legs and wings that still show.",
   "optional": false,
   "parts": {
    "checkin_4": {

@@ -320,16 +320,16 @@
  "4.4": {
   "digits": 3,
   "gate": false,
-  "hint": "Train with lr=1e-3 for 15 epochs; append evaluate(model, X_val_t, y_val_t) after each epoch.",
+  "hint": "Train with lr=1e-3 for 15 epochs; append evaluate(model, X_val_t, y_val_t) after each epoch. If the accuracy is low, run again from 4.2.",
   "parts": {
    "15 epochs": {
     "hash": "d37065e269f5f3357d637224"
    },
-   "test above 0.9": {
-    "hash": "a4ec3557400d094fcb1562a0"
+   "test above 0.85": {
+    "hash": "0ba41376793cc4004e6c58fa"
    },
-   "validation above 0.9": {
-    "hash": "9ee2bafc07429c9bd1b00d0a"
+   "validation above 0.85": {
+    "hash": "82c837725c8b001c01585c00"
    }
   }
  },

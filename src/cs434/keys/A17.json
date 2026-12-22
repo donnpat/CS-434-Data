@@ -98,7 +98,7 @@
   "hint": "softmax(logits / temperature), then torch.multinomial(probs, 1, generator=generator).item().",
   "parts": {
    "samples": {
-    "hash": "34df0cb75bce12551e055bfe"
+    "hash": "0f0fc60138edf98802b42a41"
    }
   }
  },
