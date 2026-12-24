@@ -19,4 +19,4 @@ datasets==4.8.5
 transformers==5.24.0
 tqdm==4.67.3
 ipykernel
-cs434 @ git+https://github.com/donnpat/CS-434-Data
+cs434 @ git+https://github.com/donnpat/CS-434-Data@winter-2027

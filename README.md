@@ -11,7 +11,7 @@ archives are extracted on their own), plus each dataset's documentation file, an
 lists every file with its size and checksum. Load a file by URL:
 
 ```python
-url = 'https://raw.githubusercontent.com/donnpat/CS-434-Data/main/datasets/wine/wine.data'
+url = 'https://raw.githubusercontent.com/donnpat/CS-434-Data/winter-2027/datasets/wine/wine.data'
 df = pd.read_csv(url, header=None)
 ```
 
@@ -20,7 +20,7 @@ Please cite the original creators (see each card) if you use a dataset outside t
 ## The `cs434` package
 
 ```python
-!pip install -q git+https://github.com/donnpat/CS-434-Data
+!pip install -q git+https://github.com/donnpat/CS-434-Data@winter-2027
 import cs434
 cs434.setup()                                  # versions vs. the course pins, seeds
 cs434.check('A06', '3.5', lambda: df_results.shape)   # activity checkpoint
@@ -41,7 +41,7 @@ Colab has everything already. For VS Code (or any local Jupyter), use Python 3.1
 ```
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -r https://raw.githubusercontent.com/donnpat/CS-434-Data/main/requirements.txt
+pip install -r https://raw.githubusercontent.com/donnpat/CS-434-Data/winter-2027/requirements.txt
 ```
 
 `requirements.txt` pins the versions Colab has and installs PyTorch's CPU build.

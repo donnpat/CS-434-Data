@@ -24,7 +24,7 @@ __version__ = "0.1.0"
 __all__ = ["setup", "seed_everything", "where", "data_url", "load_mnist", "check", "summary", "SEED"]
 
 SEED = 434
-DATA_BASE = "https://raw.githubusercontent.com/donnpat/CS-434-Data/main/datasets/"
+DATA_BASE = "https://raw.githubusercontent.com/donnpat/CS-434-Data/winter-2027/datasets/"
 _DIST = {"scikit-learn": "sklearn"}  # distribution name -> import name, where they differ
 
 
