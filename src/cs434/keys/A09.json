@@ -114,25 +114,25 @@
  "3.5": {
   "digits": 3,
   "gate": false,
-  "hint": "Call train_and_test with k=11; use average='weighted' and zero_division=0.",
+  "hint": "Fit on X_fit and predict X_val (2.4: test_size=0.25, random_state=1, stratify=y_train) with k=11; compare with y_val, average='weighted' and zero_division=0.",
   "parts": {
    "f1": {
-    "hash": "7ab50e904168234f796654dd"
+    "hash": "6febbc3841b05b5849454b8c"
    },
    "precision": {
-    "hash": "73c83cebfa085883ee24fe84"
+    "hash": "5c439287c11dc471f7e9b872"
    },
    "recall": {
-    "hash": "9598f0b537e88840c9a787ca"
+    "hash": "4057be78140f82ab1d709cd5"
    },
    "score": {
-    "hash": "d9bbbe88a339ac5f1e41c061"
+    "hash": "d72fd31abaf06455773c945e"
    },
    "y_pred: first": {
-    "hash": "5755f2e60c372ff280ffe610"
+    "hash": "39f73aa52daa393d58b3d5c0"
    },
    "y_pred: last": {
-    "hash": "8a247e389d38525cbf8b91b0"
+    "hash": "ebace0dde0fe060d4d73410e"
    },
    "y_pred: missing values": {
     "hash": "22cd16aa0954878ea2a50cc0"
@@ -145,33 +145,36 @@
     "hash": "add168cf54e624e36aa8415b"
    },
    "y_pred: values": {
-    "hash": "a688e946cf1e0a2cd074889b"
+    "hash": "f516cc5aee4b943f15f3227b"
    }
   }
  },
  "4.3": {
   "digits": 3,
   "gate": false,
-  "hint": "k = sqrt(number of training examples), rounded to an odd number.",
+  "hint": "k = sqrt(len(X_fit)), rounded to an odd number; result is its validation score.",
   "parts": {
    "k": {
-    "hash": "a313c45f1617f8031239df5a"
+    "hash": "7f219fdcf3c36694cf1b7256"
    },
    "result": {
-    "hash": "3e0579fa688f7583105474d1"
+    "hash": "dc6414d2608a7b72810f433b"
    }
   }
  },
- "5.4": {
+ "5.3": {
   "digits": 3,
   "gate": false,
-  "hint": "Try every odd k from 1 to 99.",
+  "hint": "Cross-validate every odd k from 1 to 49 on X_train (25 values); best_k_cv has the highest mean; test_cv comes from train_and_test on the test set.",
   "parts": {
-   "mean score": {
-    "hash": "308dd74aadc12dee754baef1"
+   "best_k_cv": {
+    "hash": "00fe1313136a22af4e965a91"
    },
    "number of k values": {
-    "hash": "5e9d93c4dd9abd59a4afedda"
+    "hash": "50d3dcad156afc1403ec0a3e"
+   },
+   "test_cv": {
+    "hash": "d8aa055144d8b5cd9b57d419"
    }
   }
  },
@@ -189,7 +192,7 @@
  "5.Q2": {
   "digits": 3,
   "gate": false,
-  "hint": "What should a test set measure, and what did we use it for here?",
+  "hint": "What should a test set measure, and what would it have been used for?",
   "optional": false,
   "parts": {
    "checkin_5b": {
@@ -200,14 +203,17 @@
  "6.2": {
   "digits": 3,
   "gate": false,
-  "hint": "The k for list position i is 2*i + 1.",
+  "hint": "25 values of k (1, 3, ..., 49), each scored on X_val. The k for list position i is 2*i + 1.",
   "optional": true,
   "parts": {
-   "best_k_cv": {
-    "hash": "f446e27d570023d3edb9c354"
+   "best_k_val": {
+    "hash": "f61e9e762909e905d403c046"
    },
-   "test_cv": {
-    "hash": "ebaf30bbb757244159e36eae"
+   "mean score": {
+    "hash": "b0a5953e8c8d83f6d9140d67"
+   },
+   "number of k values": {
+    "hash": "507812a67e527339471ee063"
    }
   }
  }

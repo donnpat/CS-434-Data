@@ -281,27 +281,14 @@
   "gate": false,
   "hint": "A new MLPClassifier(random_state=1, max_iter=500), trained on X_rest and y_rest, scored on X_test.",
   "parts": {
-   "score_final": {
-    "hash": "2c676558306a5aec36032ed2"
+   "one prediction per test row": {
+    "hash": "2db9e99adef05fd52c63d955"
    },
-   "y_preds_final: first": {
-    "hash": "a0da680ba2e691e0fa3521f5"
+   "score matches the predictions": {
+    "hash": "250a48a90c0e2519db22f8b4"
    },
-   "y_preds_final: last": {
-    "hash": "ecaf03b7956c30ada6df2a72"
-   },
-   "y_preds_final: missing values": {
-    "hash": "9319a894d38f2b9bbf06d357"
-   },
-   "y_preds_final: shape": {
-    "hash": "afd6a36b377c7973bc734f86",
-    "show": "(1092,)"
-   },
-   "y_preds_final: type": {
-    "hash": "9e4a3ed6f90e702a7274978d"
-   },
-   "y_preds_final: values": {
-    "hash": "a13970d4517ab33b396c41f7"
+   "trained on train + validation": {
+    "hash": "44425c9c425d4f33a7b2f7e4"
    }
   }
  },

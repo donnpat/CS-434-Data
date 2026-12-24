@@ -2,23 +2,29 @@
  "1.1": {
   "digits": 3,
   "gate": true,
-  "hint": "songs.sample(1500, random_state=1), then train_test_split(sample, test_size=0.2, random_state=1).",
+  "hint": "songs.sample(1500, random_state=1), then train_test_split(sample, test_size=0.2, random_state=1), then train_test_split(train_df, test_size=200, random_state=1).",
   "parts": {
    "first test song": {
     "hash": "e95294a9a5afb1ad17aa1125"
+   },
+   "fit": {
+    "hash": "824a7902a7118dbe70cf7c18"
    },
    "test": {
     "hash": "bfc210d041f6213caf43302e"
    },
    "train": {
     "hash": "6055bf8a9f46bc940bfa5769"
+   },
+   "val": {
+    "hash": "d4ee5d4c3f1dd51f89f68299"
    }
   }
  },
  "1.2": {
   "digits": 3,
   "gate": false,
-  "hint": "Ridge(alpha=1) on TfidfVectorizer(min_df=3, stop_words='english') features.",
+  "hint": "Fit on fit_df and y_fit: Ridge(alpha=1) on TfidfVectorizer(min_df=3, stop_words='english') features.",
   "parts": {
    "mae_mean": {
     "hash": "a1d1a790592f729bae6b8c7a"
@@ -91,10 +97,20 @@
  "4.2": {
   "digits": 3,
   "gate": false,
-  "hint": "mean_absolute_error(y_test, evaluate(model, test_loader)).",
+  "hint": {
+   "mae_tuned matches pred": "mae_tuned = mean_absolute_error(y_test, pred).",
+   "one prediction per test song": "pred = evaluate(model, test_loader).",
+   "validation error fell": "The validation MAE after training is no lower than before it. Run again from 3.1 so the model starts fresh, then 4.1."
+  },
   "parts": {
-   "beats the mean": {
-    "hash": "872a40560cce7d39189fc0e1"
+   "mae_tuned matches pred": {
+    "hash": "61df8f6d62d73a0b3ba38c2d"
+   },
+   "one prediction per test song": {
+    "hash": "2fdbd1941b2c57cc5f5985ed"
+   },
+   "validation error fell": {
+    "hash": "6dd58d9e39d1cd5a690ca175"
    }
   }
  },

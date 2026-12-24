@@ -54,10 +54,16 @@
  "3.5": {
   "digits": 3,
   "gate": false,
-  "hint": "Load best[1] before testing.",
+  "hint": {
+   "a valid return": "average_return over seeds range(1000, 1020) gives a number of steps between 1 and 500.",
+   "better than random actions": "Load best[1] into q_net before testing, and use the greedy policy."
+  },
   "parts": {
-   "at least 100 steps": {
-    "hash": "61c0be85545af4560bb140c6"
+   "a valid return": {
+    "hash": "e7587cb7f024933cfaaa6a24"
+   },
+   "better than random actions": {
+    "hash": "ffcc68f3090e991ec665bf54"
    }
   }
  },
@@ -78,17 +84,27 @@
   "hint": "Hit (1) while your total s[0] is below 17.",
   "parts": {
    "rule_17": {
-    "hash": "41b2e6722370956441dcd164"
+    "hash": "ff555ebb9d3caff9a875c96b"
    }
   }
  },
  "4.4": {
   "digits": 3,
   "gate": false,
-  "hint": "Q[state][action] += alpha * (target - Q[state][action]).",
+  "hint": {
+   "Q values stay between -1 and 1": "Q[state][action] += alpha * (target - Q[state][action]), with target = reward when the hand ends.",
+   "fractions add to 1": "learned = play(lambda s: int(Q[s].argmax())).",
+   "sticks on 20": "After training, sticking on 20 should be worth more than hitting. Check the target and that you train for 200,000 hands."
+  },
   "parts": {
-   "beats the rule": {
-    "hash": "1dcc979c401a8b3a04805374"
+   "Q values stay between -1 and 1": {
+    "hash": "a2bf875eacacebb50a47676b"
+   },
+   "fractions add to 1": {
+    "hash": "a57c590bc26df19500e500d8"
+   },
+   "sticks on 20": {
+    "hash": "b9741706a19241161b54ca59"
    }
   }
  },
@@ -109,8 +125,14 @@
   "hint": "Wins minus losses, from the dicts rule_17 and learned.",
   "optional": true,
   "parts": {
-   "better": {
-    "hash": "51303460299bea9600ecaa94"
+   "better matches": {
+    "hash": "edbee9d2a38f0eb9c2176a70"
+   },
+   "edge_learned is the return": {
+    "hash": "89b3d8ea3f0ac04def800bd8"
+   },
+   "edge_rule is the return": {
+    "hash": "83d52c7f76252c2a8e0e4a27"
    }
   }
  }

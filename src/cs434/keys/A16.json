@@ -80,13 +80,13 @@
  "3.3": {
   "digits": 3,
   "gate": false,
-  "hint": "LogisticRegression(C=0.1, max_iter=3000) on F_train.",
+  "hint": "LogisticRegression(C=0.1, max_iter=3000) on F_train; transfer_acc = clf.score(F_test, y_test).",
   "parts": {
-   "above 0.42": {
-    "hash": "2822ec8b3f0d0fc02d84006a"
+   "a fraction": {
+    "hash": "3cfd21da4b945d5c68966530"
    },
-   "beats scratch": {
-    "hash": "461e55d319d352ce676940d4"
+   "above chance": {
+    "hash": "7785f6d28dd61f922316150d"
    }
   }
  },

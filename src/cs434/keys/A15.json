@@ -320,16 +320,20 @@
  "4.4": {
   "digits": 3,
   "gate": false,
-  "hint": "Train with lr=1e-3 for 15 epochs; append evaluate(model, X_val_t, y_val_t) after each epoch. If the accuracy is low, run again from 4.2.",
+  "hint": {
+   "15 epochs": "Append evaluate(model, X_val_t, y_val_t) once per epoch, and train for 15 epochs.",
+   "accuracies are fractions": "evaluate returns a fraction between 0 and 1; store the test one in test_acc.",
+   "training beat guessing": "Validation accuracy is near 1/7, so the weights are not changing. Check the five steps in train (zero_grad, backward, step), then run again from 4.2."
+  },
   "parts": {
    "15 epochs": {
     "hash": "d37065e269f5f3357d637224"
    },
-   "test above 0.85": {
-    "hash": "0ba41376793cc4004e6c58fa"
+   "accuracies are fractions": {
+    "hash": "af0c1b0a8f402b74002763e9"
    },
-   "validation above 0.85": {
-    "hash": "82c837725c8b001c01585c00"
+   "training beat guessing": {
+    "hash": "c1844f63f3249aba2ec2ad7b"
    }
   }
  },
