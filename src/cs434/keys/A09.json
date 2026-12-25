@@ -152,7 +152,7 @@
  "4.3": {
   "digits": 3,
   "gate": false,
-  "hint": "k = sqrt(len(X_fit)), rounded to an odd number; result is its validation score.",
+  "hint": "k_rule = sqrt(len(X_fit)), rounded to an odd number; result is its validation score.",
   "parts": {
    "k": {
     "hash": "7f219fdcf3c36694cf1b7256"

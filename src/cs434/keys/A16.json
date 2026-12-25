@@ -57,10 +57,20 @@
  "2.4": {
   "digits": 3,
   "gate": false,
-  "hint": "train(cnn, loader, epochs=6).",
+  "hint": {
+   "a fraction": "accuracy(cnn, Xt_test, y_test) returns a fraction between 0 and 1.",
+   "above chance": "train(cnn, loader, epochs=6). If the loss did not fall, build cnn again (2.1) and train once more.",
+   "matches the model": "scratch_acc = accuracy(cnn, Xt_test, y_test), after training. Don't train cnn again afterward."
+  },
   "parts": {
+   "a fraction": {
+    "hash": "30913fef406be5384cd552bc"
+   },
    "above chance": {
     "hash": "66e39064137424925b09561d"
+   },
+   "matches the model": {
+    "hash": "b39f3de4fbb7b3614d5bd227"
    }
   }
  },
@@ -85,8 +95,11 @@
    "a fraction": {
     "hash": "3cfd21da4b945d5c68966530"
    },
-   "above chance": {
-    "hash": "7785f6d28dd61f922316150d"
+   "matches the classifier": {
+    "hash": "84f116054917eb32bb04d11f"
+   },
+   "one prediction per photo": {
+    "hash": "c9b25a969a44d791e743e27a"
    }
   }
  },
@@ -117,10 +130,13 @@
  "4.2": {
   "digits": 3,
   "gate": false,
-  "hint": "clf.score(features(Xt_hidden), y_test).",
+  "hint": "hidden_acc = clf.score(features(Xt_hidden), y_test): the share of the test photos classified correctly.",
   "parts": {
-   "drops": {
-    "hash": "3fc8bf9498a2a998a4138769"
+   "a fraction": {
+    "hash": "6433a69bcdea87d813f77530"
+   },
+   "a whole number of photos": {
+    "hash": "8c5440b7d757cfb7b6706ec8"
    }
   }
  },
@@ -138,11 +154,17 @@
  "5.1": {
   "digits": 3,
   "gate": false,
-  "hint": "Crop [a:a + size] on both image axes, then interpolate to 128.",
+  "hint": "zoom_acc = clf.score(features(zoom_center(Xt_test)), y_test). Crop [a:a + size] on both image axes, then interpolate to 128.",
   "optional": true,
   "parts": {
-   "zoom above chance": {
-    "hash": "e4b2af0aa853df2d8783735e"
+   "a fraction": {
+    "hash": "ca72c1efdfeb5e4c233bbf34"
+   },
+   "a whole number of photos": {
+    "hash": "f35a49795590831b2aa96f65"
+   },
+   "zoomed photos keep their size": {
+    "hash": "cb7bddbfdf19ba765bd0524c"
    }
   }
  }

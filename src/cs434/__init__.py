@@ -20,8 +20,11 @@ import sys
 from importlib import resources
 from pathlib import Path
 
-__version__ = "0.1.0"
-__all__ = ["setup", "seed_everything", "where", "data_url", "load_mnist", "check", "summary", "SEED"]
+__version__ = "0.2.0"
+# RELEASE goes up by one every time the answer keys or the data links change. Each notebook's setup cell
+# names the release it needs and prints how to update when the installed helper is older.
+RELEASE = 2
+__all__ = ["RELEASE", "DATA_BASE", "setup", "seed_everything", "where", "data_url", "load_mnist", "check", "summary", "SEED"]
 
 SEED = 434
 DATA_BASE = "https://raw.githubusercontent.com/donnpat/CS-434-Data/winter-2027/datasets/"
@@ -78,6 +81,7 @@ def setup(seed: int = SEED, packages=None, quiet: bool = False) -> dict:
     report = {p: (_installed(p), pins["packages"].get(p)) for p in names}
     if not quiet:
         print(f"CS 434 setup: {where()}, Python {platform.python_version()} (course: {pins['python']}), seed {seed}")
+        print(f"  cs434 helper   release {RELEASE} (version {__version__}), data from {DATA_BASE.split('/')[-3]}")
         for p, (have, want) in report.items():
             mark = "" if want is None or (have or "").split("+")[0] == want else f"   <- course uses {want}"
             print(f"  {p:14} {have or 'not installed'}{mark}")

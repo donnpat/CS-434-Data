@@ -28,8 +28,14 @@
  "2.3": {
   "digits": 3,
   "gate": false,
-  "hint": "Try a weighted sum of all four numbers.",
+  "hint": {
+   "a valid return": "my_return = average_return(env, my_policy, range(100)), a number of steps between 1 and 500.",
+   "at least 475": "Try a weighted sum of all four numbers."
+  },
   "parts": {
+   "a valid return": {
+    "hash": "5e0bc6e5263d1fd9cd41eafb"
+   },
    "at least 475": {
     "hash": "264987a81e8243b2942ee056"
    }
@@ -56,14 +62,14 @@
   "gate": false,
   "hint": {
    "a valid return": "average_return over seeds range(1000, 1020) gives a number of steps between 1 and 500.",
-   "better than random actions": "Load best[1] into q_net before testing, and use the greedy policy."
+   "best weights are loaded": "q_net.load_state_dict(best[1]) before testing, and don't train q_net again afterward."
   },
   "parts": {
    "a valid return": {
     "hash": "e7587cb7f024933cfaaa6a24"
    },
-   "better than random actions": {
-    "hash": "ffcc68f3090e991ec665bf54"
+   "best weights are loaded": {
+    "hash": "805718a2b1a2ca45b15b9c60"
    }
   }
  },
@@ -94,6 +100,9 @@
   "hint": {
    "Q values stay between -1 and 1": "Q[state][action] += alpha * (target - Q[state][action]), with target = reward when the hand ends.",
    "fractions add to 1": "learned = play(lambda s: int(Q[s].argmax())).",
+   "fractions are between 0 and 1": "learned = play(lambda s: int(Q[s].argmax())).",
+   "one_step": "new value = old + alpha * (target - old). The hand ends, so the target is the reward alone.",
+   "return is wins minus losses": "Keep the dictionary that play returns as it is.",
    "sticks on 20": "After training, sticking on 20 should be worth more than hitting. Check the target and that you train for 200,000 hands."
   },
   "parts": {
@@ -102,6 +111,15 @@
    },
    "fractions add to 1": {
     "hash": "a57c590bc26df19500e500d8"
+   },
+   "fractions are between 0 and 1": {
+    "hash": "a0463858faf8a16851fa668a"
+   },
+   "one_step": {
+    "hash": "ab51b3b03819f996726d25b3"
+   },
+   "return is wins minus losses": {
+    "hash": "1d4b2fc488c9cbe583db8736"
    },
    "sticks on 20": {
     "hash": "b9741706a19241161b54ca59"

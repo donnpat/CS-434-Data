@@ -323,7 +323,9 @@
   "hint": {
    "15 epochs": "Append evaluate(model, X_val_t, y_val_t) once per epoch, and train for 15 epochs.",
    "accuracies are fractions": "evaluate returns a fraction between 0 and 1; store the test one in test_acc.",
-   "training beat guessing": "Validation accuracy is near 1/7, so the weights are not changing. Check the five steps in train (zero_grad, backward, step), then run again from 4.2."
+   "accuracy changed during training": "Every epoch has the same validation accuracy, so the weights are not changing. Check the five steps in train (zero_grad, backward, step), then run again from 4.2.",
+   "history ends at the trained model": "history must come from training this model: run 4.2 and 4.3 again in order, and don't train model again afterward.",
+   "test_acc matches the model": "test_acc = evaluate(model, X_test_t, y_test_t), after training."
   },
   "parts": {
    "15 epochs": {
@@ -332,8 +334,14 @@
    "accuracies are fractions": {
     "hash": "af0c1b0a8f402b74002763e9"
    },
-   "training beat guessing": {
-    "hash": "c1844f63f3249aba2ec2ad7b"
+   "accuracy changed during training": {
+    "hash": "c4c05bcb036e3e8d93189937"
+   },
+   "history ends at the trained model": {
+    "hash": "1937c64cdcd9190e27ec2c94"
+   },
+   "test_acc matches the model": {
+    "hash": "800dac97da7910f016969897"
    }
   }
  },
@@ -351,16 +359,24 @@
  "5.4": {
   "digits": 3,
   "gate": false,
-  "hint": "Each run: torch.manual_seed(1), a new BeanNet, 15 epochs.",
+  "hint": {
+   "accuracies are fractions": "Each history holds validation accuracies between 0 and 1, and so does raw_acc.",
+   "raw_acc matches model_raw": "raw_acc = evaluate(model_raw, torch.tensor(X_val, dtype=torch.float32), y_val_t).",
+   "the three runs differ": "Two runs gave the same curve. Pass lr=0.1 for history_fast and lr=1e-5 for history_slow.",
+   "three runs of 15 epochs": "Each run: torch.manual_seed(1), a new BeanNet, 15 epochs."
+  },
   "parts": {
-   "fast is worse": {
-    "hash": "94d01f578a29a94cf1687543"
+   "accuracies are fractions": {
+    "hash": "c53f51a957a2d2ceef688bc4"
    },
-   "slow is worse": {
-    "hash": "3decd67a72fdd9bc9ceab162"
+   "raw_acc matches model_raw": {
+    "hash": "0c0a4426962ec31c84734b27"
    },
-   "unscaled is worse": {
-    "hash": "00d61a9145f6bd79d897480e"
+   "the three runs differ": {
+    "hash": "76601c5713a2e8734db98c99"
+   },
+   "three runs of 15 epochs": {
+    "hash": "0076879818fe9a304784b4c2"
    }
   }
  },
